@@ -1,0 +1,1501 @@
+Transaction_ID,Date,Category,Product,Units_Sold,Unit_Price,Unit_Cost,Total_Revenue,Profit,Current_Inventory,Reorder_Point,Store_Location,Payment_Method
+TRX-1000,2024-01-13,Electronics,Smartphone,3,915.92,622.47,2747.76,880.35,79,25,Miami,Credit Card
+TRX-1001,2023-11-05,Groceries,Coffee,9,12.06,8.3,108.54,33.84,34,25,Miami,PayPal
+TRX-1002,2024-01-24,Groceries,Organic Tea,1,14.19,9.49,14.19,4.7,110,25,Houston,Cash
+TRX-1003,2023-02-17,Home Decor,Wall Art,2,68.3,37.23,136.6,62.14,222,25,New York,Cash
+TRX-1004,2023-10-02,Home Decor,Rug,8,129.09,97.03,1032.72,256.48,85,25,Houston,Credit Card
+TRX-1005,2023-04-09,Home Decor,Candle Holder,10,35.23,18.51,352.3,167.2,55,25,New York,PayPal
+TRX-1006,2023-05-23,Home Decor,Vase,7,77.52,40.66,542.64,258.02,255,25,Chicago,PayPal
+TRX-1007,2023-11-28,Home Decor,Lamp,11,63.3,42.57,696.3,228.03,55,25,Miami,PayPal
+TRX-1008,2023-12-19,Fashion,Jeans,11,61.32,41.18,674.52,221.54,131,25,Chicago,Credit Card
+TRX-1009,2023-04-19,Fashion,T-Shirt,2,34.9,22.08,69.8,25.64,189,25,Los Angeles,Debit Card
+TRX-1010,2024-01-17,Groceries,Quinoa,4,10.03,6.75,40.12,13.12,160,25,Miami,Debit Card
+TRX-1011,2023-09-10,Groceries,Honey,9,15.49,7.75,139.41,69.66,67,25,New York,Credit Card
+TRX-1012,2023-02-02,Fashion,Socks Pack,10,11.72,6.6,117.2,51.2,217,25,Houston,Debit Card
+TRX-1013,2023-02-28,Home Decor,Rug,12,236.11,180.51,2833.32,667.2,154,25,Chicago,Credit Card
+TRX-1014,2024-03-24,Home Decor,Cushion,12,17.14,13.16,205.68,47.76,152,25,Miami,PayPal
+TRX-1015,2023-04-12,Electronics,Bluetooth Speaker,10,78.49,44.92,784.9,335.7,98,25,Chicago,PayPal
+TRX-1016,2024-03-25,Electronics,Tablet,6,413.57,314.83,2481.42,592.44,181,25,Los Angeles,Credit Card
+TRX-1017,2024-02-22,Fashion,Hoodie,8,65.84,48.41,526.72,139.44,57,25,Miami,PayPal
+TRX-1018,2023-09-28,Fashion,Socks Pack,5,16.43,9.75,82.15,33.4,241,25,Los Angeles,PayPal
+TRX-1019,2024-04-05,Home Decor,Cushion,8,52.47,29.9,419.76,180.56,286,25,Houston,Credit Card
+TRX-1020,2023-04-28,Fashion,Jeans,9,35.81,27.24,322.29,77.13,133,25,New York,Credit Card
+TRX-1021,2023-02-06,Electronics,Laptop,6,1093.23,826.96,6559.38,1597.62,287,25,Los Angeles,Cash
+TRX-1022,2023-10-23,Groceries,Organic Tea,10,18.77,10.39,187.7,83.8,262,25,Los Angeles,Debit Card
+TRX-1023,2023-08-05,Groceries,Organic Tea,6,10.46,5.94,62.76,27.12,234,25,Houston,Credit Card
+TRX-1024,2023-05-08,Electronics,Smartphone,2,800.72,520.79,1601.44,559.86,126,25,Los Angeles,Debit Card
+TRX-1025,2023-08-15,Fashion,Jacket,2,110.99,68.35,221.98,85.28,78,25,New York,Credit Card
+TRX-1026,2024-03-18,Electronics,Laptop,4,1421.05,866.52,5684.2,2218.12,231,25,New York,PayPal
+TRX-1027,2023-05-27,Groceries,Coffee,8,26.52,17.85,212.16,69.36,238,25,Miami,Debit Card
+TRX-1028,2024-01-12,Fashion,Jeans,10,69.99,35.38,699.9,346.1,51,25,Chicago,Credit Card
+TRX-1029,2023-03-22,Electronics,Tablet,9,671.23,345.36,6041.07,2932.83,50,25,Miami,Credit Card
+TRX-1030,2023-07-26,Fashion,T-Shirt,4,33.56,18.93,134.24,58.52,87,25,Miami,PayPal
+TRX-1031,2023-09-25,Electronics,Tablet,10,468.91,266.4,4689.1,2025.1,181,25,Chicago,PayPal
+TRX-1032,2023-06-03,Home Decor,Wall Art,11,57.4,41.25,631.4,177.65,253,25,Chicago,Credit Card
+TRX-1033,2023-02-07,Electronics,Headphones,2,189.94,112.12,379.88,155.64,137,25,Miami,Cash
+TRX-1034,2023-05-26,Fashion,Sneakers,6,194.73,101.66,1168.38,558.42,104,25,Houston,Cash
+TRX-1035,2023-02-23,Electronics,Bluetooth Speaker,11,106.97,70.86,1176.67,397.21,87,25,Chicago,Credit Card
+TRX-1036,2023-04-18,Electronics,Bluetooth Speaker,10,85.95,57.66,859.5,282.9,195,25,Los Angeles,Cash
+TRX-1037,2023-11-21,Groceries,Honey,2,25.05,13.24,50.1,23.62,244,25,Chicago,Credit Card
+TRX-1038,2023-03-24,Electronics,Smartwatch,5,396.53,227.11,1982.65,847.1,251,25,Miami,Debit Card
+TRX-1039,2023-10-07,Electronics,Smartphone,3,810.56,422.57,2431.68,1163.97,45,25,Chicago,PayPal
+TRX-1040,2024-04-05,Groceries,Organic Tea,1,8.43,5.42,8.43,3.01,212,25,Los Angeles,PayPal
+TRX-1041,2023-11-14,Electronics,Smartwatch,7,437.53,228.01,3062.71,1466.64,102,25,Los Angeles,PayPal
+TRX-1042,2024-02-05,Fashion,Jacket,6,95.28,52.48,571.68,256.8,234,25,Los Angeles,Cash
+TRX-1043,2023-04-24,Fashion,Socks Pack,8,11.62,6.08,92.96,44.32,124,25,Houston,Cash
+TRX-1044,2023-06-18,Home Decor,Wall Art,7,66.66,37.83,466.62,201.81,165,25,New York,Cash
+TRX-1045,2023-06-19,Home Decor,Candle Holder,9,29.58,16.66,266.22,116.28,35,25,New York,Cash
+TRX-1046,2023-11-02,Fashion,Hoodie,2,72.63,48.88,145.26,47.5,250,25,Chicago,Cash
+TRX-1047,2023-04-08,Groceries,Olive Oil,10,34.19,24.76,341.9,94.3,150,25,New York,Debit Card
+TRX-1048,2024-04-26,Electronics,Tablet,12,729.66,435.12,8755.92,3534.48,118,25,Chicago,Debit Card
+TRX-1049,2024-03-10,Electronics,Bluetooth Speaker,11,132.02,76.04,1452.22,615.78,82,25,Chicago,Cash
+TRX-1050,2023-04-09,Groceries,Honey,3,13.89,9.22,41.67,14.01,242,25,Houston,PayPal
+TRX-1051,2023-04-18,Home Decor,Cushion,5,27.25,20.96,136.25,31.45,245,25,Miami,Cash
+TRX-1052,2024-02-11,Groceries,Pasta,8,3.38,2.33,27.04,8.4,108,25,New York,Cash
+TRX-1053,2023-06-08,Home Decor,Vase,11,72.21,39.55,794.31,359.26,134,25,Los Angeles,PayPal
+TRX-1054,2023-08-22,Electronics,Smartphone,2,772.95,473.45,1545.9,599.0,240,25,Miami,PayPal
+TRX-1055,2023-01-03,Groceries,Pasta,12,3.09,2.2,37.08,10.68,72,25,Houston,PayPal
+TRX-1056,2024-04-14,Fashion,Socks Pack,4,13.59,10.18,54.36,13.64,88,25,Houston,PayPal
+TRX-1057,2024-01-22,Groceries,Quinoa,6,12.16,7.19,72.96,29.82,250,25,Miami,Debit Card
+TRX-1058,2024-01-20,Groceries,Organic Tea,5,20.31,12.44,101.55,39.35,151,25,Chicago,Debit Card
+TRX-1059,2023-05-20,Fashion,Sneakers,4,127.39,70.79,509.56,226.4,197,25,Chicago,Credit Card
+TRX-1060,2023-04-20,Fashion,Jeans,12,59.09,33.09,709.08,312.0,50,25,Houston,Debit Card
+TRX-1061,2023-07-19,Home Decor,Rug,7,168.26,125.23,1177.82,301.21,33,25,Miami,Debit Card
+TRX-1062,2024-03-12,Groceries,Coffee,7,26.3,17.43,184.1,62.09,237,25,Miami,PayPal
+TRX-1063,2023-06-22,Groceries,Organic Tea,7,12.68,7.73,88.76,34.65,230,25,Los Angeles,Debit Card
+TRX-1064,2023-10-16,Fashion,Hoodie,10,69.69,36.02,696.9,336.7,33,25,New York,Debit Card
+TRX-1065,2023-04-19,Fashion,Jacket,6,101.04,68.17,606.24,197.22,256,25,Chicago,Cash
+TRX-1066,2024-03-03,Groceries,Honey,5,22.63,12.02,113.15,53.05,66,25,Houston,Credit Card
+TRX-1067,2023-01-21,Electronics,Smartwatch,11,232.43,172.42,2556.73,660.11,34,25,Los Angeles,PayPal
+TRX-1068,2023-02-28,Electronics,Tablet,11,389.41,280.48,4283.51,1198.23,130,25,Houston,Cash
+TRX-1069,2023-02-28,Home Decor,Wall Art,12,135.2,68.47,1622.4,800.76,101,25,Chicago,Credit Card
+TRX-1070,2023-07-23,Electronics,Smartwatch,7,401.8,207.58,2812.6,1359.54,124,25,New York,PayPal
+TRX-1071,2024-02-17,Electronics,Bluetooth Speaker,10,130.05,68.62,1300.5,614.3,81,25,Miami,Credit Card
+TRX-1072,2023-11-28,Home Decor,Rug,9,187.08,119.97,1683.72,603.99,195,25,New York,Debit Card
+TRX-1073,2023-12-29,Groceries,Coffee,8,19.17,12.34,153.36,54.64,100,25,Houston,PayPal
+TRX-1074,2023-08-27,Home Decor,Rug,8,290.32,173.15,2322.56,937.36,245,25,Miami,Cash
+TRX-1075,2023-05-05,Home Decor,Wall Art,8,117.64,86.46,941.12,249.44,259,25,Miami,Debit Card
+TRX-1076,2023-04-19,Home Decor,Vase,8,45.57,29.83,364.56,125.92,203,25,Chicago,Cash
+TRX-1077,2023-09-22,Home Decor,Rug,1,236.21,158.17,236.21,78.04,126,25,New York,PayPal
+TRX-1078,2023-11-27,Groceries,Pasta,8,3.92,2.67,31.36,10.0,273,25,Houston,Credit Card
+TRX-1079,2023-12-06,Electronics,Smartwatch,5,307.18,172.16,1535.9,675.1,213,25,Houston,Cash
+TRX-1080,2023-05-19,Groceries,Quinoa,8,11.29,7.3,90.32,31.92,178,25,Chicago,PayPal
+TRX-1081,2024-01-26,Electronics,Bluetooth Speaker,9,54.84,39.63,493.56,136.89,115,25,Los Angeles,PayPal
+TRX-1082,2023-11-02,Groceries,Honey,9,23.41,11.8,210.69,104.49,165,25,New York,PayPal
+TRX-1083,2023-10-01,Home Decor,Wall Art,12,73.87,48.87,886.44,300.0,82,25,Chicago,Credit Card
+TRX-1084,2024-03-20,Electronics,Tablet,11,604.79,308.43,6652.69,3259.96,270,25,New York,Credit Card
+TRX-1085,2023-05-10,Home Decor,Cushion,1,30.11,19.57,30.11,10.54,273,25,New York,Credit Card
+TRX-1086,2023-03-19,Groceries,Pasta,1,2.12,1.22,2.12,0.9,105,25,Miami,Cash
+TRX-1087,2023-11-02,Electronics,Laptop,10,1555.04,847.38,15550.4,7076.6,135,25,Miami,Debit Card
+TRX-1088,2023-06-06,Groceries,Pasta,7,3.24,1.89,22.68,9.45,53,25,Miami,Credit Card
+TRX-1089,2023-05-03,Fashion,Socks Pack,3,12.53,7.11,37.59,16.26,115,25,Miami,Credit Card
+TRX-1090,2023-05-30,Fashion,T-Shirt,8,28.75,16.13,230.0,100.96,38,25,Los Angeles,Cash
+TRX-1091,2024-04-18,Home Decor,Candle Holder,4,30.52,22.61,122.08,31.64,161,25,Miami,PayPal
+TRX-1092,2024-02-28,Groceries,Coffee,5,23.58,13.45,117.9,50.65,97,25,New York,Credit Card
+TRX-1093,2023-08-13,Fashion,Sneakers,5,153.25,81.65,766.25,358.0,88,25,Houston,Cash
+TRX-1094,2023-11-03,Groceries,Honey,2,16.46,10.0,32.92,12.92,48,25,Houston,Cash
+TRX-1095,2023-10-28,Home Decor,Vase,10,35.01,17.74,350.1,172.7,30,25,Chicago,Credit Card
+TRX-1096,2023-04-03,Fashion,Jacket,5,164.01,101.9,820.05,310.55,248,25,Houston,Credit Card
+TRX-1097,2024-03-15,Groceries,Honey,2,14.13,9.27,28.26,9.72,110,25,Chicago,Debit Card
+TRX-1098,2023-01-19,Groceries,Honey,9,17.86,11.3,160.74,59.04,253,25,New York,Cash
+TRX-1099,2024-02-27,Home Decor,Lamp,9,68.04,36.96,612.36,279.72,21,25,Miami,Debit Card
+TRX-1100,2023-11-17,Groceries,Coffee,8,15.35,9.88,122.8,43.76,248,25,New York,PayPal
+TRX-1101,2023-09-06,Home Decor,Rug,12,117.64,78.34,1411.68,471.6,80,25,New York,PayPal
+TRX-1102,2023-04-26,Fashion,Sneakers,2,132.5,78.56,265.0,107.88,86,25,Houston,Credit Card
+TRX-1103,2023-05-20,Fashion,Jacket,12,215.52,143.27,2586.24,867.0,230,25,Houston,Debit Card
+TRX-1104,2023-09-18,Fashion,Jacket,10,164.9,105.13,1649.0,597.7,89,25,New York,Cash
+TRX-1105,2023-05-25,Groceries,Honey,1,22.3,13.47,22.3,8.83,181,25,Miami,Debit Card
+TRX-1106,2024-01-26,Fashion,Jacket,9,160.11,103.86,1440.99,506.25,214,25,Houston,Cash
+TRX-1107,2023-01-23,Fashion,Socks Pack,7,11.59,7.39,81.13,29.4,185,25,Houston,Debit Card
+TRX-1108,2023-09-11,Groceries,Quinoa,3,15.37,8.75,46.11,19.86,45,25,Los Angeles,Cash
+TRX-1109,2024-01-05,Electronics,Headphones,1,116.18,59.97,116.18,56.21,102,25,Houston,PayPal
+TRX-1110,2023-12-21,Electronics,Headphones,10,190.37,128.15,1903.7,622.2,223,25,New York,Cash
+TRX-1111,2024-03-22,Groceries,Honey,8,21.15,11.01,169.2,81.12,40,25,Miami,Credit Card
+TRX-1112,2024-01-18,Fashion,Socks Pack,4,17.77,11.84,71.08,23.72,72,25,Houston,Credit Card
+TRX-1113,2023-01-24,Electronics,Headphones,1,100.6,66.64,100.6,33.96,195,25,New York,Cash
+TRX-1114,2023-10-17,Home Decor,Lamp,7,82.14,55.84,574.98,184.1,115,25,Los Angeles,PayPal
+TRX-1115,2023-09-12,Electronics,Tablet,4,735.42,424.17,2941.68,1245.0,99,25,Los Angeles,Debit Card
+TRX-1116,2024-04-06,Home Decor,Cushion,8,19.74,15.11,157.92,37.04,169,25,Miami,PayPal
+TRX-1117,2023-11-24,Electronics,Headphones,5,287.79,144.52,1438.95,716.35,242,25,Chicago,Debit Card
+TRX-1118,2023-05-02,Home Decor,Wall Art,2,189.64,99.95,379.28,179.38,223,25,Miami,Cash
+TRX-1119,2023-07-22,Home Decor,Candle Holder,11,25.84,13.02,284.24,141.02,159,25,New York,Credit Card
+TRX-1120,2023-04-23,Groceries,Honey,6,17.84,12.21,107.04,33.78,121,25,Miami,Cash
+TRX-1121,2023-06-08,Fashion,Socks Pack,1,10.38,5.97,10.38,4.41,254,25,New York,Cash
+TRX-1122,2023-03-31,Fashion,T-Shirt,7,36.14,23.64,252.98,87.5,125,25,Los Angeles,Cash
+TRX-1123,2024-02-17,Home Decor,Wall Art,8,76.14,40.56,609.12,284.64,173,25,Chicago,Credit Card
+TRX-1124,2024-01-06,Groceries,Coffee,11,18.6,9.41,204.6,101.09,222,25,Miami,Cash
+TRX-1125,2023-07-08,Electronics,Headphones,8,86.11,51.39,688.88,277.76,156,25,Miami,Debit Card
+TRX-1126,2024-03-28,Home Decor,Vase,10,57.46,35.25,574.6,222.1,187,25,Miami,PayPal
+TRX-1127,2023-11-29,Electronics,Bluetooth Speaker,5,137.86,71.19,689.3,333.35,234,25,New York,PayPal
+TRX-1128,2023-05-01,Electronics,Smartphone,2,808.12,491.31,1616.24,633.62,97,25,Houston,Debit Card
+TRX-1129,2023-08-03,Home Decor,Candle Holder,9,43.15,24.14,388.35,171.09,100,25,Houston,Credit Card
+TRX-1130,2023-12-20,Groceries,Olive Oil,1,31.69,16.12,31.69,15.57,218,25,Los Angeles,Debit Card
+TRX-1131,2023-07-08,Groceries,Organic Tea,11,18.56,13.55,204.16,55.11,202,25,New York,Debit Card
+TRX-1132,2023-02-16,Home Decor,Wall Art,8,191.44,97.46,1531.52,751.84,130,25,Miami,Credit Card
+TRX-1133,2023-04-16,Electronics,Smartwatch,10,242.04,174.36,2420.4,676.8,55,25,Miami,PayPal
+TRX-1134,2023-01-02,Fashion,Jeans,10,51.22,36.5,512.2,147.2,161,25,Los Angeles,PayPal
+TRX-1135,2023-01-08,Home Decor,Wall Art,3,54.89,28.79,164.67,78.3,210,25,Los Angeles,Cash
+TRX-1136,2023-09-27,Electronics,Laptop,7,1258.4,906.15,8808.8,2465.75,81,25,New York,Debit Card
+TRX-1137,2023-04-24,Groceries,Honey,9,13.91,10.11,125.19,34.2,43,25,Miami,Cash
+TRX-1138,2024-03-09,Groceries,Quinoa,8,13.13,9.78,105.04,26.8,227,25,Houston,Credit Card
+TRX-1139,2023-06-14,Groceries,Quinoa,2,12.78,9.46,25.56,6.64,103,25,New York,PayPal
+TRX-1140,2023-07-15,Home Decor,Rug,6,250.27,148.63,1501.62,609.84,174,25,Houston,Debit Card
+TRX-1141,2024-01-05,Electronics,Bluetooth Speaker,9,62.81,35.72,565.29,243.81,131,25,Houston,Debit Card
+TRX-1142,2024-01-09,Fashion,Jacket,7,135.69,83.89,949.83,362.6,71,25,Chicago,Debit Card
+TRX-1143,2024-04-17,Home Decor,Candle Holder,11,24.26,12.33,266.86,131.23,261,25,New York,Credit Card
+TRX-1144,2024-02-20,Electronics,Smartphone,6,964.44,529.56,5786.64,2609.28,90,25,Miami,Credit Card
+TRX-1145,2024-04-26,Home Decor,Candle Holder,11,15.6,10.08,171.6,60.72,235,25,New York,Cash
+TRX-1146,2023-12-03,Home Decor,Lamp,3,59.95,36.22,179.85,71.19,273,25,Los Angeles,Credit Card
+TRX-1147,2023-04-26,Home Decor,Rug,10,204.4,111.46,2044.0,929.4,239,25,Miami,Credit Card
+TRX-1148,2024-04-16,Home Decor,Vase,5,36.57,20.41,182.85,80.8,198,25,Chicago,Credit Card
+TRX-1149,2024-01-15,Fashion,Jeans,3,70.84,44.82,212.52,78.06,42,25,New York,PayPal
+TRX-1150,2024-01-05,Groceries,Pasta,5,3.33,2.36,16.65,4.85,191,25,Miami,Credit Card
+TRX-1151,2023-02-11,Electronics,Laptop,11,1495.07,862.96,16445.77,6953.21,158,25,Houston,Debit Card
+TRX-1152,2023-02-28,Groceries,Olive Oil,9,24.8,16.63,223.2,73.53,197,25,Houston,Credit Card
+TRX-1153,2023-06-07,Home Decor,Candle Holder,11,32.04,19.53,352.44,137.61,42,25,Los Angeles,Debit Card
+TRX-1154,2024-01-27,Electronics,Smartphone,3,905.0,461.33,2715.0,1331.01,157,25,Chicago,Cash
+TRX-1155,2023-07-14,Electronics,Smartphone,3,879.55,549.22,2638.65,990.99,144,25,Miami,Cash
+TRX-1156,2023-08-24,Electronics,Headphones,1,181.07,136.18,181.07,44.89,68,25,Chicago,Debit Card
+TRX-1157,2023-01-11,Groceries,Quinoa,7,11.78,7.84,82.46,27.58,189,25,Los Angeles,Debit Card
+TRX-1158,2023-10-29,Home Decor,Vase,7,38.61,28.1,270.27,73.57,228,25,Miami,Credit Card
+TRX-1159,2023-02-09,Groceries,Honey,3,17.42,11.97,52.26,16.35,288,25,New York,PayPal
+TRX-1160,2023-05-01,Home Decor,Lamp,3,137.95,73.64,413.85,192.93,79,25,Los Angeles,Cash
+TRX-1161,2023-02-08,Fashion,Jeans,11,84.43,46.08,928.73,421.85,109,25,Houston,Debit Card
+TRX-1162,2023-11-16,Groceries,Quinoa,11,16.17,9.54,177.87,72.93,184,25,Chicago,PayPal
+TRX-1163,2023-10-30,Groceries,Coffee,5,22.11,12.69,110.55,47.1,53,25,Chicago,Credit Card
+TRX-1164,2023-02-09,Home Decor,Cushion,5,25.51,19.04,127.55,32.35,71,25,Miami,Debit Card
+TRX-1165,2023-08-19,Groceries,Olive Oil,1,33.95,18.31,33.95,15.64,125,25,Chicago,Debit Card
+TRX-1166,2024-01-01,Fashion,T-Shirt,6,31.3,16.76,187.8,87.24,67,25,Miami,PayPal
+TRX-1167,2023-09-25,Electronics,Laptop,9,2159.27,1083.05,19433.43,9685.98,102,25,Chicago,Cash
+TRX-1168,2023-01-27,Home Decor,Cushion,10,27.94,18.18,279.4,97.6,191,25,New York,Cash
+TRX-1169,2024-03-12,Electronics,Tablet,12,578.1,385.68,6937.2,2309.04,94,25,Chicago,Credit Card
+TRX-1170,2023-07-20,Fashion,Sneakers,11,108.58,61.72,1194.38,515.46,85,25,Miami,Credit Card
+TRX-1171,2023-12-10,Home Decor,Rug,3,209.04,112.74,627.12,288.9,296,25,New York,Debit Card
+TRX-1172,2023-06-24,Home Decor,Vase,4,36.91,25.88,147.64,44.12,274,25,Los Angeles,PayPal
+TRX-1173,2023-09-17,Fashion,Jeans,2,52.38,27.7,104.76,49.36,297,25,New York,Cash
+TRX-1174,2024-01-30,Fashion,Hoodie,12,44.24,31.3,530.88,155.28,102,25,Houston,Credit Card
+TRX-1175,2023-11-09,Groceries,Honey,8,16.73,11.41,133.84,42.56,167,25,Houston,PayPal
+TRX-1176,2023-07-08,Fashion,Sneakers,4,198.94,107.59,795.76,365.4,251,25,Houston,Cash
+TRX-1177,2024-02-15,Groceries,Olive Oil,4,35.4,17.91,141.6,69.96,96,25,Chicago,Credit Card
+TRX-1178,2024-03-11,Groceries,Honey,9,14.32,10.44,128.88,34.92,84,25,Chicago,Credit Card
+TRX-1179,2023-02-16,Fashion,Sneakers,7,118.56,71.45,829.92,329.77,136,25,Houston,Cash
+TRX-1180,2023-07-17,Electronics,Headphones,4,91.37,55.33,365.48,144.16,67,25,Chicago,PayPal
+TRX-1181,2023-06-21,Electronics,Smartwatch,11,458.79,243.08,5046.69,2372.81,93,25,Los Angeles,Credit Card
+TRX-1182,2023-08-29,Home Decor,Cushion,12,33.42,23.92,401.04,114.0,247,25,Miami,Credit Card
+TRX-1183,2024-04-26,Electronics,Smartphone,9,898.48,476.78,8086.32,3795.3,291,25,Houston,Credit Card
+TRX-1184,2023-11-24,Home Decor,Wall Art,7,58.79,44.09,411.53,102.9,257,25,New York,Credit Card
+TRX-1185,2023-05-04,Groceries,Olive Oil,10,31.43,18.04,314.3,133.9,93,25,Chicago,Debit Card
+TRX-1186,2023-12-07,Electronics,Tablet,3,544.78,320.56,1634.34,672.66,70,25,Miami,Cash
+TRX-1187,2023-10-11,Electronics,Tablet,9,663.99,358.82,5975.91,2746.53,31,25,Houston,Debit Card
+TRX-1188,2023-01-09,Electronics,Bluetooth Speaker,12,77.04,49.34,924.48,332.4,200,25,New York,Cash
+TRX-1189,2024-01-12,Fashion,Socks Pack,10,15.88,11.57,158.8,43.1,190,25,Los Angeles,Credit Card
+TRX-1190,2023-08-26,Home Decor,Rug,11,187.95,107.4,2067.45,886.05,264,25,Los Angeles,PayPal
+TRX-1191,2023-04-14,Electronics,Bluetooth Speaker,5,111.5,68.81,557.5,213.45,47,25,Los Angeles,Credit Card
+TRX-1192,2023-08-31,Home Decor,Lamp,9,121.38,60.92,1092.42,544.14,150,25,New York,PayPal
+TRX-1193,2023-06-19,Home Decor,Lamp,11,108.98,81.73,1198.78,299.75,158,25,New York,Cash
+TRX-1194,2023-06-23,Groceries,Pasta,7,6.22,3.23,43.54,20.93,118,25,Houston,Debit Card
+TRX-1195,2023-02-10,Home Decor,Rug,7,132.17,97.34,925.19,243.81,243,25,Miami,PayPal
+TRX-1196,2023-06-06,Home Decor,Lamp,5,55.31,36.16,276.55,95.75,253,25,Miami,Debit Card
+TRX-1197,2024-03-21,Fashion,Socks Pack,12,15.23,9.44,182.76,69.48,198,25,Miami,Debit Card
+TRX-1198,2023-12-10,Home Decor,Candle Holder,2,48.42,24.66,96.84,47.52,235,25,Chicago,PayPal
+TRX-1199,2023-01-18,Electronics,Laptop,8,2022.17,1139.47,16177.36,7061.6,86,25,New York,PayPal
+TRX-1200,2023-03-20,Home Decor,Lamp,10,89.89,52.97,898.9,369.2,250,25,Chicago,Cash
+TRX-1201,2023-06-10,Groceries,Coffee,7,22.95,13.74,160.65,64.47,165,25,Los Angeles,Credit Card
+TRX-1202,2023-03-02,Electronics,Bluetooth Speaker,9,65.33,39.3,587.97,234.27,155,25,Chicago,Debit Card
+TRX-1203,2023-04-13,Fashion,Hoodie,8,55.47,28.57,443.76,215.2,84,25,Los Angeles,Credit Card
+TRX-1204,2024-02-19,Groceries,Organic Tea,2,22.55,13.99,45.1,17.12,191,25,Chicago,Credit Card
+TRX-1205,2023-11-23,Home Decor,Lamp,12,145.8,81.08,1749.6,776.64,107,25,Chicago,PayPal
+TRX-1206,2023-01-14,Electronics,Laptop,8,1636.95,1116.83,13095.6,4160.96,206,25,Miami,Cash
+TRX-1207,2023-06-08,Groceries,Olive Oil,2,22.93,11.95,45.86,21.96,231,25,Houston,Debit Card
+TRX-1208,2023-02-07,Groceries,Olive Oil,11,22.01,11.11,242.11,119.9,249,25,Houston,Cash
+TRX-1209,2023-08-10,Fashion,Hoodie,3,55.94,39.19,167.82,50.25,284,25,New York,Credit Card
+TRX-1210,2023-04-26,Fashion,Sneakers,12,78.63,51.53,943.56,325.2,195,25,Miami,Cash
+TRX-1211,2023-03-06,Electronics,Smartwatch,5,334.08,169.63,1670.4,822.25,180,25,Miami,Credit Card
+TRX-1212,2023-11-16,Fashion,Hoodie,11,67.93,48.25,747.23,216.48,191,25,Miami,Credit Card
+TRX-1213,2023-05-16,Electronics,Smartphone,10,723.46,413.64,7234.6,3098.2,127,25,Miami,Debit Card
+TRX-1214,2023-06-04,Electronics,Headphones,11,233.62,138.9,2569.82,1041.92,266,25,Los Angeles,Debit Card
+TRX-1215,2023-08-01,Home Decor,Cushion,8,15.38,11.46,123.04,31.36,269,25,Houston,PayPal
+TRX-1216,2024-01-11,Home Decor,Rug,6,152.45,80.11,914.7,434.04,200,25,Houston,PayPal
+TRX-1217,2023-03-04,Home Decor,Rug,8,211.19,138.63,1689.52,580.48,158,25,Houston,PayPal
+TRX-1218,2023-08-03,Fashion,T-Shirt,10,21.11,10.76,211.1,103.5,147,25,Los Angeles,Cash
+TRX-1219,2023-08-28,Home Decor,Wall Art,9,133.63,81.05,1202.67,473.22,276,25,Chicago,Debit Card
+TRX-1220,2023-04-21,Electronics,Smartphone,4,1130.5,683.57,4522.0,1787.72,206,25,New York,Credit Card
+TRX-1221,2023-08-29,Home Decor,Cushion,11,41.49,21.95,456.39,214.94,165,25,Miami,Credit Card
+TRX-1222,2024-01-27,Electronics,Headphones,6,94.14,63.39,564.84,184.5,230,25,Chicago,Credit Card
+TRX-1223,2023-05-28,Groceries,Coffee,9,19.68,13.7,177.12,53.82,58,25,Houston,Debit Card
+TRX-1224,2023-07-21,Home Decor,Rug,2,214.75,155.26,429.5,118.98,219,25,Chicago,Cash
+TRX-1225,2023-01-24,Fashion,Jeans,1,72.87,46.09,72.87,26.78,48,25,Los Angeles,Cash
+TRX-1226,2023-03-13,Groceries,Olive Oil,9,29.06,16.85,261.54,109.89,188,25,Miami,Cash
+TRX-1227,2023-10-31,Fashion,Jacket,5,270.92,149.06,1354.6,609.3,197,25,Miami,Debit Card
+TRX-1228,2023-02-26,Home Decor,Cushion,11,40.99,26.31,450.89,161.48,232,25,Miami,Cash
+TRX-1229,2023-10-23,Electronics,Tablet,10,681.89,344.92,6818.9,3369.7,136,25,New York,Debit Card
+TRX-1230,2023-03-17,Fashion,Hoodie,7,67.39,38.87,471.73,199.64,147,25,New York,Credit Card
+TRX-1231,2023-12-20,Fashion,T-Shirt,7,26.48,16.62,185.36,69.02,127,25,Houston,Debit Card
+TRX-1232,2023-12-06,Electronics,Bluetooth Speaker,6,53.33,36.9,319.98,98.58,268,25,Miami,Debit Card
+TRX-1233,2023-07-01,Home Decor,Wall Art,9,94.99,56.77,854.91,343.98,156,25,Miami,Debit Card
+TRX-1234,2024-01-30,Fashion,Jeans,5,52.47,34.77,262.35,88.5,172,25,Los Angeles,Debit Card
+TRX-1235,2023-05-21,Home Decor,Cushion,12,33.17,16.98,398.04,194.28,165,25,New York,Debit Card
+TRX-1236,2023-01-22,Groceries,Honey,5,25.41,13.64,127.05,58.85,172,25,New York,Cash
+TRX-1237,2024-02-28,Groceries,Quinoa,4,9.06,5.54,36.24,14.08,164,25,Miami,Cash
+TRX-1238,2023-01-26,Fashion,T-Shirt,4,32.92,19.24,131.68,54.72,141,25,Los Angeles,Credit Card
+TRX-1239,2024-01-30,Electronics,Headphones,11,135.4,83.03,1489.4,576.07,89,25,New York,PayPal
+TRX-1240,2023-11-30,Groceries,Quinoa,8,18.4,9.61,147.2,70.32,124,25,Chicago,Cash
+TRX-1241,2023-10-21,Home Decor,Candle Holder,11,16.56,9.01,182.16,83.05,137,25,Miami,Credit Card
+TRX-1242,2024-03-04,Fashion,Jacket,1,196.69,138.22,196.69,58.47,232,25,Houston,PayPal
+TRX-1243,2024-04-20,Home Decor,Vase,2,25.94,15.28,51.88,21.32,199,25,Chicago,Debit Card
+TRX-1244,2024-02-19,Groceries,Organic Tea,4,21.99,13.51,87.96,33.92,83,25,Chicago,PayPal
+TRX-1245,2023-06-22,Groceries,Quinoa,12,7.92,5.54,95.04,28.56,169,25,Miami,PayPal
+TRX-1246,2023-09-21,Fashion,Hoodie,7,88.07,45.68,616.49,296.73,190,25,New York,Debit Card
+TRX-1247,2023-01-04,Electronics,Laptop,4,1949.08,1192.67,7796.32,3025.64,159,25,Houston,PayPal
+TRX-1248,2023-10-21,Groceries,Honey,12,20.6,13.63,247.2,83.64,23,25,Chicago,Cash
+TRX-1249,2023-07-27,Fashion,T-Shirt,3,32.55,20.02,97.65,37.59,284,25,Chicago,Credit Card
+TRX-1250,2023-09-02,Home Decor,Lamp,3,97.2,66.88,291.6,90.96,105,25,Houston,Cash
+TRX-1251,2024-02-15,Groceries,Quinoa,9,11.9,7.3,107.1,41.4,132,25,Los Angeles,Credit Card
+TRX-1252,2023-02-27,Groceries,Olive Oil,10,27.85,20.56,278.5,72.9,51,25,Miami,PayPal
+TRX-1253,2023-12-15,Fashion,Jeans,2,60.71,36.48,121.42,48.46,133,25,Miami,Debit Card
+TRX-1254,2023-09-20,Electronics,Tablet,3,454.04,339.1,1362.12,344.82,239,25,Houston,Credit Card
+TRX-1255,2023-05-11,Groceries,Quinoa,7,15.97,8.84,111.79,49.91,24,25,Los Angeles,Credit Card
+TRX-1256,2024-04-23,Electronics,Headphones,1,113.55,84.45,113.55,29.1,64,25,Houston,Credit Card
+TRX-1257,2024-01-09,Home Decor,Cushion,11,18.97,13.6,208.67,59.07,234,25,Chicago,Debit Card
+TRX-1258,2024-03-23,Groceries,Pasta,11,3.79,2.13,41.69,18.26,87,25,Chicago,Credit Card
+TRX-1259,2024-03-03,Fashion,Hoodie,4,44.16,31.79,176.64,49.48,27,25,New York,Cash
+TRX-1260,2024-02-26,Groceries,Quinoa,7,13.27,8.31,92.89,34.72,140,25,Los Angeles,Debit Card
+TRX-1261,2024-01-27,Home Decor,Wall Art,12,82.26,42.05,987.12,482.52,75,25,New York,Debit Card
+TRX-1262,2023-08-17,Electronics,Laptop,1,1209.48,882.43,1209.48,327.05,53,25,Los Angeles,Credit Card
+TRX-1263,2023-03-13,Groceries,Pasta,1,2.47,1.7,2.47,0.77,286,25,Chicago,PayPal
+TRX-1264,2023-05-02,Home Decor,Rug,6,254.48,143.71,1526.88,664.62,178,25,Los Angeles,PayPal
+TRX-1265,2024-03-26,Groceries,Honey,10,13.86,8.2,138.6,56.6,109,25,Houston,Debit Card
+TRX-1266,2023-06-13,Electronics,Smartwatch,9,432.15,244.16,3889.35,1691.91,234,25,Houston,PayPal
+TRX-1267,2024-03-10,Home Decor,Cushion,4,22.94,13.68,91.76,37.04,141,25,Chicago,PayPal
+TRX-1268,2023-09-29,Groceries,Coffee,9,26.93,13.62,242.37,119.79,89,25,Houston,PayPal
+TRX-1269,2024-03-09,Home Decor,Wall Art,8,62.92,46.42,503.36,132.0,211,25,New York,PayPal
+TRX-1270,2024-03-23,Electronics,Smartwatch,1,323.53,187.72,323.53,135.81,66,25,Los Angeles,PayPal
+TRX-1271,2023-04-19,Groceries,Organic Tea,1,20.99,13.69,20.99,7.3,126,25,New York,Debit Card
+TRX-1272,2023-10-10,Fashion,Socks Pack,4,15.93,11.04,63.72,19.56,190,25,Chicago,Debit Card
+TRX-1273,2023-09-20,Groceries,Olive Oil,6,29.91,19.73,179.46,61.08,278,25,Houston,Credit Card
+TRX-1274,2023-01-24,Groceries,Honey,7,20.76,13.31,145.32,52.15,136,25,Los Angeles,Credit Card
+TRX-1275,2023-06-01,Home Decor,Rug,7,325.51,190.87,2278.57,942.48,101,25,Los Angeles,Cash
+TRX-1276,2023-12-02,Fashion,Jacket,9,157.48,106.98,1417.32,454.5,193,25,Chicago,Debit Card
+TRX-1277,2023-03-13,Groceries,Pasta,3,2.78,1.5,8.34,3.84,277,25,Los Angeles,Credit Card
+TRX-1278,2023-07-31,Electronics,Smartphone,1,1208.36,683.56,1208.36,524.8,99,25,Los Angeles,Credit Card
+TRX-1279,2023-11-13,Fashion,T-Shirt,1,21.5,13.28,21.5,8.22,276,25,Houston,Credit Card
+TRX-1280,2024-01-05,Electronics,Tablet,9,471.42,360.33,4242.78,999.81,161,25,Miami,Cash
+TRX-1281,2023-02-24,Electronics,Tablet,3,731.11,412.63,2193.33,955.44,76,25,Miami,PayPal
+TRX-1282,2023-05-17,Fashion,Jeans,6,68.95,46.69,413.7,133.56,227,25,New York,Cash
+TRX-1283,2023-06-03,Groceries,Pasta,4,5.38,2.7,21.52,10.72,67,25,New York,Credit Card
+TRX-1284,2023-01-05,Groceries,Pasta,11,3.48,2.13,38.28,14.85,106,25,New York,Debit Card
+TRX-1285,2024-04-03,Groceries,Quinoa,2,14.77,8.71,29.54,12.12,298,25,New York,PayPal
+TRX-1286,2024-04-18,Fashion,Socks Pack,1,22.66,13.88,22.66,8.78,67,25,Chicago,Credit Card
+TRX-1287,2024-01-21,Fashion,Sneakers,3,59.39,41.1,178.17,54.87,230,25,New York,Cash
+TRX-1288,2023-12-13,Fashion,Hoodie,7,51.27,27.21,358.89,168.42,192,25,Houston,PayPal
+TRX-1289,2023-08-12,Electronics,Tablet,2,615.44,399.09,1230.88,432.7,146,25,New York,Cash
+TRX-1290,2023-09-09,Groceries,Honey,8,9.31,6.24,74.48,24.56,138,25,Chicago,Debit Card
+TRX-1291,2024-01-31,Groceries,Organic Tea,2,20.8,11.8,41.6,18.0,179,25,Los Angeles,Credit Card
+TRX-1292,2023-03-20,Electronics,Smartwatch,11,297.45,165.42,3271.95,1452.33,218,25,Chicago,Cash
+TRX-1293,2024-01-25,Electronics,Smartphone,6,608.68,401.56,3652.08,1242.72,162,25,New York,PayPal
+TRX-1294,2023-07-28,Electronics,Laptop,9,1643.23,972.39,14789.07,6037.56,73,25,New York,Credit Card
+TRX-1295,2024-03-18,Home Decor,Rug,6,125.51,73.03,753.06,314.88,221,25,New York,Cash
+TRX-1296,2024-04-08,Groceries,Pasta,9,6.04,3.34,54.36,24.3,145,25,Miami,PayPal
+TRX-1297,2023-03-16,Groceries,Organic Tea,8,9.65,6.39,77.2,26.08,54,25,Los Angeles,Debit Card
+TRX-1298,2023-05-09,Home Decor,Cushion,6,29.57,16.0,177.42,81.42,150,25,Houston,PayPal
+TRX-1299,2023-06-20,Groceries,Coffee,7,12.2,9.35,85.4,19.95,217,25,Chicago,Debit Card
+TRX-1300,2023-03-11,Home Decor,Cushion,10,50.03,26.31,500.3,237.2,173,25,Chicago,PayPal
+TRX-1301,2023-05-30,Groceries,Honey,6,11.71,7.42,70.26,25.74,275,25,Miami,PayPal
+TRX-1302,2023-02-28,Home Decor,Cushion,6,28.88,15.61,173.28,79.62,126,25,Miami,PayPal
+TRX-1303,2024-02-13,Electronics,Bluetooth Speaker,8,95.32,53.08,762.56,337.92,171,25,New York,Debit Card
+TRX-1304,2023-03-20,Groceries,Organic Tea,11,16.65,11.33,183.15,58.52,235,25,Houston,Credit Card
+TRX-1305,2024-04-17,Groceries,Olive Oil,9,27.17,17.19,244.53,89.82,235,25,Miami,Credit Card
+TRX-1306,2024-04-13,Home Decor,Candle Holder,11,38.91,23.22,428.01,172.59,62,25,New York,PayPal
+TRX-1307,2023-12-13,Home Decor,Wall Art,11,95.51,71.76,1050.61,261.25,223,25,Chicago,Debit Card
+TRX-1308,2023-09-23,Electronics,Smartphone,12,625.21,429.58,7502.52,2347.56,131,25,Houston,Cash
+TRX-1309,2023-03-19,Groceries,Pasta,9,5.68,3.32,51.12,21.24,197,25,New York,Debit Card
+TRX-1310,2024-03-01,Electronics,Smartwatch,2,378.07,191.6,756.14,372.94,100,25,Chicago,Cash
+TRX-1311,2023-09-01,Home Decor,Cushion,6,42.77,25.69,256.62,102.48,73,25,Houston,Debit Card
+TRX-1312,2023-01-12,Home Decor,Vase,2,44.83,24.01,89.66,41.64,203,25,New York,PayPal
+TRX-1313,2023-08-07,Fashion,Hoodie,9,35.63,25.23,320.67,93.6,257,25,Los Angeles,Debit Card
+TRX-1314,2024-01-13,Fashion,Jeans,1,75.99,47.42,75.99,28.57,130,25,Houston,Debit Card
+TRX-1315,2024-02-19,Groceries,Coffee,12,21.73,15.05,260.76,80.16,50,25,Miami,Credit Card
+TRX-1316,2023-12-10,Fashion,Sneakers,5,101.79,62.82,508.95,194.85,275,25,Miami,Cash
+TRX-1317,2024-03-08,Groceries,Olive Oil,6,21.93,15.89,131.58,36.24,258,25,Miami,PayPal
+TRX-1318,2023-03-02,Home Decor,Rug,6,252.51,142.62,1515.06,659.34,146,25,Chicago,Credit Card
+TRX-1319,2023-11-02,Fashion,Sneakers,7,146.76,88.54,1027.32,407.54,93,25,Miami,Debit Card
+TRX-1320,2024-04-21,Groceries,Organic Tea,11,16.54,9.87,181.94,73.37,107,25,Miami,PayPal
+TRX-1321,2023-11-14,Groceries,Honey,8,10.82,7.12,86.56,29.6,49,25,Chicago,Credit Card
+TRX-1322,2023-09-16,Groceries,Organic Tea,9,10.9,6.95,98.1,35.55,274,25,Houston,Debit Card
+TRX-1323,2023-10-17,Groceries,Quinoa,2,14.84,9.04,29.68,11.6,43,25,Los Angeles,Cash
+TRX-1324,2023-10-17,Electronics,Smartwatch,8,259.08,172.48,2072.64,692.8,275,25,Miami,Credit Card
+TRX-1325,2023-10-05,Electronics,Smartwatch,6,426.88,227.51,2561.28,1196.22,45,25,Houston,PayPal
+TRX-1326,2023-06-02,Groceries,Coffee,4,27.0,15.36,108.0,46.56,42,25,Houston,Cash
+TRX-1327,2023-04-18,Home Decor,Vase,4,56.22,28.17,224.88,112.2,205,25,Miami,Debit Card
+TRX-1328,2024-02-17,Fashion,Hoodie,4,34.93,24.18,139.72,43.0,56,25,Miami,Cash
+TRX-1329,2023-05-30,Home Decor,Rug,12,206.74,135.43,2480.88,855.72,166,25,Miami,Cash
+TRX-1330,2023-05-22,Electronics,Laptop,1,2192.43,1185.11,2192.43,1007.32,93,25,Los Angeles,PayPal
+TRX-1331,2023-07-21,Fashion,Socks Pack,11,12.11,8.22,133.21,42.79,269,25,Los Angeles,Cash
+TRX-1332,2023-07-26,Groceries,Pasta,2,4.11,2.36,8.22,3.5,291,25,Chicago,Cash
+TRX-1333,2023-02-17,Groceries,Pasta,12,2.58,1.98,30.96,7.2,252,25,Chicago,Credit Card
+TRX-1334,2023-05-18,Groceries,Organic Tea,8,27.56,14.68,220.48,103.04,187,25,Chicago,Cash
+TRX-1335,2024-01-26,Fashion,Hoodie,11,84.39,45.57,928.29,427.02,43,25,New York,Credit Card
+TRX-1336,2023-08-22,Groceries,Coffee,8,17.56,9.24,140.48,66.56,22,25,Houston,PayPal
+TRX-1337,2023-02-17,Fashion,Socks Pack,5,15.34,8.02,76.7,36.6,209,25,Chicago,Credit Card
+TRX-1338,2023-11-17,Home Decor,Candle Holder,7,33.07,23.36,231.49,67.97,179,25,Los Angeles,Debit Card
+TRX-1339,2023-03-09,Electronics,Bluetooth Speaker,2,50.38,34.76,100.76,31.24,143,25,Miami,Debit Card
+TRX-1340,2023-12-22,Electronics,Smartphone,7,1139.43,608.68,7976.01,3715.25,90,25,Houston,Credit Card
+TRX-1341,2023-06-10,Fashion,Jacket,2,109.86,58.93,219.72,101.86,216,25,Chicago,PayPal
+TRX-1342,2023-09-29,Groceries,Organic Tea,2,20.26,11.42,40.52,17.68,32,25,Miami,PayPal
+TRX-1343,2024-04-15,Groceries,Honey,3,20.49,11.78,61.47,26.13,237,25,Miami,Debit Card
+TRX-1344,2023-10-29,Fashion,T-Shirt,2,32.78,23.45,65.56,18.66,224,25,Chicago,Debit Card
+TRX-1345,2023-10-11,Home Decor,Wall Art,4,69.73,39.82,278.92,119.64,171,25,New York,Cash
+TRX-1346,2023-06-01,Fashion,Hoodie,7,54.72,38.21,383.04,115.57,50,25,Los Angeles,Debit Card
+TRX-1347,2023-09-28,Groceries,Coffee,2,18.18,10.41,36.36,15.54,34,25,Chicago,Cash
+TRX-1348,2023-10-07,Fashion,Jacket,6,231.05,136.08,1386.3,569.82,112,25,Houston,Credit Card
+TRX-1349,2024-04-17,Electronics,Tablet,1,390.92,263.51,390.92,127.41,59,25,Houston,Cash
+TRX-1350,2023-10-03,Groceries,Pasta,9,4.22,3.11,37.98,9.99,99,25,Chicago,Credit Card
+TRX-1351,2023-10-02,Home Decor,Vase,3,43.76,30.34,131.28,40.26,194,25,Houston,Credit Card
+TRX-1352,2023-01-30,Home Decor,Candle Holder,4,30.38,15.44,121.52,59.76,151,25,New York,Debit Card
+TRX-1353,2024-01-15,Electronics,Headphones,11,148.88,111.23,1637.68,414.15,108,25,New York,Credit Card
+TRX-1354,2023-09-25,Fashion,Socks Pack,6,8.42,5.11,50.52,19.86,288,25,Chicago,PayPal
+TRX-1355,2024-03-29,Home Decor,Wall Art,12,152.88,79.98,1834.56,874.8,78,25,New York,Cash
+TRX-1356,2023-11-18,Groceries,Honey,10,15.12,10.19,151.2,49.3,59,25,Houston,Debit Card
+TRX-1357,2023-03-22,Home Decor,Vase,6,50.89,29.99,305.34,125.4,154,25,New York,Credit Card
+TRX-1358,2023-05-06,Fashion,Socks Pack,1,13.43,10.09,13.43,3.34,52,25,Houston,Cash
+TRX-1359,2023-10-11,Groceries,Organic Tea,1,13.39,6.79,13.39,6.6,243,25,Los Angeles,Cash
+TRX-1360,2023-10-20,Fashion,Jacket,2,215.78,141.59,431.56,148.38,218,25,New York,Credit Card
+TRX-1361,2023-02-05,Fashion,Jeans,7,105.61,53.15,739.27,367.22,261,25,Chicago,Cash
+TRX-1362,2023-05-30,Home Decor,Vase,4,41.24,31.59,164.96,38.6,181,25,Miami,PayPal
+TRX-1363,2024-01-11,Groceries,Honey,4,17.65,10.73,70.6,27.68,151,25,Los Angeles,Credit Card
+TRX-1364,2024-03-25,Groceries,Coffee,12,15.93,10.33,191.16,67.2,22,25,Chicago,Credit Card
+TRX-1365,2023-05-02,Groceries,Quinoa,9,11.48,8.36,103.32,28.08,235,25,Houston,Credit Card
+TRX-1366,2024-04-04,Fashion,Socks Pack,4,10.38,7.8,41.52,10.32,292,25,Houston,Cash
+TRX-1367,2023-11-23,Groceries,Quinoa,3,6.16,4.51,18.48,4.95,228,25,New York,Credit Card
+TRX-1368,2024-03-11,Groceries,Quinoa,5,14.35,9.79,71.75,22.8,186,25,Houston,Cash
+TRX-1369,2023-03-11,Home Decor,Cushion,4,20.88,15.44,83.52,21.76,81,25,Los Angeles,Credit Card
+TRX-1370,2023-07-03,Fashion,Jacket,9,153.08,96.61,1377.72,508.23,127,25,Houston,Cash
+TRX-1371,2023-06-05,Groceries,Honey,11,17.48,12.82,192.28,51.26,39,25,Los Angeles,Cash
+TRX-1372,2023-09-20,Fashion,T-Shirt,7,40.88,20.67,286.16,141.47,48,25,Chicago,Cash
+TRX-1373,2024-01-19,Fashion,T-Shirt,9,46.09,24.28,414.81,196.29,148,25,New York,Debit Card
+TRX-1374,2023-03-08,Electronics,Laptop,4,1139.79,848.58,4559.16,1164.84,127,25,Houston,Cash
+TRX-1375,2023-01-12,Electronics,Tablet,2,713.21,367.22,1426.42,691.98,61,25,Los Angeles,Debit Card
+TRX-1376,2023-03-04,Fashion,T-Shirt,6,44.34,23.58,266.04,124.56,45,25,Houston,Credit Card
+TRX-1377,2023-01-16,Fashion,Hoodie,8,59.62,32.99,476.96,213.04,217,25,Houston,PayPal
+TRX-1378,2024-03-28,Home Decor,Wall Art,8,138.29,92.66,1106.32,365.04,98,25,New York,PayPal
+TRX-1379,2023-02-14,Home Decor,Cushion,1,30.74,18.24,30.74,12.5,172,25,Houston,PayPal
+TRX-1380,2023-11-19,Groceries,Organic Tea,4,21.24,11.43,84.96,39.24,35,25,Houston,Cash
+TRX-1381,2023-09-15,Groceries,Olive Oil,10,33.47,21.72,334.7,117.5,184,25,Houston,Cash
+TRX-1382,2023-01-30,Fashion,T-Shirt,5,21.48,14.78,107.4,33.5,266,25,Miami,Cash
+TRX-1383,2023-10-01,Fashion,Jeans,5,50.15,28.5,250.75,108.25,53,25,Los Angeles,Debit Card
+TRX-1384,2023-12-24,Home Decor,Wall Art,12,58.46,34.09,701.52,292.44,201,25,Miami,Credit Card
+TRX-1385,2024-03-04,Home Decor,Rug,4,235.32,138.9,941.28,385.68,278,25,Miami,Cash
+TRX-1386,2023-04-23,Fashion,Jacket,10,72.06,53.8,720.6,182.6,30,25,Miami,Debit Card
+TRX-1387,2023-06-24,Electronics,Smartwatch,3,348.43,241.79,1045.29,319.92,117,25,Chicago,Credit Card
+TRX-1388,2024-03-09,Electronics,Laptop,2,2009.33,1034.64,4018.66,1949.38,297,25,Chicago,Credit Card
+TRX-1389,2023-06-22,Home Decor,Candle Holder,2,37.86,24.01,75.72,27.7,182,25,Chicago,PayPal
+TRX-1390,2023-11-29,Fashion,Socks Pack,8,26.87,14.49,214.96,99.04,184,25,Los Angeles,Cash
+TRX-1391,2024-01-11,Fashion,Socks Pack,5,15.49,10.89,77.45,23.0,175,25,Los Angeles,PayPal
+TRX-1392,2023-01-17,Electronics,Bluetooth Speaker,10,121.88,77.43,1218.8,444.5,113,25,Miami,Cash
+TRX-1393,2023-06-19,Fashion,Socks Pack,3,20.85,10.66,62.55,30.57,66,25,Los Angeles,Cash
+TRX-1394,2023-12-10,Home Decor,Wall Art,12,139.95,70.89,1679.4,828.72,189,25,Houston,Credit Card
+TRX-1395,2024-02-07,Home Decor,Wall Art,5,53.84,39.96,269.2,69.4,80,25,New York,Credit Card
+TRX-1396,2023-09-10,Groceries,Pasta,7,6.33,3.2,44.31,21.91,216,25,Chicago,Debit Card
+TRX-1397,2023-04-26,Electronics,Headphones,11,219.68,128.87,2416.48,998.91,102,25,Houston,Credit Card
+TRX-1398,2023-02-07,Electronics,Smartwatch,2,225.4,152.01,450.8,146.78,203,25,Los Angeles,Debit Card
+TRX-1399,2023-06-23,Fashion,Socks Pack,2,11.27,5.75,22.54,11.04,275,25,New York,Debit Card
+TRX-1400,2023-06-19,Fashion,Hoodie,2,65.83,46.69,131.66,38.28,133,25,Los Angeles,Debit Card
+TRX-1401,2023-07-21,Home Decor,Candle Holder,1,18.75,12.79,18.75,5.96,280,25,Los Angeles,Credit Card
+TRX-1402,2023-11-17,Home Decor,Vase,11,41.92,27.83,461.12,154.99,264,25,Los Angeles,Credit Card
+TRX-1403,2023-08-31,Electronics,Laptop,2,1306.2,868.33,2612.4,875.74,87,25,Chicago,Debit Card
+TRX-1404,2023-10-06,Groceries,Pasta,11,5.47,3.68,60.17,19.69,217,25,Los Angeles,Cash
+TRX-1405,2023-08-27,Groceries,Honey,8,9.97,7.49,79.76,19.84,156,25,Los Angeles,Cash
+TRX-1406,2023-12-09,Electronics,Laptop,2,1945.52,1100.89,3891.04,1689.26,204,25,Miami,Debit Card
+TRX-1407,2023-08-03,Fashion,Hoodie,9,34.29,21.83,308.61,112.14,264,25,Miami,PayPal
+TRX-1408,2023-01-18,Groceries,Honey,12,12.81,6.63,153.72,74.16,275,25,Miami,PayPal
+TRX-1409,2024-02-18,Electronics,Headphones,4,133.84,67.29,535.36,266.2,124,25,Los Angeles,Credit Card
+TRX-1410,2023-03-17,Groceries,Coffee,11,28.69,17.88,315.59,118.91,151,25,Chicago,Credit Card
+TRX-1411,2023-09-24,Electronics,Headphones,5,178.16,105.64,890.8,362.6,259,25,New York,Debit Card
+TRX-1412,2024-01-24,Electronics,Headphones,10,110.21,64.96,1102.1,452.5,71,25,New York,Credit Card
+TRX-1413,2023-07-16,Home Decor,Rug,5,350.78,183.22,1753.9,837.8,273,25,Miami,Debit Card
+TRX-1414,2023-12-15,Electronics,Laptop,10,1274.87,910.17,12748.7,3647.0,225,25,New York,Debit Card
+TRX-1415,2024-04-04,Home Decor,Candle Holder,5,21.94,12.04,109.7,49.5,215,25,New York,Cash
+TRX-1416,2023-12-17,Home Decor,Lamp,12,76.98,46.82,923.76,361.92,68,25,Los Angeles,PayPal
+TRX-1417,2024-01-09,Home Decor,Candle Holder,5,29.17,15.53,145.85,68.2,238,25,Miami,Credit Card
+TRX-1418,2023-09-06,Fashion,Jacket,12,133.51,71.14,1602.12,748.44,282,25,Chicago,Credit Card
+TRX-1419,2024-02-04,Fashion,T-Shirt,3,24.28,14.67,72.84,28.83,295,25,Miami,Credit Card
+TRX-1420,2023-05-08,Fashion,Jeans,1,80.14,55.63,80.14,24.51,45,25,Houston,Credit Card
+TRX-1421,2023-09-16,Home Decor,Candle Holder,8,17.73,11.38,141.84,50.8,225,25,New York,Credit Card
+TRX-1422,2023-10-28,Fashion,Sneakers,8,119.66,74.22,957.28,363.52,201,25,Chicago,PayPal
+TRX-1423,2023-07-17,Home Decor,Candle Holder,1,30.16,22.12,30.16,8.04,54,25,Los Angeles,PayPal
+TRX-1424,2023-07-29,Fashion,Socks Pack,11,10.47,7.25,115.17,35.42,281,25,New York,Credit Card
+TRX-1425,2023-04-25,Groceries,Organic Tea,1,19.74,11.47,19.74,8.27,158,25,Miami,Cash
+TRX-1426,2023-05-10,Home Decor,Cushion,8,52.92,27.91,423.36,200.08,133,25,Houston,Cash
+TRX-1427,2024-03-07,Groceries,Olive Oil,11,19.12,11.53,210.32,83.49,210,25,Miami,Cash
+TRX-1428,2023-11-24,Home Decor,Candle Holder,5,13.23,9.84,66.15,16.95,191,25,Chicago,Cash
+TRX-1429,2024-02-17,Home Decor,Wall Art,1,58.73,31.99,58.73,26.74,235,25,Chicago,PayPal
+TRX-1430,2023-07-27,Electronics,Bluetooth Speaker,7,82.68,54.87,578.76,194.67,221,25,New York,PayPal
+TRX-1431,2024-02-06,Home Decor,Candle Holder,11,35.84,20.13,394.24,172.81,262,25,Chicago,Cash
+TRX-1432,2023-08-30,Fashion,Socks Pack,2,19.63,13.76,39.26,11.74,93,25,Chicago,PayPal
+TRX-1433,2024-03-22,Home Decor,Candle Holder,12,14.74,9.52,176.88,62.64,175,25,Houston,Cash
+TRX-1434,2023-08-29,Home Decor,Lamp,2,105.81,65.13,211.62,81.36,55,25,Miami,Credit Card
+TRX-1435,2023-09-29,Groceries,Organic Tea,7,19.07,10.0,133.49,63.49,175,25,Houston,Credit Card
+TRX-1436,2024-04-02,Fashion,Jeans,10,91.98,59.73,919.8,322.5,254,25,Los Angeles,Cash
+TRX-1437,2023-06-10,Fashion,T-Shirt,3,30.15,17.31,90.45,38.52,56,25,New York,Debit Card
+TRX-1438,2023-09-08,Home Decor,Wall Art,3,114.72,80.9,344.16,101.46,72,25,Los Angeles,Debit Card
+TRX-1439,2023-01-20,Groceries,Pasta,1,3.74,2.29,3.74,1.45,131,25,Chicago,Credit Card
+TRX-1440,2024-01-11,Home Decor,Rug,11,153.75,86.68,1691.25,737.77,146,25,Los Angeles,Cash
+TRX-1441,2023-03-27,Home Decor,Wall Art,5,46.63,28.22,233.15,92.05,58,25,New York,Cash
+TRX-1442,2023-08-11,Home Decor,Cushion,6,42.18,24.56,253.08,105.72,92,25,Chicago,Debit Card
+TRX-1443,2023-01-10,Home Decor,Wall Art,7,64.22,33.19,449.54,217.21,139,25,Los Angeles,PayPal
+TRX-1444,2023-07-07,Fashion,Socks Pack,2,8.63,5.22,17.26,6.82,47,25,Houston,Cash
+TRX-1445,2024-03-04,Electronics,Tablet,11,791.65,448.94,8708.15,3769.81,29,25,New York,Credit Card
+TRX-1446,2023-12-26,Groceries,Pasta,8,3.6,2.14,28.8,11.68,100,25,Los Angeles,Credit Card
+TRX-1447,2023-11-15,Home Decor,Cushion,5,40.97,23.23,204.85,88.7,95,25,Houston,Credit Card
+TRX-1448,2023-11-08,Electronics,Smartwatch,4,221.83,161.4,887.32,241.72,128,25,Chicago,PayPal
+TRX-1449,2023-09-12,Home Decor,Candle Holder,9,21.14,14.97,190.26,55.53,127,25,Houston,Cash
+TRX-1450,2024-03-03,Fashion,T-Shirt,2,13.88,10.19,27.76,7.38,280,25,Los Angeles,Credit Card
+TRX-1451,2023-04-29,Electronics,Bluetooth Speaker,11,127.95,66.18,1407.45,679.47,252,25,Chicago,Cash
+TRX-1452,2024-03-12,Groceries,Coffee,1,12.8,9.0,12.8,3.8,177,25,Chicago,Cash
+TRX-1453,2023-01-05,Groceries,Quinoa,1,8.91,4.7,8.91,4.21,99,25,Los Angeles,Cash
+TRX-1454,2023-02-17,Home Decor,Cushion,12,43.3,29.1,519.6,170.4,208,25,Chicago,PayPal
+TRX-1455,2023-12-20,Electronics,Headphones,7,145.81,90.03,1020.67,390.46,267,25,Houston,PayPal
+TRX-1456,2023-02-23,Electronics,Laptop,3,1446.28,1078.47,4338.84,1103.43,240,25,Miami,Debit Card
+TRX-1457,2023-01-15,Groceries,Organic Tea,10,20.5,11.11,205.0,93.9,86,25,Houston,Debit Card
+TRX-1458,2023-06-10,Electronics,Headphones,11,126.46,94.07,1391.06,356.29,25,25,Miami,PayPal
+TRX-1459,2023-08-10,Home Decor,Rug,2,238.54,133.23,477.08,210.62,155,25,Houston,Cash
+TRX-1460,2023-01-28,Groceries,Organic Tea,10,22.64,13.39,226.4,92.5,25,25,Los Angeles,Debit Card
+TRX-1461,2023-06-19,Groceries,Organic Tea,4,9.45,5.75,37.8,14.8,168,25,New York,PayPal
+TRX-1462,2024-02-15,Groceries,Pasta,8,4.68,3.45,37.44,9.84,251,25,New York,Debit Card
+TRX-1463,2023-01-10,Groceries,Honey,11,11.45,6.95,125.95,49.5,71,25,Houston,Debit Card
+TRX-1464,2023-11-13,Electronics,Tablet,10,675.79,359.82,6757.9,3159.7,175,25,Miami,PayPal
+TRX-1465,2024-03-08,Groceries,Honey,4,11.92,8.91,47.68,12.04,258,25,Chicago,Debit Card
+TRX-1466,2023-04-24,Home Decor,Candle Holder,11,21.47,15.69,236.17,63.58,20,25,Chicago,Cash
+TRX-1467,2024-04-04,Home Decor,Rug,1,238.41,133.08,238.41,105.33,113,25,Houston,PayPal
+TRX-1468,2024-04-21,Groceries,Coffee,2,15.15,10.54,30.3,9.22,229,25,Los Angeles,Debit Card
+TRX-1469,2024-04-19,Fashion,Socks Pack,1,15.34,8.38,15.34,6.96,92,25,Houston,Debit Card
+TRX-1470,2024-04-23,Fashion,Jacket,9,91.55,50.43,823.95,370.08,242,25,Miami,Debit Card
+TRX-1471,2023-02-23,Fashion,Socks Pack,3,19.54,10.79,58.62,26.25,225,25,Miami,Cash
+TRX-1472,2023-05-21,Groceries,Pasta,4,7.65,3.94,30.6,14.84,229,25,Chicago,Cash
+TRX-1473,2023-09-20,Groceries,Organic Tea,12,10.98,6.38,131.76,55.2,171,25,Miami,Cash
+TRX-1474,2023-06-26,Fashion,Jeans,11,58.21,32.34,640.31,284.57,86,25,Los Angeles,Cash
+TRX-1475,2023-12-30,Electronics,Smartwatch,11,352.23,206.23,3874.53,1606.0,232,25,Miami,Cash
+TRX-1476,2023-01-28,Groceries,Coffee,3,17.43,13.23,52.29,12.6,55,25,Los Angeles,Cash
+TRX-1477,2023-12-20,Fashion,Sneakers,1,123.2,87.84,123.2,35.36,180,25,Los Angeles,Credit Card
+TRX-1478,2023-10-15,Home Decor,Cushion,12,22.99,12.05,275.88,131.28,132,25,Miami,Debit Card
+TRX-1479,2023-12-21,Fashion,Hoodie,5,80.93,43.53,404.65,187.0,49,25,Houston,Debit Card
+TRX-1480,2024-01-16,Groceries,Quinoa,1,9.92,5.88,9.92,4.04,157,25,Los Angeles,Debit Card
+TRX-1481,2023-10-07,Fashion,Socks Pack,10,21.13,12.05,211.3,90.8,120,25,Los Angeles,Cash
+TRX-1482,2024-01-12,Groceries,Organic Tea,3,20.05,14.83,60.15,15.66,290,25,New York,Debit Card
+TRX-1483,2023-10-27,Electronics,Headphones,3,115.69,77.91,347.07,113.34,157,25,New York,Cash
+TRX-1484,2023-11-02,Groceries,Quinoa,6,12.77,9.62,76.62,18.9,50,25,Miami,Cash
+TRX-1485,2023-06-12,Groceries,Olive Oil,12,24.66,18.25,295.92,76.92,287,25,Los Angeles,PayPal
+TRX-1486,2023-02-17,Electronics,Tablet,7,473.59,281.87,3315.13,1342.04,201,25,Los Angeles,PayPal
+TRX-1487,2023-09-29,Home Decor,Lamp,10,75.04,51.65,750.4,233.9,263,25,Miami,Credit Card
+TRX-1488,2023-11-11,Electronics,Bluetooth Speaker,11,69.45,47.3,763.95,243.65,143,25,New York,Cash
+TRX-1489,2023-01-13,Groceries,Coffee,5,19.9,11.86,99.5,40.2,289,25,Chicago,Debit Card
+TRX-1490,2023-09-21,Groceries,Coffee,6,19.25,10.96,115.5,49.74,66,25,New York,PayPal
+TRX-1491,2024-03-18,Electronics,Bluetooth Speaker,4,58.86,33.27,235.44,102.36,243,25,New York,PayPal
+TRX-1492,2023-03-20,Groceries,Quinoa,11,12.02,8.9,132.22,34.32,31,25,Houston,Cash
+TRX-1493,2023-10-13,Electronics,Smartphone,5,601.14,421.97,3005.7,895.85,61,25,Miami,PayPal
+TRX-1494,2023-06-11,Home Decor,Cushion,7,30.92,17.76,216.44,92.12,31,25,Houston,Credit Card
+TRX-1495,2023-10-27,Electronics,Bluetooth Speaker,12,88.74,66.01,1064.88,272.76,41,25,New York,Cash
+TRX-1496,2023-05-25,Electronics,Smartwatch,2,345.54,228.69,691.08,233.7,252,25,Houston,Debit Card
+TRX-1497,2023-07-20,Electronics,Headphones,12,95.42,65.63,1145.04,357.48,169,25,Los Angeles,Cash
+TRX-1498,2023-01-22,Home Decor,Vase,2,53.38,31.61,106.76,43.54,30,25,Miami,Debit Card
+TRX-1499,2023-06-26,Electronics,Smartwatch,12,311.07,171.01,3732.84,1680.72,126,25,Houston,PayPal
+TRX-1500,2023-02-28,Fashion,Jeans,4,61.67,32.73,246.68,115.76,118,25,Miami,Credit Card
+TRX-1501,2023-05-09,Groceries,Quinoa,2,10.98,7.3,21.96,7.36,78,25,Los Angeles,Debit Card
+TRX-1502,2023-05-26,Home Decor,Lamp,2,66.29,37.69,132.58,57.2,63,25,Los Angeles,Cash
+TRX-1503,2023-10-27,Groceries,Pasta,12,3.51,1.99,42.12,18.24,96,25,Miami,Cash
+TRX-1504,2023-12-31,Home Decor,Cushion,4,20.31,13.37,81.24,27.76,249,25,Chicago,Cash
+TRX-1505,2023-08-17,Fashion,Socks Pack,8,23.61,12.33,188.88,90.24,205,25,Chicago,Debit Card
+TRX-1506,2024-03-15,Electronics,Laptop,5,1436.41,1058.22,7182.05,1890.95,96,25,Miami,PayPal
+TRX-1507,2024-04-01,Home Decor,Candle Holder,2,31.23,23.07,62.46,16.32,37,25,Miami,Credit Card
+TRX-1508,2023-10-06,Groceries,Olive Oil,5,17.49,13.19,87.45,21.5,266,25,Los Angeles,Cash
+TRX-1509,2023-03-10,Groceries,Organic Tea,5,23.82,13.91,119.1,49.55,262,25,Miami,Credit Card
+TRX-1510,2023-12-17,Groceries,Honey,10,17.67,10.02,176.7,76.5,104,25,Miami,PayPal
+TRX-1511,2024-03-22,Groceries,Organic Tea,11,13.34,6.79,146.74,72.05,93,25,Houston,Cash
+TRX-1512,2023-07-09,Electronics,Laptop,5,1615.16,1104.59,8075.8,2552.85,144,25,New York,PayPal
+TRX-1513,2023-01-21,Home Decor,Cushion,1,31.38,19.39,31.38,11.99,194,25,New York,Cash
+TRX-1514,2023-07-13,Home Decor,Rug,11,193.65,136.21,2130.15,631.84,206,25,Miami,Credit Card
+TRX-1515,2023-06-30,Home Decor,Cushion,7,42.88,29.45,300.16,94.01,199,25,Houston,Debit Card
+TRX-1516,2023-02-09,Electronics,Tablet,4,685.64,426.41,2742.56,1036.92,289,25,Chicago,PayPal
+TRX-1517,2023-12-05,Fashion,Jeans,2,52.52,30.51,105.04,44.02,145,25,Houston,Cash
+TRX-1518,2023-03-24,Electronics,Headphones,10,192.18,117.52,1921.8,746.6,230,25,New York,PayPal
+TRX-1519,2023-09-20,Electronics,Laptop,11,1454.31,1029.39,15997.41,4674.12,39,25,Miami,PayPal
+TRX-1520,2023-11-03,Electronics,Laptop,7,1288.13,903.3,9016.91,2693.81,32,25,Chicago,Credit Card
+TRX-1521,2023-03-29,Fashion,Jacket,8,180.36,110.65,1442.88,557.68,134,25,Houston,PayPal
+TRX-1522,2023-12-18,Fashion,Hoodie,12,59.09,39.79,709.08,231.6,193,25,Houston,Credit Card
+TRX-1523,2023-09-25,Fashion,Jacket,4,121.84,88.55,487.36,133.16,284,25,Houston,PayPal
+TRX-1524,2024-03-25,Electronics,Laptop,1,1713.63,990.35,1713.63,723.28,286,25,New York,Credit Card
+TRX-1525,2024-04-04,Groceries,Quinoa,1,8.23,4.78,8.23,3.45,249,25,Miami,Debit Card
+TRX-1526,2024-02-09,Home Decor,Vase,8,57.5,35.93,460.0,172.56,217,25,Chicago,Credit Card
+TRX-1527,2023-05-26,Groceries,Organic Tea,2,13.86,7.55,27.72,12.62,237,25,Chicago,PayPal
+TRX-1528,2023-03-02,Electronics,Bluetooth Speaker,9,87.67,67.18,789.03,184.41,287,25,New York,Debit Card
+TRX-1529,2023-03-21,Fashion,Socks Pack,2,20.68,13.04,41.36,15.28,246,25,Miami,Cash
+TRX-1530,2023-12-15,Home Decor,Rug,5,185.62,119.3,928.1,331.6,228,25,Los Angeles,Debit Card
+TRX-1531,2023-06-07,Groceries,Organic Tea,5,14.69,8.7,73.45,29.95,201,25,Houston,PayPal
+TRX-1532,2023-02-21,Electronics,Bluetooth Speaker,3,76.68,41.49,230.04,105.57,136,25,Miami,Debit Card
+TRX-1533,2023-03-24,Home Decor,Rug,1,259.69,145.96,259.69,113.73,228,25,New York,Credit Card
+TRX-1534,2023-05-15,Fashion,Jacket,2,228.82,142.59,457.64,172.46,141,25,Chicago,Credit Card
+TRX-1535,2023-12-02,Electronics,Bluetooth Speaker,10,97.9,49.22,979.0,486.8,286,25,Chicago,Credit Card
+TRX-1536,2024-04-21,Fashion,Socks Pack,11,13.0,9.94,143.0,33.66,284,25,Chicago,PayPal
+TRX-1537,2023-03-28,Electronics,Tablet,10,629.89,352.11,6298.9,2777.8,38,25,Chicago,PayPal
+TRX-1538,2023-06-30,Electronics,Laptop,7,1246.4,834.74,8724.8,2881.62,225,25,Houston,PayPal
+TRX-1539,2023-05-26,Electronics,Bluetooth Speaker,9,126.67,65.18,1140.03,553.41,199,25,Chicago,Cash
+TRX-1540,2023-10-22,Fashion,Hoodie,7,79.12,48.89,553.84,211.61,25,25,Chicago,PayPal
+TRX-1541,2023-06-24,Groceries,Olive Oil,5,15.67,11.6,78.35,20.35,84,25,Miami,Cash
+TRX-1542,2024-01-30,Home Decor,Candle Holder,8,24.29,15.53,194.32,70.08,146,25,Chicago,Debit Card
+TRX-1543,2023-02-04,Groceries,Olive Oil,5,37.55,22.93,187.75,73.1,220,25,Los Angeles,PayPal
+TRX-1544,2023-12-25,Home Decor,Cushion,1,48.37,29.11,48.37,19.26,163,25,Los Angeles,Cash
+TRX-1545,2023-10-11,Electronics,Headphones,2,220.04,117.37,440.08,205.34,119,25,Houston,Cash
+TRX-1546,2023-12-16,Home Decor,Wall Art,12,136.26,91.55,1635.12,536.52,115,25,Houston,PayPal
+TRX-1547,2023-04-14,Fashion,Socks Pack,4,11.02,7.42,44.08,14.4,153,25,Miami,Cash
+TRX-1548,2023-09-10,Fashion,T-Shirt,11,15.99,11.8,175.89,46.09,22,25,Miami,Credit Card
+TRX-1549,2024-03-20,Groceries,Honey,10,18.04,10.97,180.4,70.7,160,25,Houston,PayPal
+TRX-1550,2023-09-27,Home Decor,Cushion,1,24.6,14.44,24.6,10.16,245,25,Houston,Credit Card
+TRX-1551,2023-03-03,Home Decor,Cushion,8,50.15,27.21,401.2,183.52,287,25,Houston,Cash
+TRX-1552,2023-06-16,Electronics,Smartphone,2,942.85,602.23,1885.7,681.24,213,25,Miami,Cash
+TRX-1553,2023-06-25,Fashion,Hoodie,10,41.52,27.89,415.2,136.3,207,25,Los Angeles,Debit Card
+TRX-1554,2024-03-13,Groceries,Organic Tea,6,16.79,9.19,100.74,45.6,229,25,Chicago,Debit Card
+TRX-1555,2024-02-21,Fashion,Hoodie,4,40.76,23.93,163.04,67.32,77,25,Chicago,PayPal
+TRX-1556,2023-03-18,Groceries,Pasta,12,2.96,1.59,35.52,16.44,260,25,New York,PayPal
+TRX-1557,2023-09-22,Groceries,Pasta,11,2.7,1.4,29.7,14.3,180,25,Houston,Cash
+TRX-1558,2023-12-20,Home Decor,Rug,2,240.26,180.19,480.52,120.14,111,25,New York,PayPal
+TRX-1559,2023-06-21,Home Decor,Cushion,12,36.62,26.78,439.44,118.08,151,25,Chicago,Cash
+TRX-1560,2023-11-07,Home Decor,Lamp,11,43.19,31.19,475.09,132.0,120,25,Miami,PayPal
+TRX-1561,2023-08-17,Home Decor,Lamp,12,82.05,49.51,984.6,390.48,58,25,Houston,Cash
+TRX-1562,2024-02-18,Groceries,Quinoa,11,18.58,9.74,204.38,97.24,191,25,Houston,Debit Card
+TRX-1563,2023-12-01,Electronics,Smartphone,6,654.84,448.6,3929.04,1237.44,173,25,Chicago,Debit Card
+TRX-1564,2023-10-28,Home Decor,Cushion,12,50.14,25.62,601.68,294.24,284,25,Houston,Debit Card
+TRX-1565,2023-12-05,Fashion,Jeans,4,76.18,54.9,304.72,85.12,154,25,New York,PayPal
+TRX-1566,2023-10-08,Fashion,Jacket,8,81.08,60.3,648.64,166.24,49,25,New York,Debit Card
+TRX-1567,2024-04-21,Electronics,Smartphone,11,674.4,478.74,7418.4,2152.26,218,25,Chicago,PayPal
+TRX-1568,2023-09-27,Fashion,Socks Pack,3,13.63,7.84,40.89,17.37,114,25,New York,Credit Card
+TRX-1569,2024-04-23,Home Decor,Lamp,9,133.17,81.85,1198.53,461.88,160,25,Miami,Debit Card
+TRX-1570,2023-11-20,Fashion,Socks Pack,8,17.8,10.39,142.4,59.28,244,25,Miami,Cash
+TRX-1571,2023-06-07,Home Decor,Cushion,8,38.74,20.79,309.92,143.6,209,25,Houston,Cash
+TRX-1572,2023-06-26,Fashion,Sneakers,3,67.89,40.74,203.67,81.45,173,25,Houston,Credit Card
+TRX-1573,2023-11-02,Groceries,Pasta,5,3.49,1.9,17.45,7.95,143,25,New York,Cash
+TRX-1574,2023-03-25,Fashion,Jacket,4,221.98,138.22,887.92,335.04,225,25,Houston,PayPal
+TRX-1575,2024-02-18,Home Decor,Vase,10,40.61,27.67,406.1,129.4,159,25,Chicago,Cash
+TRX-1576,2023-02-26,Groceries,Organic Tea,5,19.32,13.53,96.6,28.95,258,25,Miami,Debit Card
+TRX-1577,2023-03-19,Home Decor,Candle Holder,1,26.61,18.59,26.61,8.02,54,25,Miami,Credit Card
+TRX-1578,2024-01-08,Fashion,T-Shirt,8,19.74,14.23,157.92,44.08,26,25,Los Angeles,Credit Card
+TRX-1579,2024-02-07,Fashion,T-Shirt,5,26.78,17.4,133.9,46.9,280,25,Chicago,Debit Card
+TRX-1580,2023-01-29,Electronics,Smartwatch,3,288.45,158.02,865.35,391.29,163,25,Houston,Credit Card
+TRX-1581,2024-02-29,Groceries,Organic Tea,7,13.07,6.92,91.49,43.05,29,25,New York,PayPal
+TRX-1582,2023-08-24,Groceries,Pasta,4,3.47,1.74,13.88,6.92,74,25,Miami,PayPal
+TRX-1583,2023-03-23,Groceries,Pasta,6,4.62,3.04,27.72,9.48,45,25,Miami,Credit Card
+TRX-1584,2024-03-18,Home Decor,Cushion,1,32.77,22.77,32.77,10.0,140,25,New York,PayPal
+TRX-1585,2023-03-03,Groceries,Honey,10,11.36,6.12,113.6,52.4,222,25,Los Angeles,Credit Card
+TRX-1586,2023-03-21,Electronics,Tablet,10,664.01,406.7,6640.1,2573.1,210,25,New York,PayPal
+TRX-1587,2023-01-31,Fashion,Jacket,11,102.49,59.14,1127.39,476.85,49,25,Chicago,PayPal
+TRX-1588,2024-02-08,Electronics,Laptop,9,1514.32,995.14,13628.88,4672.62,198,25,Houston,PayPal
+TRX-1589,2024-04-05,Electronics,Bluetooth Speaker,5,88.35,48.89,441.75,197.3,45,25,Houston,Debit Card
+TRX-1590,2023-10-06,Home Decor,Rug,3,225.8,157.59,677.4,204.63,205,25,Chicago,Debit Card
+TRX-1591,2023-09-29,Home Decor,Rug,2,317.43,188.03,634.86,258.8,107,25,Houston,Cash
+TRX-1592,2023-09-17,Home Decor,Rug,11,144.88,111.4,1593.68,368.28,213,25,Los Angeles,Credit Card
+TRX-1593,2023-10-03,Home Decor,Rug,11,168.61,93.43,1854.71,826.98,217,25,Los Angeles,Debit Card
+TRX-1594,2023-02-26,Fashion,Hoodie,6,45.21,28.49,271.26,100.32,73,25,Miami,Credit Card
+TRX-1595,2023-09-06,Electronics,Laptop,2,1151.98,871.46,2303.96,561.04,126,25,New York,Credit Card
+TRX-1596,2023-05-12,Groceries,Quinoa,10,12.05,6.94,120.5,51.1,45,25,Chicago,PayPal
+TRX-1597,2024-04-20,Electronics,Smartphone,8,982.0,679.06,7856.0,2423.52,62,25,Houston,Credit Card
+TRX-1598,2024-02-11,Home Decor,Rug,6,315.59,164.09,1893.54,909.0,53,25,Miami,Cash
+TRX-1599,2023-09-23,Electronics,Bluetooth Speaker,4,50.71,33.52,202.84,68.76,75,25,New York,PayPal
+TRX-1600,2023-11-17,Groceries,Organic Tea,10,12.2,6.93,122.0,52.7,111,25,Miami,Debit Card
+TRX-1601,2023-12-07,Electronics,Bluetooth Speaker,12,104.26,58.83,1251.12,545.16,236,25,New York,PayPal
+TRX-1602,2023-10-01,Fashion,Hoodie,3,49.24,32.05,147.72,51.57,253,25,Chicago,Cash
+TRX-1603,2023-06-15,Home Decor,Lamp,12,95.43,54.74,1145.16,488.28,141,25,Miami,PayPal
+TRX-1604,2023-08-18,Groceries,Olive Oil,8,35.31,23.89,282.48,91.36,225,25,New York,Credit Card
+TRX-1605,2023-01-04,Home Decor,Rug,5,86.85,62.28,434.25,122.85,178,25,Los Angeles,PayPal
+TRX-1606,2024-04-15,Home Decor,Vase,5,74.79,38.15,373.95,183.2,286,25,Miami,PayPal
+TRX-1607,2023-07-07,Electronics,Smartphone,5,758.34,538.11,3791.7,1101.15,152,25,Los Angeles,Cash
+TRX-1608,2024-01-11,Home Decor,Vase,4,54.53,32.11,218.12,89.68,65,25,Chicago,Debit Card
+TRX-1609,2024-02-24,Fashion,Jacket,10,236.33,132.57,2363.3,1037.6,68,25,Miami,Cash
+TRX-1610,2024-04-16,Electronics,Bluetooth Speaker,1,110.35,70.42,110.35,39.93,200,25,Chicago,Debit Card
+TRX-1611,2024-03-10,Groceries,Coffee,11,24.36,16.7,267.96,84.26,24,25,Houston,Credit Card
+TRX-1612,2023-06-17,Home Decor,Rug,3,110.36,65.77,331.08,133.77,284,25,Los Angeles,PayPal
+TRX-1613,2024-01-21,Electronics,Bluetooth Speaker,8,104.86,66.58,838.88,306.24,280,25,New York,PayPal
+TRX-1614,2023-02-12,Groceries,Honey,6,17.25,12.29,103.5,29.76,267,25,Miami,Credit Card
+TRX-1615,2023-03-08,Groceries,Honey,12,11.03,6.68,132.36,52.2,87,25,Houston,PayPal
+TRX-1616,2024-01-12,Groceries,Pasta,10,4.25,2.96,42.5,12.9,288,25,Los Angeles,PayPal
+TRX-1617,2023-02-15,Electronics,Smartwatch,10,347.53,227.68,3475.3,1198.5,77,25,Houston,Debit Card
+TRX-1618,2023-01-13,Home Decor,Lamp,11,63.85,41.43,702.35,246.62,175,25,Los Angeles,Cash
+TRX-1619,2023-04-13,Groceries,Olive Oil,4,16.23,12.19,64.92,16.16,217,25,Los Angeles,Credit Card
+TRX-1620,2024-03-20,Electronics,Bluetooth Speaker,3,64.29,32.73,192.87,94.68,174,25,New York,Cash
+TRX-1621,2024-01-14,Electronics,Smartwatch,4,256.62,195.01,1026.48,246.44,134,25,Los Angeles,Cash
+TRX-1622,2023-12-09,Groceries,Olive Oil,12,29.31,20.95,351.72,100.32,27,25,Houston,Credit Card
+TRX-1623,2023-11-13,Home Decor,Wall Art,12,35.74,24.81,428.88,131.16,156,25,New York,Debit Card
+TRX-1624,2023-07-04,Electronics,Smartphone,11,769.68,516.59,8466.48,2783.99,74,25,New York,Cash
+TRX-1625,2023-02-20,Groceries,Organic Tea,12,24.51,14.8,294.12,116.52,179,25,Houston,Credit Card
+TRX-1626,2023-01-12,Fashion,Jeans,12,68.91,42.52,826.92,316.68,38,25,Los Angeles,Cash
+TRX-1627,2023-12-17,Home Decor,Cushion,6,25.19,17.87,151.14,43.92,204,25,Chicago,Cash
+TRX-1628,2024-03-25,Fashion,Hoodie,5,37.99,28.28,189.95,48.55,223,25,New York,Cash
+TRX-1629,2023-02-14,Fashion,Jeans,3,58.21,36.96,174.63,63.75,222,25,Miami,PayPal
+TRX-1630,2024-04-10,Groceries,Organic Tea,5,17.15,10.73,85.75,32.1,193,25,Houston,PayPal
+TRX-1631,2024-03-17,Fashion,Socks Pack,4,10.73,6.39,42.92,17.36,96,25,Chicago,PayPal
+TRX-1632,2023-06-12,Groceries,Organic Tea,3,19.6,11.56,58.8,24.12,61,25,Miami,Credit Card
+TRX-1633,2024-01-27,Fashion,Sneakers,1,138.46,98.77,138.46,39.69,192,25,Houston,Debit Card
+TRX-1634,2024-04-22,Home Decor,Cushion,11,46.71,24.91,513.81,239.8,159,25,Los Angeles,PayPal
+TRX-1635,2023-11-12,Electronics,Laptop,10,1602.48,873.9,16024.8,7285.8,156,25,Miami,PayPal
+TRX-1636,2024-02-04,Fashion,Jeans,12,76.12,49.06,913.44,324.72,262,25,Los Angeles,Debit Card
+TRX-1637,2023-03-25,Home Decor,Wall Art,3,144.95,88.17,434.85,170.34,125,25,Los Angeles,Credit Card
+TRX-1638,2024-01-16,Groceries,Coffee,4,33.9,17.25,135.6,66.6,129,25,Los Angeles,Credit Card
+TRX-1639,2024-03-19,Fashion,Jacket,6,224.61,136.71,1347.66,527.4,258,25,Los Angeles,Debit Card
+TRX-1640,2023-06-10,Groceries,Coffee,12,26.43,14.08,317.16,148.2,219,25,Miami,Credit Card
+TRX-1641,2023-09-23,Electronics,Headphones,4,183.19,95.69,732.76,350.0,228,25,New York,Debit Card
+TRX-1642,2024-02-01,Electronics,Laptop,5,1446.77,916.47,7233.85,2651.5,171,25,Houston,PayPal
+TRX-1643,2024-04-07,Groceries,Honey,9,14.6,10.91,131.4,33.21,93,25,Houston,Debit Card
+TRX-1644,2024-04-25,Electronics,Bluetooth Speaker,10,78.46,55.03,784.6,234.3,89,25,Houston,Debit Card
+TRX-1645,2024-04-03,Home Decor,Cushion,12,16.98,10.5,203.76,77.76,121,25,Houston,Credit Card
+TRX-1646,2024-01-03,Home Decor,Lamp,3,138.35,71.5,415.05,200.55,90,25,New York,Credit Card
+TRX-1647,2024-01-08,Groceries,Quinoa,7,10.3,6.18,72.1,28.84,284,25,Miami,PayPal
+TRX-1648,2023-10-17,Groceries,Olive Oil,6,28.87,15.71,173.22,78.96,100,25,Los Angeles,PayPal
+TRX-1649,2024-01-29,Fashion,Socks Pack,12,8.35,5.51,100.2,34.08,246,25,Chicago,PayPal
+TRX-1650,2023-01-07,Electronics,Laptop,5,1542.35,1184.17,7711.75,1790.9,259,25,Houston,Debit Card
+TRX-1651,2023-12-04,Electronics,Tablet,10,625.53,426.54,6255.3,1989.9,263,25,Houston,Debit Card
+TRX-1652,2023-05-23,Groceries,Coffee,9,18.28,14.01,164.52,38.43,127,25,New York,PayPal
+TRX-1653,2023-12-08,Fashion,T-Shirt,1,26.25,19.8,26.25,6.45,181,25,Chicago,Credit Card
+TRX-1654,2023-05-26,Electronics,Smartphone,11,748.13,525.09,8229.43,2453.44,109,25,Houston,Cash
+TRX-1655,2024-02-24,Electronics,Smartphone,7,962.2,630.55,6735.4,2321.55,57,25,Houston,Credit Card
+TRX-1656,2023-06-18,Home Decor,Cushion,5,22.67,12.69,113.35,49.9,294,25,Houston,PayPal
+TRX-1657,2023-09-28,Fashion,Hoodie,11,36.97,21.75,406.67,167.42,63,25,Houston,Cash
+TRX-1658,2023-11-16,Groceries,Olive Oil,10,33.67,22.72,336.7,109.5,201,25,Los Angeles,Debit Card
+TRX-1659,2023-12-29,Groceries,Pasta,4,6.56,3.42,26.24,12.56,174,25,Los Angeles,Credit Card
+TRX-1660,2024-03-10,Electronics,Smartphone,12,1002.18,539.47,12026.16,5552.52,124,25,Miami,Debit Card
+TRX-1661,2023-04-19,Groceries,Coffee,11,19.19,11.34,211.09,86.35,24,25,Los Angeles,Cash
+TRX-1662,2024-01-28,Home Decor,Vase,6,40.09,24.23,240.54,95.16,27,25,New York,Cash
+TRX-1663,2024-03-02,Home Decor,Cushion,1,42.4,24.49,42.4,17.91,118,25,Los Angeles,Cash
+TRX-1664,2023-11-27,Home Decor,Candle Holder,1,26.34,16.14,26.34,10.2,98,25,Houston,PayPal
+TRX-1665,2024-04-20,Groceries,Olive Oil,7,38.06,23.44,266.42,102.34,51,25,Miami,Cash
+TRX-1666,2023-06-19,Home Decor,Rug,11,195.21,135.02,2147.31,662.09,200,25,New York,PayPal
+TRX-1667,2024-03-07,Home Decor,Vase,9,39.33,25.17,353.97,127.44,105,25,Miami,Debit Card
+TRX-1668,2023-12-28,Fashion,Hoodie,5,43.44,23.51,217.2,99.65,186,25,New York,Cash
+TRX-1669,2024-02-29,Groceries,Coffee,8,19.02,12.97,152.16,48.4,176,25,Los Angeles,Cash
+TRX-1670,2024-04-12,Fashion,T-Shirt,4,20.7,15.61,82.8,20.36,73,25,Houston,Credit Card
+TRX-1671,2024-01-11,Groceries,Olive Oil,8,18.93,12.31,151.44,52.96,290,25,Chicago,Cash
+TRX-1672,2023-03-09,Fashion,T-Shirt,11,43.69,22.33,480.59,234.96,124,25,New York,Debit Card
+TRX-1673,2024-04-22,Groceries,Quinoa,5,12.69,9.19,63.45,17.5,47,25,Miami,Credit Card
+TRX-1674,2024-01-17,Home Decor,Cushion,11,38.12,27.78,419.32,113.74,178,25,New York,Cash
+TRX-1675,2023-06-13,Fashion,Sneakers,9,81.09,54.04,729.81,243.45,246,25,New York,Cash
+TRX-1676,2023-10-14,Fashion,Jeans,10,45.32,34.58,453.2,107.4,283,25,New York,PayPal
+TRX-1677,2024-02-16,Home Decor,Rug,12,146.33,104.59,1755.96,500.88,163,25,Miami,PayPal
+TRX-1678,2023-08-16,Fashion,T-Shirt,9,28.23,14.67,254.07,122.04,46,25,Los Angeles,Credit Card
+TRX-1679,2023-08-07,Groceries,Quinoa,2,6.74,4.3,13.48,4.88,228,25,Los Angeles,Debit Card
+TRX-1680,2024-02-19,Home Decor,Lamp,11,71.85,49.94,790.35,241.01,59,25,Houston,PayPal
+TRX-1681,2023-11-26,Electronics,Bluetooth Speaker,11,86.47,53.41,951.17,363.66,257,25,Houston,PayPal
+TRX-1682,2023-07-20,Fashion,Jeans,6,95.49,55.14,572.94,242.1,117,25,Chicago,Cash
+TRX-1683,2023-09-03,Groceries,Pasta,6,1.78,1.09,10.68,4.14,260,25,Los Angeles,Cash
+TRX-1684,2024-02-23,Home Decor,Rug,7,232.52,140.45,1627.64,644.49,77,25,Chicago,Credit Card
+TRX-1685,2023-11-14,Home Decor,Rug,4,213.38,124.54,853.52,355.36,150,25,Miami,PayPal
+TRX-1686,2023-10-30,Groceries,Pasta,12,1.73,1.2,20.76,6.36,238,25,Houston,Cash
+TRX-1687,2023-10-21,Fashion,Jeans,12,65.27,48.19,783.24,204.96,267,25,New York,Debit Card
+TRX-1688,2023-07-27,Home Decor,Rug,5,118.73,73.67,593.65,225.3,60,25,Miami,Credit Card
+TRX-1689,2023-04-22,Groceries,Honey,2,17.53,9.95,35.06,15.16,99,25,Miami,Credit Card
+TRX-1690,2023-11-12,Fashion,Socks Pack,7,10.85,6.49,75.95,30.52,251,25,Los Angeles,PayPal
+TRX-1691,2024-04-15,Home Decor,Lamp,5,124.54,64.22,622.7,301.6,247,25,Chicago,Credit Card
+TRX-1692,2024-03-12,Electronics,Tablet,3,708.02,447.28,2124.06,782.22,177,25,New York,Cash
+TRX-1693,2023-02-26,Electronics,Smartphone,6,1145.35,611.01,6872.1,3206.04,168,25,New York,PayPal
+TRX-1694,2023-07-15,Groceries,Quinoa,12,13.1,7.54,157.2,66.72,225,25,Houston,Debit Card
+TRX-1695,2023-07-16,Fashion,Socks Pack,9,9.4,6.73,84.6,24.03,205,25,Houston,PayPal
+TRX-1696,2023-01-09,Home Decor,Candle Holder,11,13.25,10.13,145.75,34.32,92,25,Houston,Debit Card
+TRX-1697,2024-04-02,Fashion,T-Shirt,8,22.48,12.06,179.84,83.36,239,25,Miami,PayPal
+TRX-1698,2023-07-01,Groceries,Olive Oil,7,30.66,16.36,214.62,100.1,138,25,Los Angeles,Debit Card
+TRX-1699,2023-09-14,Electronics,Tablet,12,633.4,349.63,7600.8,3405.24,155,25,Houston,Cash
+TRX-1700,2023-10-25,Electronics,Smartphone,2,1023.04,570.44,2046.08,905.2,274,25,New York,PayPal
+TRX-1701,2023-02-15,Home Decor,Cushion,10,33.89,20.34,338.9,135.5,145,25,Houston,Credit Card
+TRX-1702,2023-08-29,Home Decor,Rug,1,103.81,67.39,103.81,36.42,261,25,Miami,Debit Card
+TRX-1703,2023-05-29,Home Decor,Cushion,5,33.85,17.06,169.25,83.95,110,25,New York,Cash
+TRX-1704,2023-01-27,Home Decor,Vase,10,57.76,33.88,577.6,238.8,169,25,Miami,Credit Card
+TRX-1705,2023-05-10,Home Decor,Cushion,5,19.27,11.65,96.35,38.1,92,25,Miami,Cash
+TRX-1706,2024-04-10,Home Decor,Lamp,3,42.51,30.85,127.53,34.98,104,25,Houston,Cash
+TRX-1707,2024-02-14,Fashion,Sneakers,3,138.88,94.78,416.64,132.3,297,25,New York,Cash
+TRX-1708,2024-01-21,Electronics,Laptop,8,1946.88,1038.22,15575.04,7269.28,233,25,Houston,PayPal
+TRX-1709,2024-03-07,Groceries,Quinoa,12,11.33,7.83,135.96,42.0,194,25,New York,Cash
+TRX-1710,2023-09-01,Electronics,Smartphone,5,711.05,450.28,3555.25,1303.85,144,25,Houston,Debit Card
+TRX-1711,2023-05-28,Groceries,Honey,1,13.67,7.16,13.67,6.51,258,25,Houston,Cash
+TRX-1712,2023-11-09,Electronics,Smartphone,7,1179.22,675.31,8254.54,3527.37,162,25,Chicago,Cash
+TRX-1713,2024-01-31,Home Decor,Vase,8,38.72,22.66,309.76,128.48,145,25,Miami,PayPal
+TRX-1714,2023-01-06,Home Decor,Candle Holder,9,28.13,19.73,253.17,75.6,25,25,New York,Credit Card
+TRX-1715,2023-04-23,Groceries,Coffee,6,23.58,13.25,141.48,61.98,169,25,Chicago,PayPal
+TRX-1716,2023-12-03,Electronics,Smartphone,10,784.89,585.82,7848.9,1990.7,131,25,Miami,Credit Card
+TRX-1717,2024-01-27,Electronics,Smartphone,11,913.75,656.93,10051.25,2825.02,113,25,New York,PayPal
+TRX-1718,2023-08-21,Home Decor,Lamp,11,113.45,58.02,1247.95,609.73,160,25,Houston,Cash
+TRX-1719,2023-07-15,Home Decor,Wall Art,1,123.2,82.46,123.2,40.74,227,25,Chicago,Credit Card
+TRX-1720,2023-11-09,Home Decor,Lamp,4,54.86,40.68,219.44,56.72,227,25,Los Angeles,Debit Card
+TRX-1721,2023-11-26,Electronics,Laptop,10,1627.91,1016.25,16279.1,6116.6,74,25,Houston,Cash
+TRX-1722,2024-02-02,Electronics,Smartphone,5,717.17,421.88,3585.85,1476.45,253,25,New York,Debit Card
+TRX-1723,2023-07-19,Fashion,Socks Pack,11,22.26,11.4,244.86,119.46,155,25,Los Angeles,Cash
+TRX-1724,2023-09-02,Groceries,Olive Oil,8,18.06,10.06,144.48,64.0,245,25,Houston,Credit Card
+TRX-1725,2023-03-04,Fashion,T-Shirt,8,28.11,15.77,224.88,98.72,205,25,Chicago,Cash
+TRX-1726,2023-07-07,Groceries,Coffee,2,28.23,14.32,56.46,27.82,202,25,New York,Debit Card
+TRX-1727,2023-12-05,Home Decor,Candle Holder,7,19.33,11.45,135.31,55.16,120,25,Chicago,Debit Card
+TRX-1728,2023-08-13,Electronics,Bluetooth Speaker,11,105.72,64.44,1162.92,454.08,116,25,Los Angeles,Credit Card
+TRX-1729,2023-07-19,Fashion,T-Shirt,8,35.67,20.8,285.36,118.96,54,25,Miami,Cash
+TRX-1730,2023-01-19,Groceries,Olive Oil,1,45.72,24.47,45.72,21.25,202,25,New York,Cash
+TRX-1731,2023-09-25,Electronics,Headphones,11,115.29,61.82,1268.19,588.17,253,25,Miami,PayPal
+TRX-1732,2023-01-10,Fashion,T-Shirt,11,14.76,10.55,162.36,46.31,260,25,Miami,Credit Card
+TRX-1733,2023-01-26,Fashion,Socks Pack,11,15.05,11.49,165.55,39.16,176,25,New York,Debit Card
+TRX-1734,2023-09-12,Fashion,Hoodie,2,41.04,21.92,82.08,38.24,140,25,New York,PayPal
+TRX-1735,2023-07-25,Groceries,Honey,11,24.82,12.49,273.02,135.63,185,25,New York,PayPal
+TRX-1736,2023-02-02,Home Decor,Wall Art,6,139.17,81.14,835.02,348.18,85,25,Chicago,PayPal
+TRX-1737,2023-05-05,Groceries,Organic Tea,8,20.18,11.96,161.44,65.76,42,25,Los Angeles,Credit Card
+TRX-1738,2023-01-04,Groceries,Organic Tea,1,8.47,5.16,8.47,3.31,120,25,New York,Cash
+TRX-1739,2023-03-06,Groceries,Quinoa,12,16.27,8.84,195.24,89.16,123,25,Los Angeles,Cash
+TRX-1740,2023-01-20,Groceries,Pasta,12,2.45,1.72,29.4,8.76,110,25,Houston,Credit Card
+TRX-1741,2023-03-02,Home Decor,Lamp,4,93.19,55.13,372.76,152.24,74,25,Miami,Cash
+TRX-1742,2023-01-28,Fashion,Jacket,5,223.77,127.03,1118.85,483.7,124,25,New York,PayPal
+TRX-1743,2023-01-28,Groceries,Pasta,1,2.71,1.53,2.71,1.18,215,25,Chicago,PayPal
+TRX-1744,2023-01-23,Groceries,Honey,8,16.16,8.67,129.28,59.92,75,25,New York,PayPal
+TRX-1745,2024-01-05,Fashion,T-Shirt,4,23.87,17.28,95.48,26.36,253,25,Miami,Cash
+TRX-1746,2024-02-03,Groceries,Organic Tea,4,24.05,12.47,96.2,46.32,82,25,Chicago,PayPal
+TRX-1747,2024-04-01,Electronics,Laptop,7,2090.46,1095.1,14633.22,6967.52,135,25,New York,Debit Card
+TRX-1748,2023-08-21,Groceries,Coffee,10,23.68,16.9,236.8,67.8,111,25,Houston,Cash
+TRX-1749,2023-04-14,Fashion,Jacket,5,212.54,121.98,1062.7,452.8,196,25,Los Angeles,Credit Card
+TRX-1750,2023-08-03,Electronics,Smartwatch,8,310.31,163.65,2482.48,1173.28,109,25,Chicago,PayPal
+TRX-1751,2024-04-08,Home Decor,Rug,10,152.12,81.95,1521.2,701.7,107,25,Miami,PayPal
+TRX-1752,2023-10-30,Electronics,Headphones,4,222.88,135.7,891.52,348.72,268,25,Houston,Cash
+TRX-1753,2023-06-17,Electronics,Bluetooth Speaker,4,98.24,51.41,392.96,187.32,248,25,Miami,PayPal
+TRX-1754,2023-01-21,Fashion,Hoodie,1,74.77,46.95,74.77,27.82,269,25,Miami,Credit Card
+TRX-1755,2024-02-25,Groceries,Olive Oil,12,29.7,15.91,356.4,165.48,68,25,Houston,Debit Card
+TRX-1756,2023-07-28,Fashion,T-Shirt,12,24.05,18.38,288.6,68.04,129,25,Los Angeles,Cash
+TRX-1757,2023-12-09,Home Decor,Wall Art,8,97.91,71.81,783.28,208.8,178,25,Los Angeles,Debit Card
+TRX-1758,2023-07-27,Electronics,Headphones,12,134.65,96.38,1615.8,459.24,112,25,Chicago,Debit Card
+TRX-1759,2023-09-29,Electronics,Bluetooth Speaker,6,64.56,33.53,387.36,186.18,40,25,Chicago,Debit Card
+TRX-1760,2024-02-08,Home Decor,Candle Holder,4,40.45,24.08,161.8,65.48,67,25,Miami,Cash
+TRX-1761,2023-02-26,Electronics,Tablet,1,778.13,439.06,778.13,339.07,225,25,Chicago,Debit Card
+TRX-1762,2023-02-04,Electronics,Smartwatch,12,327.31,186.64,3927.72,1688.04,122,25,Los Angeles,Cash
+TRX-1763,2024-03-22,Fashion,Hoodie,10,38.27,23.41,382.7,148.6,127,25,Los Angeles,Cash
+TRX-1764,2023-02-02,Home Decor,Lamp,1,96.1,60.21,96.1,35.89,219,25,Chicago,Debit Card
+TRX-1765,2023-09-30,Groceries,Olive Oil,12,24.81,17.9,297.72,82.92,167,25,Houston,Cash
+TRX-1766,2023-07-20,Electronics,Laptop,2,1874.54,1156.76,3749.08,1435.56,119,25,Chicago,Credit Card
+TRX-1767,2023-03-19,Electronics,Laptop,8,1627.72,910.38,13021.76,5738.72,126,25,Miami,Credit Card
+TRX-1768,2023-08-31,Home Decor,Cushion,3,49.35,29.39,148.05,59.88,204,25,Houston,Debit Card
+TRX-1769,2024-03-03,Electronics,Smartwatch,4,222.19,168.91,888.76,213.12,292,25,Chicago,Debit Card
+TRX-1770,2023-12-07,Home Decor,Candle Holder,10,29.01,18.98,290.1,100.3,247,25,Houston,Cash
+TRX-1771,2023-07-10,Fashion,Sneakers,8,77.09,52.02,616.72,200.56,169,25,New York,PayPal
+TRX-1772,2023-12-31,Home Decor,Lamp,3,81.25,57.36,243.75,71.67,173,25,Los Angeles,PayPal
+TRX-1773,2023-10-22,Fashion,Jeans,6,44.29,33.33,265.74,65.76,88,25,Houston,Cash
+TRX-1774,2023-06-12,Home Decor,Wall Art,11,65.36,36.41,718.96,318.45,195,25,Los Angeles,Cash
+TRX-1775,2024-04-16,Groceries,Olive Oil,2,41.22,24.63,82.44,33.18,40,25,Houston,Debit Card
+TRX-1776,2023-10-07,Fashion,Jacket,12,201.21,142.78,2414.52,701.16,277,25,Chicago,Cash
+TRX-1777,2023-12-08,Groceries,Honey,10,25.15,13.76,251.5,113.9,95,25,Miami,Debit Card
+TRX-1778,2023-03-13,Home Decor,Candle Holder,1,16.21,9.91,16.21,6.3,88,25,Chicago,Credit Card
+TRX-1779,2023-06-17,Groceries,Olive Oil,2,36.45,22.61,72.9,27.68,56,25,Miami,PayPal
+TRX-1780,2023-12-13,Fashion,Sneakers,8,72.95,53.7,583.6,154.0,66,25,Miami,Debit Card
+TRX-1781,2024-04-10,Fashion,Jacket,1,140.95,81.78,140.95,59.17,213,25,Houston,PayPal
+TRX-1782,2023-06-29,Groceries,Honey,6,11.89,9.09,71.34,16.8,181,25,Houston,Credit Card
+TRX-1783,2024-02-16,Fashion,Socks Pack,7,25.25,13.88,176.75,79.59,249,25,Chicago,PayPal
+TRX-1784,2023-11-03,Groceries,Quinoa,10,13.11,9.38,131.1,37.3,64,25,Los Angeles,PayPal
+TRX-1785,2023-02-03,Home Decor,Cushion,6,49.65,29.77,297.9,119.28,216,25,New York,Credit Card
+TRX-1786,2023-08-25,Groceries,Quinoa,9,15.09,9.49,135.81,50.4,91,25,Los Angeles,PayPal
+TRX-1787,2024-03-03,Groceries,Honey,5,13.87,10.43,69.35,17.2,180,25,Houston,Debit Card
+TRX-1788,2023-11-24,Fashion,T-Shirt,5,30.79,21.87,153.95,44.6,266,25,New York,Cash
+TRX-1789,2023-01-15,Groceries,Organic Tea,4,17.67,9.92,70.68,31.0,87,25,Chicago,Debit Card
+TRX-1790,2023-08-12,Electronics,Tablet,10,681.18,399.11,6811.8,2820.7,152,25,Houston,Credit Card
+TRX-1791,2023-03-25,Home Decor,Rug,5,213.39,162.61,1066.95,253.9,54,25,Los Angeles,Cash
+TRX-1792,2023-07-04,Groceries,Quinoa,5,6.8,4.81,34.0,9.95,239,25,Chicago,Credit Card
+TRX-1793,2023-04-10,Home Decor,Lamp,9,120.81,61.78,1087.29,531.27,114,25,New York,PayPal
+TRX-1794,2023-05-19,Home Decor,Lamp,5,141.66,79.61,708.3,310.25,210,25,New York,Cash
+TRX-1795,2023-07-30,Fashion,T-Shirt,8,18.04,12.05,144.32,47.92,196,25,Los Angeles,Credit Card
+TRX-1796,2023-11-11,Fashion,Jeans,9,80.22,42.62,721.98,338.4,290,25,Miami,Credit Card
+TRX-1797,2024-04-17,Groceries,Pasta,3,5.18,3.75,15.54,4.29,35,25,Houston,Cash
+TRX-1798,2023-09-25,Home Decor,Candle Holder,10,26.51,14.16,265.1,123.5,195,25,Los Angeles,Cash
+TRX-1799,2023-03-14,Electronics,Bluetooth Speaker,12,102.96,70.73,1235.52,386.76,134,25,Chicago,PayPal
+TRX-1800,2023-02-09,Fashion,Jeans,2,94.79,59.34,189.58,70.9,37,25,Houston,Debit Card
+TRX-1801,2023-10-31,Electronics,Laptop,9,1564.12,843.13,14077.08,6488.91,51,25,Houston,Credit Card
+TRX-1802,2024-02-05,Home Decor,Vase,2,30.03,16.99,60.06,26.08,91,25,Miami,PayPal
+TRX-1803,2024-03-09,Fashion,Jeans,3,64.0,48.47,192.0,46.59,169,25,Miami,Cash
+TRX-1804,2023-05-04,Home Decor,Wall Art,10,163.25,88.41,1632.5,748.4,278,25,Miami,Credit Card
+TRX-1805,2023-04-09,Electronics,Tablet,12,672.5,402.65,8070.0,3238.2,162,25,Los Angeles,Credit Card
+TRX-1806,2023-07-07,Electronics,Laptop,8,2214.78,1168.19,17718.24,8372.72,116,25,Houston,Credit Card
+TRX-1807,2023-04-27,Fashion,Sneakers,9,173.56,108.69,1562.04,583.83,229,25,New York,Cash
+TRX-1808,2023-12-27,Electronics,Headphones,6,85.15,61.03,510.9,144.72,171,25,Miami,Credit Card
+TRX-1809,2023-11-04,Electronics,Smartwatch,8,312.88,199.37,2503.04,908.08,181,25,Houston,PayPal
+TRX-1810,2024-04-03,Groceries,Honey,2,22.2,13.88,44.4,16.64,271,25,Chicago,PayPal
+TRX-1811,2023-09-25,Electronics,Bluetooth Speaker,8,74.97,54.58,599.76,163.12,65,25,New York,PayPal
+TRX-1812,2024-04-18,Groceries,Pasta,12,6.13,3.09,73.56,36.48,104,25,New York,Cash
+TRX-1813,2023-03-04,Fashion,Sneakers,7,102.14,54.02,714.98,336.84,142,25,Houston,Debit Card
+TRX-1814,2024-04-27,Home Decor,Candle Holder,11,36.06,21.02,396.66,165.44,223,25,Chicago,Debit Card
+TRX-1815,2023-02-25,Groceries,Pasta,8,3.55,2.53,28.4,8.16,84,25,Chicago,Debit Card
+TRX-1816,2024-01-13,Groceries,Organic Tea,2,15.73,11.28,31.46,8.9,55,25,New York,Debit Card
+TRX-1817,2023-06-05,Electronics,Laptop,3,1692.09,953.05,5076.27,2217.12,76,25,New York,Debit Card
+TRX-1818,2023-05-14,Groceries,Organic Tea,9,13.09,7.94,117.81,46.35,196,25,Miami,Credit Card
+TRX-1819,2023-06-11,Electronics,Headphones,8,190.92,138.01,1527.36,423.28,214,25,Houston,Debit Card
+TRX-1820,2024-03-28,Electronics,Smartphone,5,798.1,453.06,3990.5,1725.2,109,25,Houston,Debit Card
+TRX-1821,2023-10-19,Fashion,Sneakers,2,147.87,90.1,295.74,115.54,279,25,Miami,Debit Card
+TRX-1822,2023-05-15,Groceries,Olive Oil,7,37.76,22.82,264.32,104.58,276,25,Miami,Debit Card
+TRX-1823,2023-03-07,Home Decor,Lamp,1,64.97,49.23,64.97,15.74,216,25,Chicago,Credit Card
+TRX-1824,2023-07-30,Home Decor,Cushion,6,18.42,11.95,110.52,38.82,203,25,New York,PayPal
+TRX-1825,2023-02-03,Fashion,Jeans,12,81.76,47.68,981.12,408.96,174,25,New York,Cash
+TRX-1826,2024-03-18,Fashion,T-Shirt,11,23.98,18.08,263.78,64.9,235,25,Miami,Debit Card
+TRX-1827,2023-07-13,Home Decor,Vase,6,61.41,35.88,368.46,153.18,223,25,Chicago,Credit Card
+TRX-1828,2023-09-15,Groceries,Coffee,8,21.53,14.91,172.24,52.96,195,25,Los Angeles,Cash
+TRX-1829,2024-03-06,Home Decor,Cushion,2,24.5,14.04,49.0,20.92,137,25,Chicago,Cash
+TRX-1830,2023-11-16,Electronics,Smartwatch,4,394.75,249.62,1579.0,580.52,73,25,Miami,Credit Card
+TRX-1831,2023-08-07,Home Decor,Lamp,8,63.34,34.04,506.72,234.4,129,25,Chicago,Credit Card
+TRX-1832,2023-06-10,Home Decor,Rug,9,276.65,172.58,2489.85,936.63,123,25,Houston,Debit Card
+TRX-1833,2023-04-03,Home Decor,Rug,9,233.92,132.15,2105.28,915.93,30,25,Miami,PayPal
+TRX-1834,2023-05-18,Groceries,Organic Tea,8,21.79,11.61,174.32,81.44,244,25,Miami,Credit Card
+TRX-1835,2023-12-17,Fashion,Sneakers,12,106.26,72.37,1275.12,406.68,171,25,Houston,Debit Card
+TRX-1836,2024-02-26,Home Decor,Vase,5,64.37,34.02,321.85,151.75,171,25,Los Angeles,Cash
+TRX-1837,2023-05-06,Fashion,Jacket,1,103.76,73.85,103.76,29.91,187,25,Houston,Debit Card
+TRX-1838,2023-05-20,Groceries,Pasta,3,3.9,2.94,11.7,2.88,96,25,New York,Cash
+TRX-1839,2024-01-05,Home Decor,Candle Holder,1,30.4,17.36,30.4,13.04,277,25,New York,Credit Card
+TRX-1840,2024-04-04,Electronics,Smartwatch,7,400.78,210.16,2805.46,1334.34,209,25,New York,Debit Card
+TRX-1841,2023-09-25,Fashion,Jeans,2,52.46,28.92,104.92,47.08,296,25,Chicago,Debit Card
+TRX-1842,2023-06-18,Electronics,Laptop,6,1914.75,1039.93,11488.5,5248.92,223,25,Los Angeles,Debit Card
+TRX-1843,2023-08-14,Fashion,Jeans,5,41.67,28.74,208.35,64.65,234,25,Chicago,Credit Card
+TRX-1844,2023-10-07,Groceries,Olive Oil,6,30.68,15.62,184.08,90.36,240,25,Houston,PayPal
+TRX-1845,2023-01-11,Home Decor,Wall Art,5,88.32,49.04,441.6,196.4,42,25,New York,PayPal
+TRX-1846,2023-07-05,Home Decor,Rug,12,198.94,113.86,2387.28,1020.96,80,25,Miami,PayPal
+TRX-1847,2023-06-04,Groceries,Pasta,5,2.01,1.02,10.05,4.95,71,25,Los Angeles,Cash
+TRX-1848,2023-07-28,Fashion,Jeans,11,99.4,57.06,1093.4,465.74,36,25,Chicago,Credit Card
+TRX-1849,2024-01-03,Groceries,Pasta,6,6.25,3.21,37.5,18.24,240,25,New York,PayPal
+TRX-1850,2024-02-21,Home Decor,Rug,12,110.49,69.29,1325.88,494.4,185,25,Houston,Credit Card
+TRX-1851,2023-03-11,Electronics,Bluetooth Speaker,11,108.09,62.08,1188.99,506.11,20,25,Houston,PayPal
+TRX-1852,2023-09-22,Home Decor,Lamp,4,88.92,64.55,355.68,97.48,92,25,Miami,Debit Card
+TRX-1853,2023-03-30,Home Decor,Cushion,5,35.51,19.57,177.55,79.7,192,25,Chicago,PayPal
+TRX-1854,2024-04-28,Electronics,Headphones,7,136.69,86.76,956.83,349.51,137,25,New York,Credit Card
+TRX-1855,2024-03-12,Fashion,T-Shirt,12,35.41,24.61,424.92,129.6,104,25,New York,Debit Card
+TRX-1856,2023-03-29,Groceries,Olive Oil,6,18.94,13.9,113.64,30.24,84,25,New York,Debit Card
+TRX-1857,2023-04-08,Groceries,Quinoa,4,10.14,6.96,40.56,12.72,162,25,Chicago,Debit Card
+TRX-1858,2024-02-26,Groceries,Organic Tea,4,13.45,9.31,53.8,16.56,170,25,Los Angeles,Debit Card
+TRX-1859,2023-05-01,Fashion,Jacket,5,170.63,129.25,853.15,206.9,255,25,Los Angeles,Cash
+TRX-1860,2023-12-21,Groceries,Coffee,6,11.29,8.1,67.74,19.14,227,25,Los Angeles,Debit Card
+TRX-1861,2023-01-31,Groceries,Quinoa,9,10.24,7.58,92.16,23.94,47,25,Chicago,PayPal
+TRX-1862,2023-12-30,Groceries,Honey,10,27.35,13.97,273.5,133.8,43,25,New York,Cash
+TRX-1863,2024-04-01,Groceries,Honey,3,24.46,13.82,73.38,31.92,48,25,Miami,PayPal
+TRX-1864,2023-03-09,Home Decor,Wall Art,8,117.66,60.3,941.28,458.88,67,25,Chicago,Debit Card
+TRX-1865,2023-09-13,Fashion,Sneakers,3,64.12,48.18,192.36,47.82,170,25,Chicago,Debit Card
+TRX-1866,2023-09-22,Home Decor,Lamp,5,122.41,66.78,612.05,278.15,185,25,Houston,PayPal
+TRX-1867,2023-10-12,Home Decor,Candle Holder,3,45.7,24.91,137.1,62.37,252,25,New York,PayPal
+TRX-1868,2023-03-25,Fashion,T-Shirt,5,17.82,13.45,89.1,21.85,264,25,Houston,Credit Card
+TRX-1869,2023-09-06,Groceries,Coffee,9,24.74,12.42,222.66,110.88,255,25,Houston,Credit Card
+TRX-1870,2023-04-03,Fashion,T-Shirt,5,21.99,15.24,109.95,33.75,111,25,Miami,Cash
+TRX-1871,2023-04-03,Fashion,Hoodie,10,65.07,49.94,650.7,151.3,233,25,New York,PayPal
+TRX-1872,2023-12-15,Groceries,Quinoa,5,6.99,4.57,34.95,12.1,87,25,Houston,Cash
+TRX-1873,2023-12-04,Electronics,Smartwatch,12,224.38,165.38,2692.56,708.0,263,25,Houston,Cash
+TRX-1874,2023-06-16,Electronics,Smartwatch,8,434.52,246.98,3476.16,1500.32,88,25,Los Angeles,Credit Card
+TRX-1875,2023-11-05,Home Decor,Lamp,9,141.81,77.89,1276.29,575.28,216,25,New York,Debit Card
+TRX-1876,2023-02-15,Home Decor,Wall Art,7,72.13,39.21,504.91,230.44,33,25,Los Angeles,PayPal
+TRX-1877,2023-03-20,Groceries,Pasta,11,3.38,1.85,37.18,16.83,80,25,Chicago,Debit Card
+TRX-1878,2023-11-05,Groceries,Quinoa,11,13.41,8.84,147.51,50.27,86,25,Chicago,Credit Card
+TRX-1879,2023-09-01,Home Decor,Rug,7,141.81,87.98,992.67,376.81,160,25,Miami,Debit Card
+TRX-1880,2023-11-19,Electronics,Headphones,7,226.76,131.1,1587.32,669.62,241,25,New York,Credit Card
+TRX-1881,2023-03-21,Home Decor,Cushion,12,41.26,23.53,495.12,212.76,271,25,Miami,Credit Card
+TRX-1882,2023-06-03,Home Decor,Cushion,8,36.28,18.75,290.24,140.24,98,25,Los Angeles,Cash
+TRX-1883,2023-02-09,Fashion,Hoodie,9,55.74,32.83,501.66,206.19,44,25,Miami,Credit Card
+TRX-1884,2024-02-21,Groceries,Pasta,10,2.26,1.28,22.6,9.8,149,25,Chicago,Cash
+TRX-1885,2023-04-02,Electronics,Tablet,8,460.5,253.25,3684.0,1658.0,115,25,Houston,Credit Card
+TRX-1886,2024-01-06,Electronics,Headphones,10,207.67,137.68,2076.7,699.9,252,25,Houston,Cash
+TRX-1887,2023-05-13,Home Decor,Wall Art,10,49.98,36.89,499.8,130.9,74,25,Houston,Credit Card
+TRX-1888,2023-08-24,Electronics,Headphones,8,87.58,61.67,700.64,207.28,229,25,Miami,Debit Card
+TRX-1889,2023-12-11,Home Decor,Rug,12,301.04,173.84,3612.48,1526.4,220,25,Chicago,Credit Card
+TRX-1890,2023-12-23,Fashion,Jeans,1,35.13,25.49,35.13,9.64,125,25,New York,PayPal
+TRX-1891,2024-03-15,Groceries,Quinoa,11,7.16,4.87,78.76,25.19,116,25,New York,Cash
+TRX-1892,2024-04-07,Groceries,Organic Tea,3,12.81,9.74,38.43,9.21,105,25,Houston,Debit Card
+TRX-1893,2023-05-31,Groceries,Coffee,4,28.38,16.6,113.52,47.12,226,25,New York,Cash
+TRX-1894,2024-03-10,Electronics,Smartphone,7,1059.92,589.12,7419.44,3295.6,276,25,Miami,Cash
+TRX-1895,2023-11-10,Electronics,Headphones,12,149.29,89.97,1791.48,711.84,267,25,Los Angeles,Credit Card
+TRX-1896,2024-04-02,Electronics,Headphones,5,181.62,107.64,908.1,369.9,238,25,Houston,Credit Card
+TRX-1897,2023-08-12,Groceries,Olive Oil,12,37.15,24.08,445.8,156.84,28,25,Los Angeles,Cash
+TRX-1898,2023-10-28,Fashion,Jacket,4,123.4,84.38,493.6,156.08,199,25,Miami,Debit Card
+TRX-1899,2024-03-02,Fashion,Sneakers,7,142.55,90.61,997.85,363.58,207,25,Houston,PayPal
+TRX-1900,2023-03-08,Fashion,Sneakers,8,120.19,88.35,961.52,254.72,110,25,Los Angeles,PayPal
+TRX-1901,2023-06-05,Groceries,Coffee,8,31.23,15.93,249.84,122.4,142,25,Los Angeles,Credit Card
+TRX-1902,2023-03-31,Electronics,Smartwatch,3,369.02,238.09,1107.06,392.79,284,25,New York,Credit Card
+TRX-1903,2023-04-25,Home Decor,Cushion,9,17.91,12.28,161.19,50.67,270,25,Chicago,Cash
+TRX-1904,2024-03-12,Home Decor,Vase,3,64.39,38.1,193.17,78.87,290,25,Miami,Credit Card
+TRX-1905,2023-02-24,Electronics,Headphones,2,256.4,129.9,512.8,253.0,80,25,Miami,Credit Card
+TRX-1906,2023-03-22,Electronics,Laptop,6,2008.85,1051.97,12053.1,5741.28,173,25,Houston,Debit Card
+TRX-1907,2023-03-04,Electronics,Laptop,3,1624.5,1058.84,4873.5,1696.98,130,25,Houston,Debit Card
+TRX-1908,2023-09-16,Electronics,Laptop,5,1850.08,1133.93,9250.4,3580.75,112,25,New York,Cash
+TRX-1909,2023-05-06,Home Decor,Candle Holder,11,32.34,20.83,355.74,126.61,96,25,Miami,Debit Card
+TRX-1910,2024-04-04,Fashion,Jeans,7,84.33,53.06,590.31,218.89,257,25,Miami,Cash
+TRX-1911,2024-04-28,Electronics,Headphones,9,84.38,64.56,759.42,178.38,56,25,New York,Cash
+TRX-1912,2023-07-21,Home Decor,Cushion,1,41.94,29.64,41.94,12.3,47,25,Los Angeles,Credit Card
+TRX-1913,2024-03-23,Home Decor,Cushion,9,32.05,18.04,288.45,126.09,176,25,Chicago,Cash
+TRX-1914,2023-12-25,Electronics,Smartwatch,3,414.58,240.02,1243.74,523.68,233,25,Houston,PayPal
+TRX-1915,2023-07-27,Groceries,Quinoa,11,11.34,6.07,124.74,57.97,120,25,Chicago,Credit Card
+TRX-1916,2024-03-26,Electronics,Tablet,12,572.82,316.9,6873.84,3071.04,82,25,Miami,Cash
+TRX-1917,2024-01-23,Fashion,T-Shirt,6,26.85,17.68,161.1,55.02,105,25,New York,Credit Card
+TRX-1918,2023-09-16,Home Decor,Wall Art,7,130.97,86.58,916.79,310.73,79,25,New York,Cash
+TRX-1919,2024-04-26,Home Decor,Candle Holder,11,23.06,16.63,253.66,70.73,82,25,Houston,Cash
+TRX-1920,2023-10-25,Electronics,Headphones,12,122.94,83.9,1475.28,468.48,137,25,Chicago,Cash
+TRX-1921,2023-03-13,Home Decor,Candle Holder,11,38.42,21.34,422.62,187.88,212,25,Miami,PayPal
+TRX-1922,2023-08-21,Electronics,Smartwatch,6,289.33,201.65,1735.98,526.08,74,25,Los Angeles,Debit Card
+TRX-1923,2023-09-01,Groceries,Coffee,3,14.25,8.92,42.75,15.99,136,25,Houston,Credit Card
+TRX-1924,2024-02-03,Home Decor,Candle Holder,9,29.01,16.95,261.09,108.54,223,25,Chicago,Debit Card
+TRX-1925,2023-08-02,Groceries,Pasta,12,6.03,3.07,72.36,35.52,101,25,Los Angeles,PayPal
+TRX-1926,2024-03-17,Groceries,Quinoa,9,13.35,6.75,120.15,59.4,291,25,New York,PayPal
+TRX-1927,2023-07-09,Groceries,Pasta,9,1.55,1.1,13.95,4.05,81,25,Miami,Debit Card
+TRX-1928,2023-03-20,Electronics,Smartphone,9,767.71,510.88,6909.39,2311.47,81,25,Chicago,Cash
+TRX-1929,2023-03-14,Home Decor,Lamp,3,62.87,47.64,188.61,45.69,242,25,New York,Cash
+TRX-1930,2023-03-04,Home Decor,Wall Art,1,62.99,34.65,62.99,28.34,207,25,New York,Credit Card
+TRX-1931,2024-02-05,Groceries,Pasta,6,4.61,2.72,27.66,11.34,217,25,Houston,PayPal
+TRX-1932,2023-08-18,Fashion,Hoodie,11,71.66,39.09,788.26,358.27,95,25,Chicago,Credit Card
+TRX-1933,2023-01-24,Groceries,Pasta,9,2.68,1.7,24.12,8.82,247,25,Chicago,Credit Card
+TRX-1934,2023-06-08,Fashion,Socks Pack,12,9.14,5.25,109.68,46.68,81,25,Miami,Credit Card
+TRX-1935,2023-09-25,Fashion,Hoodie,10,66.37,36.26,663.7,301.1,116,25,Houston,Credit Card
+TRX-1936,2023-05-21,Electronics,Bluetooth Speaker,1,109.52,76.81,109.52,32.71,134,25,Los Angeles,Debit Card
+TRX-1937,2023-09-09,Electronics,Tablet,1,587.23,371.37,587.23,215.86,40,25,Chicago,Debit Card
+TRX-1938,2023-05-12,Fashion,Jacket,7,87.5,52.41,612.5,245.63,69,25,New York,Credit Card
+TRX-1939,2023-03-20,Fashion,Sneakers,2,74.06,50.08,148.12,47.96,185,25,Houston,PayPal
+TRX-1940,2023-01-30,Electronics,Tablet,12,631.06,442.22,7572.72,2266.08,170,25,Houston,Credit Card
+TRX-1941,2024-04-27,Home Decor,Wall Art,7,80.97,53.03,566.79,195.58,84,25,New York,PayPal
+TRX-1942,2023-07-17,Fashion,Hoodie,9,61.82,37.58,556.38,218.16,79,25,Chicago,Credit Card
+TRX-1943,2023-07-28,Home Decor,Cushion,1,28.34,21.06,28.34,7.28,148,25,New York,Cash
+TRX-1944,2023-06-05,Electronics,Laptop,3,1940.81,1105.19,5822.43,2506.86,235,25,Houston,Credit Card
+TRX-1945,2023-10-03,Fashion,Jeans,4,75.75,38.07,303.0,150.72,242,25,Miami,Debit Card
+TRX-1946,2023-05-29,Electronics,Smartphone,10,1270.06,643.79,12700.6,6262.7,105,25,New York,Credit Card
+TRX-1947,2023-06-29,Groceries,Honey,7,20.35,10.78,142.45,66.99,131,25,Miami,Cash
+TRX-1948,2023-02-15,Electronics,Laptop,5,1856.24,1095.67,9281.2,3802.85,227,25,New York,PayPal
+TRX-1949,2024-03-28,Home Decor,Cushion,6,23.51,14.22,141.06,55.74,199,25,Chicago,Debit Card
+TRX-1950,2023-08-24,Home Decor,Wall Art,4,111.31,72.98,445.24,153.32,194,25,New York,PayPal
+TRX-1951,2023-03-30,Electronics,Tablet,11,666.8,345.31,7334.8,3536.39,230,25,Miami,Debit Card
+TRX-1952,2023-02-09,Groceries,Olive Oil,11,21.47,11.22,236.17,112.75,34,25,Houston,Credit Card
+TRX-1953,2024-03-05,Home Decor,Cushion,3,41.17,26.55,123.51,43.86,31,25,New York,Debit Card
+TRX-1954,2024-01-24,Home Decor,Wall Art,1,80.86,55.57,80.86,25.29,172,25,Chicago,PayPal
+TRX-1955,2023-04-30,Electronics,Tablet,4,699.8,375.05,2799.2,1299.0,278,25,Chicago,Credit Card
+TRX-1956,2023-01-04,Home Decor,Cushion,4,50.42,28.09,201.68,89.32,126,25,Houston,Credit Card
+TRX-1957,2023-12-04,Home Decor,Rug,4,184.58,130.05,738.32,218.12,115,25,New York,PayPal
+TRX-1958,2024-03-27,Electronics,Laptop,4,1535.58,903.85,6142.32,2526.92,293,25,Chicago,PayPal
+TRX-1959,2023-10-14,Electronics,Bluetooth Speaker,11,110.54,63.89,1215.94,513.15,251,25,New York,Debit Card
+TRX-1960,2023-03-04,Electronics,Smartwatch,5,385.84,193.25,1929.2,962.95,290,25,Houston,Debit Card
+TRX-1961,2023-01-25,Home Decor,Rug,4,319.0,166.26,1276.0,610.96,168,25,Houston,Debit Card
+TRX-1962,2024-02-18,Home Decor,Vase,10,41.06,26.76,410.6,143.0,32,25,Los Angeles,Debit Card
+TRX-1963,2023-11-17,Electronics,Laptop,2,1344.89,878.75,2689.78,932.28,77,25,New York,Debit Card
+TRX-1964,2024-03-06,Groceries,Coffee,6,24.22,13.93,145.32,61.74,152,25,Los Angeles,Credit Card
+TRX-1965,2023-09-24,Groceries,Organic Tea,6,27.47,14.59,164.82,77.28,145,25,New York,Debit Card
+TRX-1966,2024-04-14,Electronics,Bluetooth Speaker,1,72.59,52.32,72.59,20.27,46,25,Houston,Cash
+TRX-1967,2023-06-04,Electronics,Laptop,1,1535.51,824.8,1535.51,710.71,250,25,New York,Credit Card
+TRX-1968,2023-02-19,Electronics,Tablet,7,493.52,260.44,3454.64,1631.56,233,25,Los Angeles,Credit Card
+TRX-1969,2023-11-14,Groceries,Pasta,10,3.82,2.39,38.2,14.3,71,25,Chicago,Credit Card
+TRX-1970,2023-01-07,Groceries,Olive Oil,2,21.41,14.92,42.82,12.98,62,25,Miami,PayPal
+TRX-1971,2024-01-07,Fashion,Socks Pack,8,15.63,10.09,125.04,44.32,249,25,Los Angeles,PayPal
+TRX-1972,2023-09-20,Fashion,T-Shirt,7,16.56,10.91,115.92,39.55,206,25,Chicago,PayPal
+TRX-1973,2023-01-05,Fashion,Jacket,6,124.54,80.87,747.24,262.02,289,25,Miami,PayPal
+TRX-1974,2023-08-05,Electronics,Laptop,1,1889.97,1002.84,1889.97,887.13,205,25,Los Angeles,PayPal
+TRX-1975,2023-12-21,Fashion,T-Shirt,12,26.72,15.12,320.64,139.2,257,25,Miami,Cash
+TRX-1976,2023-08-21,Home Decor,Rug,2,155.99,101.95,311.98,108.08,49,25,Houston,PayPal
+TRX-1977,2023-04-20,Electronics,Bluetooth Speaker,10,60.13,41.15,601.3,189.8,142,25,Houston,Cash
+TRX-1978,2023-07-05,Groceries,Organic Tea,1,16.9,9.0,16.9,7.9,34,25,New York,Cash
+TRX-1979,2023-11-20,Electronics,Tablet,4,410.49,273.04,1641.96,549.8,210,25,New York,Credit Card
+TRX-1980,2024-01-04,Fashion,Jeans,5,50.78,34.94,253.9,79.2,114,25,Chicago,PayPal
+TRX-1981,2023-01-11,Fashion,Jeans,2,48.67,25.75,97.34,45.84,98,25,Houston,Credit Card
+TRX-1982,2023-12-05,Home Decor,Wall Art,6,65.2,44.41,391.2,124.74,111,25,Miami,Debit Card
+TRX-1983,2023-04-09,Electronics,Smartphone,4,863.12,443.33,3452.48,1679.16,219,25,Chicago,Cash
+TRX-1984,2023-10-28,Groceries,Quinoa,10,7.29,5.47,72.9,18.2,116,25,Miami,Cash
+TRX-1985,2024-03-22,Fashion,Sneakers,5,99.74,57.3,498.7,212.2,89,25,Miami,Debit Card
+TRX-1986,2023-11-11,Fashion,Socks Pack,11,9.47,5.81,104.17,40.26,52,25,Los Angeles,Debit Card
+TRX-1987,2023-07-11,Home Decor,Cushion,12,29.05,20.38,348.6,104.04,287,25,Houston,Debit Card
+TRX-1988,2023-11-29,Groceries,Honey,10,18.6,10.65,186.0,79.5,38,25,Los Angeles,PayPal
+TRX-1989,2023-08-06,Fashion,Jacket,5,214.99,136.32,1074.95,393.35,218,25,Miami,PayPal
+TRX-1990,2023-06-01,Home Decor,Lamp,2,87.87,63.03,175.74,49.68,255,25,Miami,Cash
+TRX-1991,2023-08-07,Fashion,Hoodie,6,35.21,21.23,211.26,83.88,254,25,Houston,Debit Card
+TRX-1992,2023-01-13,Groceries,Honey,7,18.93,12.44,132.51,45.43,114,25,Houston,PayPal
+TRX-1993,2024-03-07,Home Decor,Candle Holder,5,17.94,9.29,89.7,43.25,281,25,Miami,Credit Card
+TRX-1994,2023-10-07,Home Decor,Wall Art,1,37.62,27.87,37.62,9.75,131,25,Chicago,PayPal
+TRX-1995,2024-03-08,Home Decor,Lamp,11,90.1,48.16,991.1,461.34,159,25,Los Angeles,PayPal
+TRX-1996,2024-02-05,Home Decor,Vase,6,57.05,38.1,342.3,113.7,230,25,Houston,Credit Card
+TRX-1997,2024-03-19,Groceries,Quinoa,3,12.98,7.08,38.94,17.7,230,25,Los Angeles,PayPal
+TRX-1998,2024-01-23,Fashion,Jacket,9,125.53,73.37,1129.77,469.44,260,25,Houston,Cash
+TRX-1999,2023-08-02,Electronics,Smartwatch,12,375.36,234.58,4504.32,1689.36,125,25,Houston,Debit Card
+TRX-2000,2024-04-27,Electronics,Smartwatch,5,313.32,163.9,1566.6,747.1,29,25,Houston,Cash
+TRX-2001,2024-01-26,Home Decor,Wall Art,7,95.29,53.53,667.03,292.32,176,25,Chicago,Credit Card
+TRX-2002,2023-10-18,Electronics,Laptop,6,1694.4,861.48,10166.4,4997.52,224,25,Houston,PayPal
+TRX-2003,2023-06-18,Groceries,Coffee,2,19.1,13.34,38.2,11.52,259,25,Chicago,Credit Card
+TRX-2004,2023-11-05,Fashion,T-Shirt,12,28.66,20.12,343.92,102.48,268,25,New York,PayPal
+TRX-2005,2023-04-30,Fashion,T-Shirt,4,37.16,23.67,148.64,53.96,175,25,Miami,Credit Card
+TRX-2006,2024-03-16,Groceries,Coffee,6,15.29,11.69,91.74,21.6,234,25,Houston,PayPal
+TRX-2007,2023-07-19,Electronics,Laptop,2,1658.61,1014.58,3317.22,1288.06,133,25,Los Angeles,PayPal
+TRX-2008,2023-11-06,Home Decor,Cushion,3,46.53,26.36,139.59,60.51,185,25,Miami,PayPal
+TRX-2009,2023-02-02,Groceries,Honey,8,15.17,7.61,121.36,60.48,226,25,Miami,PayPal
+TRX-2010,2023-01-21,Home Decor,Rug,10,297.0,183.09,2970.0,1139.1,66,25,Chicago,Debit Card
+TRX-2011,2023-11-10,Home Decor,Candle Holder,7,41.4,22.32,289.8,133.56,112,25,Houston,PayPal
+TRX-2012,2023-04-04,Fashion,Hoodie,11,68.06,42.0,748.66,286.66,67,25,Houston,Credit Card
+TRX-2013,2023-12-08,Fashion,Jeans,5,60.16,34.58,300.8,127.9,59,25,Los Angeles,Debit Card
+TRX-2014,2023-09-16,Groceries,Olive Oil,2,18.42,11.82,36.84,13.2,194,25,Houston,Debit Card
+TRX-2015,2023-02-07,Fashion,Sneakers,1,72.58,54.52,72.58,18.06,265,25,Houston,Cash
+TRX-2016,2023-12-30,Groceries,Organic Tea,2,11.73,8.97,23.46,5.52,97,25,Chicago,Debit Card
+TRX-2017,2024-01-01,Groceries,Pasta,4,2.02,1.2,8.08,3.28,250,25,Los Angeles,Debit Card
+TRX-2018,2023-04-01,Home Decor,Wall Art,2,44.17,33.65,88.34,21.04,178,25,New York,Debit Card
+TRX-2019,2023-03-20,Fashion,T-Shirt,5,26.25,20.07,131.25,30.9,250,25,Chicago,PayPal
+TRX-2020,2023-08-15,Fashion,Socks Pack,4,9.47,5.34,37.88,16.52,50,25,Miami,Credit Card
+TRX-2021,2023-01-25,Groceries,Quinoa,1,7.82,5.85,7.82,1.97,222,25,Los Angeles,PayPal
+TRX-2022,2023-01-08,Home Decor,Wall Art,1,47.2,36.0,47.2,11.2,201,25,Los Angeles,Credit Card
+TRX-2023,2024-01-06,Fashion,T-Shirt,3,41.29,21.95,123.87,58.02,112,25,New York,Debit Card
+TRX-2024,2023-04-17,Electronics,Smartwatch,10,316.92,182.27,3169.2,1346.5,222,25,Houston,Credit Card
+TRX-2025,2023-07-25,Fashion,Jeans,1,43.82,28.71,43.82,15.11,190,25,New York,Debit Card
+TRX-2026,2023-11-29,Fashion,Jacket,5,126.78,72.01,633.9,273.85,213,25,New York,Credit Card
+TRX-2027,2023-12-31,Fashion,Jacket,2,137.79,80.15,275.58,115.28,115,25,Chicago,Credit Card
+TRX-2028,2023-03-10,Home Decor,Candle Holder,12,35.21,19.84,422.52,184.44,188,25,Los Angeles,Cash
+TRX-2029,2023-08-18,Groceries,Coffee,10,19.59,11.35,195.9,82.4,215,25,Miami,PayPal
+TRX-2030,2023-06-08,Electronics,Laptop,2,1480.55,808.49,2961.1,1344.12,149,25,Houston,PayPal
+TRX-2031,2023-03-19,Electronics,Smartphone,4,727.7,441.27,2910.8,1145.72,218,25,Los Angeles,Credit Card
+TRX-2032,2024-03-25,Fashion,Socks Pack,12,21.54,10.98,258.48,126.72,186,25,Los Angeles,Cash
+TRX-2033,2023-11-28,Home Decor,Candle Holder,7,28.39,21.38,198.73,49.07,170,25,New York,PayPal
+TRX-2034,2023-05-08,Home Decor,Lamp,11,74.7,44.53,821.7,331.87,132,25,Miami,Debit Card
+TRX-2035,2023-02-05,Home Decor,Wall Art,8,72.24,55.39,577.92,134.8,120,25,New York,PayPal
+TRX-2036,2023-05-01,Fashion,Jeans,4,48.38,28.21,193.52,80.68,285,25,New York,Debit Card
+TRX-2037,2023-04-01,Groceries,Honey,7,10.51,7.31,73.57,22.4,150,25,Chicago,Cash
+TRX-2038,2023-02-10,Groceries,Quinoa,8,9.92,5.21,79.36,37.68,206,25,Houston,Debit Card
+TRX-2039,2023-08-10,Fashion,Jacket,12,155.68,94.14,1868.16,738.48,97,25,Houston,Credit Card
+TRX-2040,2023-11-01,Groceries,Pasta,5,6.52,3.56,32.6,14.8,103,25,Miami,PayPal
+TRX-2041,2023-10-15,Home Decor,Cushion,7,31.17,19.27,218.19,83.3,269,25,New York,Cash
+TRX-2042,2023-01-03,Fashion,Socks Pack,4,13.65,9.69,54.6,15.84,32,25,Miami,Cash
+TRX-2043,2023-07-11,Groceries,Pasta,12,7.4,3.78,88.8,43.44,214,25,Houston,Cash
+TRX-2044,2023-07-17,Electronics,Headphones,2,276.27,138.5,552.54,275.54,111,25,Los Angeles,Debit Card
+TRX-2045,2023-12-19,Home Decor,Candle Holder,11,25.02,13.93,275.22,121.99,207,25,New York,Debit Card
+TRX-2046,2023-11-20,Groceries,Quinoa,6,8.96,5.48,53.76,20.88,38,25,Los Angeles,Cash
+TRX-2047,2023-12-06,Groceries,Quinoa,10,7.19,4.88,71.9,23.1,102,25,New York,Credit Card
+TRX-2048,2023-10-28,Electronics,Bluetooth Speaker,12,102.9,65.58,1234.8,447.84,59,25,Miami,PayPal
+TRX-2049,2023-09-14,Groceries,Organic Tea,5,19.64,13.3,98.2,31.7,220,25,Miami,Cash
+TRX-2050,2024-02-02,Groceries,Quinoa,10,12.69,9.22,126.9,34.7,196,25,Los Angeles,Cash
+TRX-2051,2024-02-22,Fashion,Socks Pack,3,13.61,8.98,40.83,13.89,278,25,New York,Credit Card
+TRX-2052,2024-01-11,Electronics,Bluetooth Speaker,5,81.01,50.89,405.05,150.6,245,25,Los Angeles,PayPal
+TRX-2053,2023-09-15,Home Decor,Wall Art,3,109.8,76.32,329.4,100.44,83,25,Houston,PayPal
+TRX-2054,2023-05-13,Fashion,Jeans,4,38.64,27.06,154.56,46.32,235,25,Houston,Credit Card
+TRX-2055,2023-02-02,Fashion,T-Shirt,5,22.53,14.4,112.65,40.65,200,25,New York,PayPal
+TRX-2056,2023-05-17,Groceries,Pasta,1,4.14,3.02,4.14,1.12,32,25,Miami,Credit Card
+TRX-2057,2023-09-24,Electronics,Laptop,10,1316.74,1008.93,13167.4,3078.1,156,25,Houston,Debit Card
+TRX-2058,2023-06-11,Home Decor,Rug,6,187.33,120.12,1123.98,403.26,146,25,Chicago,Debit Card
+TRX-2059,2024-02-17,Groceries,Olive Oil,6,16.82,10.86,100.92,35.76,75,25,New York,Debit Card
+TRX-2060,2023-11-05,Groceries,Quinoa,1,17.55,9.01,17.55,8.54,91,25,Miami,Cash
+TRX-2061,2023-09-21,Fashion,Sneakers,8,127.52,71.63,1020.16,447.12,233,25,Los Angeles,Credit Card
+TRX-2062,2023-06-16,Home Decor,Vase,12,65.01,34.01,780.12,372.0,245,25,Los Angeles,Debit Card
+TRX-2063,2024-04-25,Groceries,Quinoa,7,10.42,7.68,72.94,19.18,266,25,New York,Debit Card
+TRX-2064,2024-03-24,Home Decor,Rug,9,122.25,87.31,1100.25,314.46,279,25,New York,PayPal
+TRX-2065,2024-03-23,Groceries,Coffee,9,19.5,11.01,175.5,76.41,260,25,Los Angeles,Debit Card
+TRX-2066,2023-03-29,Electronics,Headphones,4,170.74,116.26,682.96,217.92,71,25,New York,Debit Card
+TRX-2067,2024-01-28,Electronics,Laptop,7,1790.85,1171.6,12535.95,4334.75,166,25,Los Angeles,Cash
+TRX-2068,2023-11-21,Groceries,Quinoa,9,6.61,4.74,59.49,16.83,272,25,New York,Cash
+TRX-2069,2023-06-25,Fashion,Hoodie,11,73.96,42.99,813.56,340.67,212,25,Houston,Debit Card
+TRX-2070,2023-02-15,Fashion,Jeans,2,51.23,34.07,102.46,34.32,202,25,Miami,PayPal
+TRX-2071,2023-10-23,Electronics,Tablet,7,613.88,323.55,4297.16,2032.31,23,25,Chicago,Credit Card
+TRX-2072,2024-02-13,Fashion,Jacket,6,225.48,147.98,1352.88,465.0,88,25,Miami,PayPal
+TRX-2073,2023-03-16,Electronics,Headphones,6,96.58,50.92,579.48,273.96,175,25,Los Angeles,Debit Card
+TRX-2074,2024-03-10,Groceries,Organic Tea,11,15.44,11.01,169.84,48.73,36,25,Miami,Cash
+TRX-2075,2023-10-21,Home Decor,Rug,12,275.41,198.65,3304.92,921.12,262,25,Los Angeles,Debit Card
+TRX-2076,2023-03-20,Home Decor,Candle Holder,6,32.76,24.43,196.56,49.98,131,25,Los Angeles,Credit Card
+TRX-2077,2024-04-12,Fashion,Jacket,11,185.26,122.74,2037.86,687.72,100,25,New York,Debit Card
+TRX-2078,2023-07-20,Home Decor,Cushion,7,46.96,23.56,328.72,163.8,59,25,Miami,Cash
+TRX-2079,2023-07-21,Home Decor,Candle Holder,9,42.42,23.69,381.78,168.57,70,25,Los Angeles,Cash
+TRX-2080,2023-03-12,Electronics,Bluetooth Speaker,10,79.47,45.2,794.7,342.7,246,25,Houston,Cash
+TRX-2081,2023-11-30,Fashion,Jeans,12,59.51,32.63,714.12,322.56,22,25,Chicago,Credit Card
+TRX-2082,2024-04-19,Fashion,Jacket,3,231.92,145.04,695.76,260.64,55,25,New York,Cash
+TRX-2083,2023-11-29,Groceries,Organic Tea,9,19.97,14.45,179.73,49.68,194,25,Miami,Debit Card
+TRX-2084,2023-05-04,Fashion,Socks Pack,2,18.0,12.23,36.0,11.54,231,25,Houston,Cash
+TRX-2085,2023-12-04,Fashion,Socks Pack,11,22.95,12.45,252.45,115.5,64,25,Houston,Debit Card
+TRX-2086,2023-03-01,Home Decor,Candle Holder,2,29.74,19.1,59.48,21.28,70,25,New York,Debit Card
+TRX-2087,2023-05-21,Fashion,T-Shirt,8,37.43,18.8,299.44,149.04,70,25,Miami,PayPal
+TRX-2088,2023-10-20,Groceries,Pasta,5,7.17,4.0,35.85,15.85,89,25,New York,Cash
+TRX-2089,2023-07-27,Electronics,Bluetooth Speaker,3,140.07,75.44,420.21,193.89,37,25,Houston,Debit Card
+TRX-2090,2023-03-05,Electronics,Tablet,11,700.15,417.43,7701.65,3109.92,125,25,New York,PayPal
+TRX-2091,2023-01-21,Fashion,T-Shirt,2,34.08,18.32,68.16,31.52,93,25,Miami,PayPal
+TRX-2092,2023-02-13,Fashion,T-Shirt,1,34.96,18.44,34.96,16.52,92,25,Miami,Cash
+TRX-2093,2023-01-01,Home Decor,Rug,11,166.69,84.02,1833.59,909.37,146,25,Chicago,Credit Card
+TRX-2094,2023-12-22,Home Decor,Candle Holder,8,23.88,17.08,191.04,54.4,182,25,Miami,Cash
+TRX-2095,2023-01-19,Fashion,Socks Pack,4,11.22,5.99,44.88,20.92,122,25,Los Angeles,Cash
+TRX-2096,2023-05-23,Fashion,Jeans,6,66.87,46.08,401.22,124.74,89,25,Miami,Debit Card
+TRX-2097,2023-07-24,Electronics,Tablet,3,471.73,300.99,1415.19,512.22,260,25,New York,Cash
+TRX-2098,2024-01-11,Groceries,Quinoa,11,7.01,4.86,77.11,23.65,156,25,Los Angeles,Cash
+TRX-2099,2023-07-14,Fashion,Jacket,7,201.08,132.16,1407.56,482.44,36,25,Miami,PayPal
+TRX-2100,2023-07-28,Electronics,Smartwatch,9,223.71,162.46,2013.39,551.25,54,25,Chicago,Credit Card
+TRX-2101,2023-05-21,Home Decor,Lamp,4,107.54,76.68,430.16,123.44,31,25,New York,Debit Card
+TRX-2102,2023-03-31,Fashion,Jacket,2,268.28,145.18,536.56,246.2,297,25,Chicago,Debit Card
+TRX-2103,2023-10-10,Electronics,Tablet,5,543.79,319.78,2718.95,1120.05,163,25,Miami,Credit Card
+TRX-2104,2023-06-26,Electronics,Laptop,3,1693.36,927.2,5080.08,2298.48,233,25,Houston,PayPal
+TRX-2105,2023-03-06,Home Decor,Vase,11,64.05,35.6,704.55,312.95,92,25,Houston,Cash
+TRX-2106,2023-12-14,Electronics,Bluetooth Speaker,4,96.6,61.96,386.4,138.56,240,25,Houston,PayPal
+TRX-2107,2023-08-08,Groceries,Honey,5,20.46,12.39,102.3,40.35,291,25,Los Angeles,Cash
+TRX-2108,2023-11-21,Electronics,Smartwatch,2,289.58,190.65,579.16,197.86,68,25,New York,PayPal
+TRX-2109,2023-10-11,Electronics,Laptop,5,1400.16,1030.13,7000.8,1850.15,277,25,New York,Debit Card
+TRX-2110,2024-03-30,Fashion,Jacket,11,177.57,99.78,1953.27,855.69,82,25,Houston,Credit Card
+TRX-2111,2024-01-19,Fashion,Socks Pack,9,8.1,5.07,72.9,27.27,197,25,Los Angeles,Credit Card
+TRX-2112,2024-04-07,Groceries,Organic Tea,9,22.53,11.75,202.77,97.02,136,25,Los Angeles,Credit Card
+TRX-2113,2023-09-11,Home Decor,Wall Art,7,120.15,61.09,841.05,413.42,217,25,Los Angeles,Cash
+TRX-2114,2024-03-11,Electronics,Smartwatch,9,356.03,241.4,3204.27,1031.67,81,25,Chicago,Cash
+TRX-2115,2023-10-19,Groceries,Honey,11,10.57,8.12,116.27,26.95,220,25,Los Angeles,Cash
+TRX-2116,2023-07-02,Electronics,Headphones,1,263.72,139.25,263.72,124.47,32,25,Miami,Debit Card
+TRX-2117,2023-04-06,Home Decor,Lamp,12,66.78,51.23,801.36,186.6,223,25,Chicago,Credit Card
+TRX-2118,2024-04-05,Electronics,Headphones,9,134.84,99.2,1213.56,320.76,99,25,Houston,Credit Card
+TRX-2119,2023-08-29,Groceries,Coffee,4,16.82,9.56,67.28,29.04,228,25,Chicago,Cash
+TRX-2120,2023-02-25,Home Decor,Cushion,5,46.65,27.84,233.25,94.05,249,25,Houston,PayPal
+TRX-2121,2023-04-12,Fashion,Sneakers,12,120.37,92.3,1444.44,336.84,74,25,Los Angeles,Cash
+TRX-2122,2023-03-24,Electronics,Laptop,1,1743.95,957.82,1743.95,786.13,130,25,Houston,Cash
+TRX-2123,2024-01-01,Electronics,Headphones,11,162.89,98.91,1791.79,703.78,84,25,Chicago,Debit Card
+TRX-2124,2023-03-06,Groceries,Organic Tea,1,8.39,6.1,8.39,2.29,108,25,Chicago,Credit Card
+TRX-2125,2024-01-13,Fashion,T-Shirt,10,31.05,20.17,310.5,108.8,24,25,Houston,Debit Card
+TRX-2126,2023-11-13,Home Decor,Lamp,4,108.42,59.16,433.68,197.04,104,25,Miami,PayPal
+TRX-2127,2023-05-07,Fashion,Sneakers,12,178.43,93.67,2141.16,1017.12,237,25,Los Angeles,Debit Card
+TRX-2128,2024-03-13,Electronics,Bluetooth Speaker,4,114.93,66.52,459.72,193.64,102,25,Los Angeles,Credit Card
+TRX-2129,2023-08-07,Fashion,Jacket,3,107.32,53.84,321.96,160.44,36,25,Miami,PayPal
+TRX-2130,2023-11-21,Electronics,Smartphone,12,857.27,514.11,10287.24,4117.92,136,25,Los Angeles,Cash
+TRX-2131,2023-06-05,Groceries,Pasta,1,1.89,1.18,1.89,0.71,85,25,Chicago,Cash
+TRX-2132,2023-04-04,Home Decor,Lamp,1,107.08,72.7,107.08,34.38,49,25,New York,Credit Card
+TRX-2133,2023-02-21,Home Decor,Wall Art,10,64.08,42.83,640.8,212.5,240,25,Los Angeles,Cash
+TRX-2134,2023-01-07,Groceries,Honey,11,11.95,8.67,131.45,36.08,85,25,Chicago,Cash
+TRX-2135,2023-05-02,Home Decor,Candle Holder,6,35.48,21.24,212.88,85.44,165,25,Los Angeles,Debit Card
+TRX-2136,2023-01-22,Electronics,Smartphone,2,799.17,439.15,1598.34,720.04,125,25,Los Angeles,Debit Card
+TRX-2137,2024-01-07,Electronics,Smartphone,5,1183.07,682.55,5915.35,2502.6,267,25,Los Angeles,PayPal
+TRX-2138,2024-04-01,Electronics,Laptop,5,1477.51,876.68,7387.55,3004.15,202,25,Chicago,Debit Card
+TRX-2139,2024-02-09,Electronics,Headphones,9,90.45,56.77,814.05,303.12,32,25,Los Angeles,Cash
+TRX-2140,2023-04-08,Fashion,Sneakers,12,73.25,43.18,879.0,360.84,221,25,Houston,Credit Card
+TRX-2141,2023-07-25,Fashion,Jacket,7,196.22,125.07,1373.54,498.05,162,25,Los Angeles,PayPal
+TRX-2142,2024-03-26,Electronics,Laptop,1,1763.79,1028.76,1763.79,735.03,291,25,Houston,Cash
+TRX-2143,2023-03-29,Home Decor,Wall Art,2,65.04,43.71,130.08,42.66,142,25,New York,PayPal
+TRX-2144,2024-04-19,Home Decor,Vase,5,66.99,34.19,334.95,164.0,93,25,Chicago,Credit Card
+TRX-2145,2023-11-20,Fashion,Jeans,6,56.87,43.71,341.22,78.96,212,25,Chicago,Credit Card
+TRX-2146,2023-06-16,Home Decor,Candle Holder,5,19.81,10.27,99.05,47.7,54,25,New York,Cash
+TRX-2147,2023-10-03,Fashion,Socks Pack,1,20.86,14.65,20.86,6.21,83,25,Houston,Cash
+TRX-2148,2023-11-19,Fashion,Jacket,10,107.24,72.06,1072.4,351.8,222,25,Los Angeles,Debit Card
+TRX-2149,2023-02-17,Fashion,Socks Pack,8,19.1,12.26,152.8,54.72,275,25,Los Angeles,Debit Card
+TRX-2150,2023-04-03,Fashion,Jeans,12,51.95,31.61,623.4,244.08,162,25,New York,Cash
+TRX-2151,2023-02-05,Fashion,Jeans,4,95.49,53.61,381.96,167.52,99,25,New York,Debit Card
+TRX-2152,2024-01-06,Fashion,Jacket,2,278.9,140.91,557.8,275.98,297,25,Los Angeles,Credit Card
+TRX-2153,2024-01-26,Electronics,Headphones,1,121.73,88.4,121.73,33.33,51,25,Los Angeles,PayPal
+TRX-2154,2024-02-10,Electronics,Smartwatch,1,285.68,164.26,285.68,121.42,33,25,New York,Cash
+TRX-2155,2024-02-22,Electronics,Laptop,8,1567.43,855.69,12539.44,5693.92,105,25,Chicago,Cash
+TRX-2156,2023-11-18,Groceries,Organic Tea,5,12.5,7.44,62.5,25.3,88,25,New York,Credit Card
+TRX-2157,2023-03-14,Electronics,Tablet,7,512.93,309.35,3590.51,1425.06,23,25,Los Angeles,Credit Card
+TRX-2158,2023-04-26,Fashion,Jacket,5,137.0,88.54,685.0,242.3,221,25,New York,Debit Card
+TRX-2159,2023-07-02,Fashion,T-Shirt,5,26.33,13.37,131.65,64.8,64,25,Miami,Cash
+TRX-2160,2023-11-06,Electronics,Smartwatch,1,471.07,242.33,471.07,228.74,106,25,Los Angeles,Debit Card
+TRX-2161,2023-12-18,Home Decor,Rug,11,136.43,85.39,1500.73,561.44,173,25,Miami,Cash
+TRX-2162,2024-04-22,Home Decor,Vase,6,38.15,23.13,228.9,90.12,159,25,New York,Credit Card
+TRX-2163,2024-01-05,Fashion,Socks Pack,8,9.08,6.47,72.64,20.88,266,25,New York,Credit Card
+TRX-2164,2023-04-04,Groceries,Quinoa,3,7.73,5.67,23.19,6.18,224,25,Chicago,Cash
+TRX-2165,2024-02-11,Groceries,Pasta,10,4.83,2.44,48.3,23.9,190,25,Los Angeles,PayPal
+TRX-2166,2023-09-30,Groceries,Pasta,8,4.44,2.65,35.52,14.32,139,25,Houston,Credit Card
+TRX-2167,2023-04-23,Groceries,Olive Oil,12,33.33,18.67,399.96,175.92,62,25,Los Angeles,Cash
+TRX-2168,2023-08-31,Electronics,Laptop,9,1571.21,1197.56,14140.89,3362.85,89,25,New York,Credit Card
+TRX-2169,2023-05-31,Home Decor,Lamp,3,154.31,80.93,462.93,220.14,262,25,Los Angeles,Debit Card
+TRX-2170,2023-03-02,Fashion,Jeans,3,72.27,53.97,216.81,54.9,100,25,Houston,Credit Card
+TRX-2171,2023-02-07,Groceries,Honey,10,8.84,6.43,88.4,24.1,264,25,Miami,PayPal
+TRX-2172,2023-01-07,Electronics,Laptop,2,1282.24,946.1,2564.48,672.28,241,25,Los Angeles,PayPal
+TRX-2173,2023-08-29,Groceries,Quinoa,5,8.08,4.84,40.4,16.2,235,25,Chicago,Debit Card
+TRX-2174,2023-01-17,Electronics,Smartwatch,11,216.24,161.13,2378.64,606.21,107,25,Miami,PayPal
+TRX-2175,2023-10-11,Electronics,Headphones,8,236.68,133.27,1893.44,827.28,154,25,Miami,Cash
+TRX-2176,2023-09-25,Fashion,Jacket,2,213.33,143.15,426.66,140.36,221,25,Los Angeles,PayPal
+TRX-2177,2023-10-14,Groceries,Olive Oil,12,17.07,10.84,204.84,74.76,57,25,Houston,Debit Card
+TRX-2178,2023-01-28,Home Decor,Candle Holder,3,35.53,18.91,106.59,49.86,217,25,Houston,PayPal
+TRX-2179,2023-01-15,Home Decor,Vase,6,28.17,18.13,169.02,60.24,146,25,Chicago,PayPal
+TRX-2180,2023-04-07,Electronics,Smartphone,5,606.2,463.57,3031.0,713.15,128,25,New York,PayPal
+TRX-2181,2024-02-09,Home Decor,Vase,10,75.1,44.3,751.0,308.0,267,25,New York,Credit Card
+TRX-2182,2024-01-20,Home Decor,Vase,6,56.56,43.31,339.36,79.5,168,25,Houston,PayPal
+TRX-2183,2023-12-12,Home Decor,Cushion,12,48.57,24.51,582.84,288.72,67,25,Chicago,Debit Card
+TRX-2184,2024-02-12,Electronics,Tablet,10,578.21,411.5,5782.1,1667.1,215,25,Houston,Credit Card
+TRX-2185,2023-02-17,Home Decor,Wall Art,11,52.17,32.12,573.87,220.55,137,25,Los Angeles,PayPal
+TRX-2186,2023-09-25,Fashion,Hoodie,11,64.24,35.49,706.64,316.25,193,25,Houston,PayPal
+TRX-2187,2023-01-21,Home Decor,Lamp,7,98.03,51.62,686.21,324.87,221,25,Los Angeles,PayPal
+TRX-2188,2024-02-17,Electronics,Laptop,2,2049.5,1026.76,4099.0,2045.48,35,25,Los Angeles,Cash
+TRX-2189,2023-03-24,Electronics,Headphones,5,90.28,59.41,451.4,154.35,59,25,Chicago,Cash
+TRX-2190,2023-05-13,Home Decor,Vase,8,30.79,17.13,246.32,109.28,264,25,Chicago,Debit Card
+TRX-2191,2024-03-15,Fashion,T-Shirt,6,40.35,24.58,242.1,94.62,170,25,Houston,Debit Card
+TRX-2192,2023-07-11,Fashion,Jacket,6,163.93,86.67,983.58,463.56,66,25,Houston,Debit Card
+TRX-2193,2024-01-15,Home Decor,Candle Holder,1,17.32,8.73,17.32,8.59,154,25,Miami,Credit Card
+TRX-2194,2024-03-13,Fashion,T-Shirt,7,20.26,14.36,141.82,41.3,60,25,Los Angeles,Debit Card
+TRX-2195,2023-10-01,Groceries,Quinoa,11,7.42,4.56,81.62,31.46,257,25,New York,Credit Card
+TRX-2196,2024-01-29,Fashion,Socks Pack,7,11.99,6.08,83.93,41.37,244,25,Los Angeles,Debit Card
+TRX-2197,2023-04-19,Home Decor,Vase,8,48.98,24.52,391.84,195.68,265,25,New York,Cash
+TRX-2198,2023-11-24,Groceries,Coffee,3,26.42,13.45,79.26,38.91,136,25,Chicago,Credit Card
+TRX-2199,2023-08-31,Groceries,Coffee,7,26.96,17.36,188.72,67.2,132,25,New York,PayPal
+TRX-2200,2023-02-12,Electronics,Bluetooth Speaker,3,75.52,51.15,226.56,73.11,99,25,New York,Cash
+TRX-2201,2023-09-26,Groceries,Coffee,7,19.75,10.98,138.25,61.39,132,25,Chicago,PayPal
+TRX-2202,2023-03-26,Electronics,Smartphone,5,1069.57,668.49,5347.85,2005.4,126,25,Chicago,Debit Card
+TRX-2203,2023-08-12,Groceries,Pasta,12,4.83,2.61,57.96,26.64,199,25,Miami,Debit Card
+TRX-2204,2024-01-06,Electronics,Tablet,2,698.55,406.61,1397.1,583.88,102,25,Chicago,Cash
+TRX-2205,2024-03-18,Electronics,Laptop,8,2263.53,1158.6,18108.24,8839.44,184,25,New York,Debit Card
+TRX-2206,2023-11-21,Home Decor,Rug,3,320.91,161.12,962.73,479.37,257,25,Miami,Credit Card
+TRX-2207,2023-10-07,Electronics,Laptop,12,1572.03,1098.28,18864.36,5685.0,103,25,Miami,Debit Card
+TRX-2208,2023-10-23,Fashion,Sneakers,11,78.4,54.68,862.4,260.92,26,25,Chicago,Cash
+TRX-2209,2023-12-25,Electronics,Smartwatch,2,395.81,239.67,791.62,312.28,283,25,Houston,Debit Card
+TRX-2210,2024-01-27,Groceries,Honey,9,14.82,8.82,133.38,54.0,192,25,New York,PayPal
+TRX-2211,2023-10-05,Groceries,Pasta,3,3.58,2.12,10.74,4.38,250,25,Houston,Cash
+TRX-2212,2023-02-14,Groceries,Quinoa,2,9.89,5.7,19.78,8.38,81,25,New York,Credit Card
+TRX-2213,2023-02-21,Groceries,Coffee,9,23.67,12.96,213.03,96.39,248,25,Miami,Credit Card
+TRX-2214,2023-07-15,Home Decor,Cushion,9,26.26,14.24,236.34,108.18,79,25,Los Angeles,Debit Card
+TRX-2215,2024-04-09,Electronics,Smartwatch,7,478.67,246.76,3350.69,1623.37,225,25,New York,Cash
+TRX-2216,2023-06-07,Fashion,Hoodie,5,54.62,28.51,273.1,130.55,237,25,Los Angeles,Credit Card
+TRX-2217,2024-03-06,Groceries,Coffee,6,11.48,8.16,68.88,19.92,289,25,Miami,Cash
+TRX-2218,2023-10-12,Home Decor,Wall Art,4,192.97,96.73,771.88,384.96,226,25,Los Angeles,Debit Card
+TRX-2219,2024-01-08,Electronics,Tablet,7,657.39,335.82,4601.73,2250.99,111,25,Houston,Cash
+TRX-2220,2023-09-16,Fashion,Jacket,3,131.36,73.1,394.08,174.78,87,25,Miami,Debit Card
+TRX-2221,2023-02-17,Home Decor,Rug,2,125.52,82.27,251.04,86.5,41,25,Houston,Credit Card
+TRX-2222,2023-10-20,Fashion,T-Shirt,2,32.38,19.27,64.76,26.22,223,25,New York,PayPal
+TRX-2223,2023-12-01,Groceries,Quinoa,4,12.08,7.79,48.32,17.16,139,25,Chicago,PayPal
+TRX-2224,2023-12-04,Fashion,Socks Pack,5,23.68,12.8,118.4,54.4,51,25,Chicago,Credit Card
+TRX-2225,2023-02-26,Fashion,Socks Pack,2,10.4,5.23,20.8,10.34,263,25,Miami,Credit Card
+TRX-2226,2023-02-09,Electronics,Laptop,2,1758.62,912.99,3517.24,1691.26,281,25,Chicago,PayPal
+TRX-2227,2023-09-07,Groceries,Coffee,2,16.98,12.91,33.96,8.14,67,25,Los Angeles,Debit Card
+TRX-2228,2023-04-03,Groceries,Honey,3,17.88,11.07,53.64,20.43,179,25,New York,PayPal
+TRX-2229,2023-11-11,Electronics,Smartphone,8,1382.5,692.77,11060.0,5517.84,24,25,Los Angeles,Cash
+TRX-2230,2023-09-20,Electronics,Laptop,9,1746.26,1042.44,15716.34,6334.38,99,25,Los Angeles,Cash
+TRX-2231,2024-01-08,Electronics,Laptop,2,1134.08,811.8,2268.16,644.56,92,25,Chicago,Cash
+TRX-2232,2023-11-30,Groceries,Organic Tea,9,22.43,14.53,201.87,71.1,171,25,Houston,Debit Card
+TRX-2233,2023-03-30,Groceries,Olive Oil,5,47.08,24.2,235.4,114.4,126,25,Chicago,Debit Card
+TRX-2234,2024-02-11,Electronics,Tablet,3,699.29,408.63,2097.87,871.98,132,25,Houston,Debit Card
+TRX-2235,2023-11-15,Groceries,Pasta,6,4.16,2.79,24.96,8.22,79,25,Miami,Debit Card
+TRX-2236,2024-02-24,Groceries,Organic Tea,11,16.66,10.67,183.26,65.89,51,25,Houston,PayPal
+TRX-2237,2024-02-28,Electronics,Tablet,10,477.03,300.61,4770.3,1764.2,200,25,Houston,Credit Card
+TRX-2238,2023-07-03,Electronics,Laptop,3,1798.43,1123.62,5395.29,2024.43,152,25,New York,PayPal
+TRX-2239,2023-06-13,Home Decor,Lamp,1,58.83,38.7,58.83,20.13,34,25,Chicago,PayPal
+TRX-2240,2023-02-03,Groceries,Olive Oil,9,42.31,21.93,380.79,183.42,218,25,Chicago,PayPal
+TRX-2241,2023-02-08,Fashion,T-Shirt,11,33.16,18.41,364.76,162.25,234,25,Houston,Cash
+TRX-2242,2023-01-24,Home Decor,Wall Art,8,66.6,35.77,532.8,246.64,162,25,Houston,Credit Card
+TRX-2243,2023-05-02,Electronics,Headphones,7,102.6,67.11,718.2,248.43,33,25,Chicago,Credit Card
+TRX-2244,2023-01-19,Electronics,Headphones,7,148.18,78.44,1037.26,488.18,293,25,New York,Cash
+TRX-2245,2024-01-06,Electronics,Smartphone,7,1017.51,540.97,7122.57,3335.78,177,25,Chicago,Cash
+TRX-2246,2023-11-10,Home Decor,Cushion,8,21.37,11.6,170.96,78.16,46,25,Houston,Cash
+TRX-2247,2024-03-07,Groceries,Pasta,2,7.02,3.55,14.04,6.94,219,25,Miami,Credit Card
+TRX-2248,2023-06-15,Electronics,Laptop,2,1070.83,819.13,2141.66,503.4,251,25,Los Angeles,PayPal
+TRX-2249,2023-01-03,Electronics,Laptop,9,2036.1,1089.64,18324.9,8518.14,47,25,Chicago,Credit Card
+TRX-2250,2023-12-19,Electronics,Smartphone,6,925.32,684.14,5551.92,1447.08,218,25,Chicago,PayPal
+TRX-2251,2024-01-21,Fashion,Hoodie,3,46.96,33.82,140.88,39.42,238,25,Houston,Credit Card
+TRX-2252,2023-06-14,Fashion,Hoodie,5,56.42,34.34,282.1,110.4,272,25,Los Angeles,Credit Card
+TRX-2253,2023-12-04,Home Decor,Lamp,4,112.44,72.68,449.76,159.04,131,25,New York,Credit Card
+TRX-2254,2024-02-24,Groceries,Coffee,8,17.91,10.12,143.28,62.32,219,25,Los Angeles,Debit Card
+TRX-2255,2023-09-21,Electronics,Smartwatch,9,292.76,170.87,2634.84,1097.01,181,25,Chicago,Debit Card
+TRX-2256,2023-07-17,Fashion,Hoodie,6,32.23,23.17,193.38,54.36,255,25,Miami,PayPal
+TRX-2257,2023-06-07,Groceries,Organic Tea,11,9.08,5.69,99.88,37.29,71,25,Los Angeles,Debit Card
+TRX-2258,2023-04-06,Electronics,Bluetooth Speaker,8,46.58,35.51,372.64,88.56,158,25,New York,Debit Card
+TRX-2259,2023-07-01,Groceries,Honey,2,15.82,8.12,31.64,15.4,248,25,Los Angeles,PayPal
+TRX-2260,2023-05-20,Groceries,Olive Oil,8,25.24,16.46,201.92,70.24,211,25,New York,Credit Card
+TRX-2261,2023-07-26,Groceries,Quinoa,4,13.74,9.57,54.96,16.68,116,25,Miami,Cash
+TRX-2262,2023-05-08,Groceries,Olive Oil,11,29.32,16.5,322.52,141.02,75,25,Los Angeles,Credit Card
+TRX-2263,2023-02-21,Electronics,Smartphone,9,840.04,572.57,7560.36,2407.23,162,25,Los Angeles,Debit Card
+TRX-2264,2023-05-18,Groceries,Pasta,12,2.36,1.3,28.32,12.72,271,25,Los Angeles,PayPal
+TRX-2265,2024-01-11,Fashion,Sneakers,5,151.74,84.58,758.7,335.8,26,25,New York,PayPal
+TRX-2266,2023-03-29,Groceries,Quinoa,4,11.28,5.83,45.12,21.8,187,25,New York,PayPal
+TRX-2267,2023-12-08,Fashion,Sneakers,1,144.11,102.99,144.11,41.12,271,25,Houston,Cash
+TRX-2268,2023-12-14,Electronics,Laptop,3,2280.61,1189.75,6841.83,3272.58,31,25,Miami,Cash
+TRX-2269,2023-02-26,Groceries,Olive Oil,8,19.15,10.02,153.2,73.04,45,25,New York,Cash
+TRX-2270,2023-02-21,Fashion,Hoodie,2,64.16,35.09,128.32,58.14,183,25,Chicago,Debit Card
+TRX-2271,2023-09-07,Groceries,Quinoa,11,10.26,6.1,112.86,45.76,148,25,Chicago,Debit Card
+TRX-2272,2024-02-01,Electronics,Smartwatch,9,276.22,180.11,2485.98,864.99,268,25,New York,Cash
+TRX-2273,2023-03-14,Electronics,Laptop,11,2263.02,1191.45,24893.22,11787.27,201,25,Houston,Credit Card
+TRX-2274,2023-04-16,Fashion,Hoodie,6,83.67,42.23,502.02,248.64,69,25,Los Angeles,Debit Card
+TRX-2275,2024-03-24,Electronics,Smartwatch,8,421.97,237.71,3375.76,1474.08,291,25,Los Angeles,Cash
+TRX-2276,2023-06-08,Home Decor,Lamp,5,85.11,53.46,425.55,158.25,122,25,New York,Cash
+TRX-2277,2023-05-28,Electronics,Headphones,6,219.77,129.53,1318.62,541.44,80,25,New York,Debit Card
+TRX-2278,2023-11-16,Fashion,Jacket,5,196.77,118.09,983.85,393.4,108,25,Chicago,Debit Card
+TRX-2279,2023-04-22,Home Decor,Vase,1,51.11,38.99,51.11,12.12,173,25,Miami,Credit Card
+TRX-2280,2024-03-03,Electronics,Headphones,11,129.03,80.58,1419.33,532.95,19,25,New York,Cash
+TRX-2281,2023-12-07,Fashion,Sneakers,9,187.76,101.51,1689.84,776.25,100,25,New York,Cash
+TRX-2282,2023-05-29,Fashion,Socks Pack,2,11.92,6.97,23.84,9.9,140,25,New York,Debit Card
+TRX-2283,2023-07-24,Home Decor,Wall Art,7,148.3,84.94,1038.1,443.52,73,25,Chicago,Cash
+TRX-2284,2024-02-16,Home Decor,Wall Art,6,115.59,65.11,693.54,302.88,95,25,Los Angeles,Cash
+TRX-2285,2023-06-02,Fashion,Jacket,2,159.28,105.43,318.56,107.7,264,25,Miami,PayPal
+TRX-2286,2023-06-10,Groceries,Pasta,12,2.15,1.29,25.8,10.32,275,25,Chicago,Debit Card
+TRX-2287,2023-01-15,Home Decor,Cushion,8,38.14,19.33,305.12,150.48,35,25,Houston,Credit Card
+TRX-2288,2023-09-20,Fashion,Hoodie,10,87.37,47.21,873.7,401.6,211,25,Los Angeles,Cash
+TRX-2289,2024-02-18,Electronics,Headphones,8,110.73,62.59,885.84,385.12,287,25,Houston,Credit Card
+TRX-2290,2023-06-20,Electronics,Smartphone,2,957.44,481.05,1914.88,952.78,77,25,Chicago,Debit Card
+TRX-2291,2024-01-14,Home Decor,Vase,9,31.86,18.64,286.74,118.98,48,25,Los Angeles,PayPal
+TRX-2292,2023-06-04,Groceries,Organic Tea,3,12.84,7.24,38.52,16.8,186,25,New York,Debit Card
+TRX-2293,2023-09-24,Fashion,T-Shirt,2,15.49,11.01,30.98,8.96,77,25,Los Angeles,PayPal
+TRX-2294,2023-01-29,Electronics,Headphones,7,86.79,52.47,607.53,240.24,85,25,Chicago,Debit Card
+TRX-2295,2023-05-14,Groceries,Organic Tea,9,24.94,13.2,224.46,105.66,245,25,Miami,Credit Card
+TRX-2296,2023-12-03,Groceries,Organic Tea,12,16.24,11.36,194.88,58.56,141,25,Los Angeles,PayPal
+TRX-2297,2023-09-10,Groceries,Pasta,10,3.3,1.87,33.0,14.3,208,25,Chicago,Debit Card
+TRX-2298,2023-03-17,Groceries,Quinoa,7,14.3,8.8,100.1,38.5,37,25,Chicago,Debit Card
+TRX-2299,2023-11-27,Electronics,Tablet,1,559.5,327.89,559.5,231.61,256,25,New York,Cash
+TRX-2300,2023-03-23,Fashion,Jacket,1,224.07,138.24,224.07,85.83,212,25,Miami,PayPal
+TRX-2301,2023-12-02,Home Decor,Candle Holder,3,28.09,16.93,84.27,33.48,104,25,Chicago,Cash
+TRX-2302,2023-06-05,Groceries,Quinoa,11,12.79,9.15,140.69,40.04,220,25,New York,Debit Card
+TRX-2303,2024-04-19,Groceries,Pasta,12,4.02,2.82,48.24,14.4,277,25,Miami,Cash
+TRX-2304,2023-10-27,Fashion,Socks Pack,6,16.22,8.24,97.32,47.88,230,25,New York,Credit Card
+TRX-2305,2023-09-13,Electronics,Bluetooth Speaker,2,51.91,37.96,103.82,27.9,271,25,Chicago,PayPal
+TRX-2306,2024-01-22,Fashion,T-Shirt,7,33.41,23.5,233.87,69.37,238,25,New York,Credit Card
+TRX-2307,2024-01-26,Home Decor,Vase,8,29.42,16.12,235.36,106.4,213,25,Miami,Credit Card
+TRX-2308,2023-11-23,Fashion,Sneakers,3,76.76,47.54,230.28,87.66,129,25,Los Angeles,Cash
+TRX-2309,2023-03-24,Groceries,Pasta,12,4.43,3.04,53.16,16.68,240,25,Miami,PayPal
+TRX-2310,2023-04-15,Electronics,Tablet,2,502.53,254.85,1005.06,495.36,45,25,Los Angeles,Credit Card
+TRX-2311,2023-04-05,Home Decor,Cushion,6,40.71,21.37,244.26,116.04,294,25,Houston,PayPal
+TRX-2312,2023-11-13,Fashion,Hoodie,6,74.0,44.83,444.0,175.02,94,25,New York,Debit Card
+TRX-2313,2023-03-07,Groceries,Quinoa,2,8.45,6.26,16.9,4.38,292,25,Chicago,Credit Card
+TRX-2314,2023-01-12,Electronics,Headphones,6,125.74,73.06,754.44,316.08,138,25,Chicago,Cash
+TRX-2315,2023-05-28,Groceries,Quinoa,3,11.75,6.15,35.25,16.8,65,25,Miami,PayPal
+TRX-2316,2023-10-26,Home Decor,Cushion,2,37.63,22.37,75.26,30.52,269,25,Chicago,Credit Card
+TRX-2317,2023-03-13,Electronics,Smartwatch,1,276.75,192.14,276.75,84.61,133,25,Miami,Cash
+TRX-2318,2024-04-08,Electronics,Laptop,10,1859.15,997.42,18591.5,8617.3,38,25,Chicago,Credit Card
+TRX-2319,2023-09-03,Groceries,Olive Oil,9,41.14,21.09,370.26,180.45,87,25,Chicago,Credit Card
+TRX-2320,2023-08-09,Electronics,Smartphone,6,800.23,548.98,4801.38,1507.5,268,25,Chicago,PayPal
+TRX-2321,2023-10-01,Electronics,Smartphone,4,753.52,407.91,3014.08,1382.44,220,25,New York,Debit Card
+TRX-2322,2023-12-26,Electronics,Headphones,7,226.16,126.57,1583.12,697.13,241,25,Miami,PayPal
+TRX-2323,2023-06-30,Electronics,Headphones,6,106.97,61.8,641.82,271.02,123,25,Chicago,Debit Card
+TRX-2324,2023-07-31,Electronics,Laptop,4,1528.52,892.81,6114.08,2542.84,49,25,New York,PayPal
+TRX-2325,2023-01-23,Electronics,Smartphone,5,670.11,417.0,3350.55,1265.55,185,25,Chicago,PayPal
+TRX-2326,2023-12-03,Home Decor,Wall Art,2,111.99,68.49,223.98,87.0,67,25,New York,Cash
+TRX-2327,2023-08-16,Fashion,Jacket,4,225.32,120.53,901.28,419.16,180,25,Chicago,Cash
+TRX-2328,2023-09-15,Fashion,Hoodie,9,71.27,46.79,641.43,220.32,74,25,New York,Cash
+TRX-2329,2023-04-15,Groceries,Quinoa,2,15.91,9.7,31.82,12.42,98,25,Miami,PayPal
+TRX-2330,2024-02-22,Home Decor,Candle Holder,12,24.12,17.4,289.44,80.64,90,25,New York,PayPal
+TRX-2331,2023-09-13,Groceries,Quinoa,1,16.9,8.59,16.9,8.31,46,25,Chicago,Cash
+TRX-2332,2024-03-13,Groceries,Honey,5,17.15,12.62,85.75,22.65,221,25,Houston,Credit Card
+TRX-2333,2023-04-05,Groceries,Pasta,7,3.4,2.33,23.8,7.49,243,25,Miami,Credit Card
+TRX-2334,2024-04-10,Home Decor,Vase,1,48.23,31.25,48.23,16.98,201,25,Chicago,PayPal
+TRX-2335,2024-02-05,Electronics,Smartwatch,7,386.19,222.58,2703.33,1145.27,52,25,New York,Debit Card
+TRX-2336,2024-01-29,Home Decor,Rug,10,212.42,124.89,2124.2,875.3,285,25,Chicago,PayPal
+TRX-2337,2024-04-09,Groceries,Pasta,3,6.31,3.24,18.93,9.21,34,25,Chicago,Cash
+TRX-2338,2023-07-22,Electronics,Laptop,10,1670.66,1108.54,16706.6,5621.2,39,25,Miami,Cash
+TRX-2339,2023-01-07,Home Decor,Lamp,10,128.51,69.55,1285.1,589.6,83,25,Chicago,Cash
+TRX-2340,2023-08-27,Home Decor,Wall Art,1,72.82,55.5,72.82,17.32,47,25,Chicago,Debit Card
+TRX-2341,2024-04-04,Fashion,Jacket,5,109.33,55.86,546.65,267.35,185,25,New York,Debit Card
+TRX-2342,2023-03-07,Fashion,Sneakers,8,139.8,93.62,1118.4,369.44,138,25,Los Angeles,PayPal
+TRX-2343,2023-09-17,Electronics,Laptop,11,1122.31,845.78,12345.41,3041.83,244,25,Miami,Cash
+TRX-2344,2023-05-13,Electronics,Tablet,12,528.26,393.47,6339.12,1617.48,149,25,New York,Cash
+TRX-2345,2023-08-16,Electronics,Tablet,9,408.71,296.94,3678.39,1005.93,78,25,Miami,Credit Card
+TRX-2346,2023-08-01,Fashion,Jeans,11,56.78,36.4,624.58,224.18,55,25,Houston,Cash
+TRX-2347,2023-07-28,Fashion,T-Shirt,6,27.59,14.9,165.54,76.14,215,25,Houston,Cash
+TRX-2348,2024-04-11,Electronics,Laptop,3,1424.4,947.32,4273.2,1431.24,40,25,New York,PayPal
+TRX-2349,2023-12-31,Home Decor,Rug,10,291.49,160.21,2914.9,1312.8,196,25,Los Angeles,Debit Card
+TRX-2350,2023-02-10,Electronics,Bluetooth Speaker,11,103.89,66.31,1142.79,413.38,58,25,Los Angeles,Debit Card
+TRX-2351,2023-09-26,Electronics,Tablet,11,706.62,409.64,7772.82,3266.78,285,25,Houston,Cash
+TRX-2352,2023-06-18,Home Decor,Wall Art,4,130.77,86.88,523.08,175.56,150,25,Chicago,PayPal
+TRX-2353,2023-08-16,Groceries,Honey,4,16.56,11.99,66.24,18.28,235,25,Chicago,Credit Card
+TRX-2354,2023-09-05,Home Decor,Rug,11,253.76,130.79,2791.36,1352.67,136,25,Houston,Debit Card
+TRX-2355,2023-05-06,Fashion,Hoodie,9,89.24,44.83,803.16,399.69,229,25,Miami,PayPal
+TRX-2356,2023-08-04,Home Decor,Lamp,7,69.81,50.49,488.67,135.24,281,25,Los Angeles,Debit Card
+TRX-2357,2023-08-03,Fashion,Jeans,2,72.98,55.67,145.96,34.62,162,25,Miami,Debit Card
+TRX-2358,2023-12-20,Electronics,Laptop,1,2162.07,1147.78,2162.07,1014.29,114,25,New York,PayPal
+TRX-2359,2023-05-04,Groceries,Pasta,9,3.26,2.06,29.34,10.8,171,25,New York,Cash
+TRX-2360,2023-01-24,Home Decor,Rug,12,199.76,145.23,2397.12,654.36,55,25,Chicago,Debit Card
+TRX-2361,2024-01-23,Groceries,Quinoa,5,12.63,6.7,63.15,29.65,269,25,Los Angeles,PayPal
+TRX-2362,2023-12-12,Electronics,Laptop,6,1986.95,1158.24,11921.7,4972.26,256,25,Houston,Cash
+TRX-2363,2023-04-29,Groceries,Organic Tea,2,17.27,10.09,34.54,14.36,180,25,Houston,Cash
+TRX-2364,2024-03-08,Electronics,Tablet,9,589.58,353.54,5306.22,2124.36,239,25,Chicago,Cash
+TRX-2365,2024-02-21,Groceries,Honey,1,23.73,12.06,23.73,11.67,136,25,Houston,Cash
+TRX-2366,2023-05-21,Home Decor,Vase,5,35.99,25.42,179.95,52.85,274,25,Houston,PayPal
+TRX-2367,2024-01-21,Fashion,Sneakers,10,156.66,105.74,1566.6,509.2,74,25,Los Angeles,Cash
+TRX-2368,2023-01-15,Fashion,T-Shirt,3,24.72,13.1,74.16,34.86,47,25,Miami,PayPal
+TRX-2369,2023-05-25,Electronics,Headphones,4,175.63,133.25,702.52,169.52,244,25,Houston,PayPal
+TRX-2370,2023-08-16,Groceries,Honey,2,24.03,13.34,48.06,21.38,249,25,Houston,Cash
+TRX-2371,2023-07-01,Electronics,Laptop,2,2169.55,1197.23,4339.1,1944.64,68,25,Los Angeles,Credit Card
+TRX-2372,2024-01-12,Home Decor,Wall Art,11,90.43,60.56,994.73,328.57,281,25,New York,Cash
+TRX-2373,2023-06-12,Electronics,Headphones,9,107.69,60.04,969.21,428.85,118,25,Miami,Credit Card
+TRX-2374,2023-12-11,Electronics,Laptop,4,1336.27,854.75,5345.08,1926.08,126,25,Chicago,Debit Card
+TRX-2375,2023-03-09,Fashion,Jacket,5,238.27,131.39,1191.35,534.4,126,25,New York,PayPal
+TRX-2376,2023-12-30,Electronics,Headphones,4,95.9,56.73,383.6,156.68,117,25,New York,Debit Card
+TRX-2377,2023-06-28,Home Decor,Rug,11,193.5,113.24,2128.5,882.86,266,25,Miami,PayPal
+TRX-2378,2024-02-12,Home Decor,Wall Art,8,159.08,90.0,1272.64,552.64,222,25,Miami,Cash
+TRX-2379,2023-08-03,Groceries,Honey,5,9.33,6.77,46.65,12.8,253,25,Chicago,PayPal
+TRX-2380,2023-02-28,Groceries,Coffee,11,19.22,9.76,211.42,104.06,196,25,Houston,PayPal
+TRX-2381,2023-05-29,Groceries,Pasta,1,4.99,2.8,4.99,2.19,166,25,Miami,PayPal
+TRX-2382,2023-06-12,Groceries,Coffee,11,20.79,13.62,228.69,78.87,229,25,Houston,Debit Card
+TRX-2383,2024-01-08,Groceries,Pasta,8,2.38,1.78,19.04,4.8,134,25,Chicago,Credit Card
+TRX-2384,2023-10-02,Home Decor,Cushion,3,30.95,18.2,92.85,38.25,132,25,New York,Cash
+TRX-2385,2024-02-15,Fashion,Hoodie,1,71.12,36.19,71.12,34.93,223,25,New York,Cash
+TRX-2386,2023-07-05,Home Decor,Rug,4,91.93,68.89,367.72,92.16,127,25,Los Angeles,Debit Card
+TRX-2387,2023-07-31,Fashion,Sneakers,6,186.17,96.09,1117.02,540.48,134,25,Miami,PayPal
+TRX-2388,2023-02-22,Electronics,Smartphone,9,1195.24,653.64,10757.16,4874.4,277,25,Houston,Debit Card
+TRX-2389,2024-01-31,Electronics,Laptop,11,1202.71,913.24,13229.81,3184.17,145,25,New York,Cash
+TRX-2390,2024-03-24,Electronics,Headphones,12,160.8,115.53,1929.6,543.24,156,25,New York,Credit Card
+TRX-2391,2023-01-11,Electronics,Tablet,7,723.24,394.42,5062.68,2301.74,30,25,Miami,PayPal
+TRX-2392,2024-03-15,Electronics,Bluetooth Speaker,10,93.5,59.41,935.0,340.9,179,25,Chicago,Debit Card
+TRX-2393,2023-12-02,Electronics,Smartwatch,5,255.79,177.4,1278.95,391.95,266,25,Houston,Cash
+TRX-2394,2023-09-05,Groceries,Coffee,5,16.19,10.22,80.95,29.85,170,25,Miami,PayPal
+TRX-2395,2024-01-26,Groceries,Coffee,6,32.44,17.93,194.64,87.06,79,25,Houston,PayPal
+TRX-2396,2023-10-16,Electronics,Headphones,8,205.04,127.12,1640.32,623.36,77,25,Chicago,Cash
+TRX-2397,2023-04-17,Fashion,Socks Pack,3,20.17,14.76,60.51,16.23,277,25,Miami,PayPal
+TRX-2398,2024-01-06,Electronics,Laptop,9,1813.6,961.28,16322.4,7670.88,140,25,New York,Debit Card
+TRX-2399,2023-01-19,Home Decor,Cushion,3,24.94,16.23,74.82,26.13,191,25,Miami,Debit Card
+TRX-2400,2023-10-07,Electronics,Smartwatch,8,400.52,219.04,3204.16,1451.84,277,25,Chicago,PayPal
+TRX-2401,2024-01-11,Home Decor,Cushion,12,40.14,24.18,481.68,191.52,59,25,New York,Debit Card
+TRX-2402,2024-01-19,Electronics,Headphones,9,82.15,62.73,739.35,174.78,83,25,Los Angeles,PayPal
+TRX-2403,2023-11-17,Groceries,Coffee,3,13.4,8.39,40.2,15.03,295,25,Houston,PayPal
+TRX-2404,2024-01-04,Groceries,Pasta,5,1.42,1.03,7.1,1.95,163,25,Miami,Cash
+TRX-2405,2023-12-17,Home Decor,Rug,9,211.3,151.03,1901.7,542.43,125,25,Miami,Cash
+TRX-2406,2024-01-04,Home Decor,Cushion,12,37.66,19.26,451.92,220.8,87,25,Los Angeles,Debit Card
+TRX-2407,2023-01-03,Electronics,Smartwatch,2,269.29,191.63,538.58,155.32,187,25,Los Angeles,PayPal
+TRX-2408,2023-08-28,Electronics,Tablet,10,466.89,341.72,4668.9,1251.7,100,25,New York,Cash
+TRX-2409,2023-05-26,Fashion,Sneakers,5,163.8,84.02,819.0,398.9,243,25,Miami,Cash
+TRX-2410,2023-10-05,Home Decor,Rug,9,327.06,167.38,2943.54,1437.12,124,25,New York,PayPal
+TRX-2411,2023-02-22,Electronics,Bluetooth Speaker,10,58.16,40.82,581.6,173.4,84,25,Miami,Debit Card
+TRX-2412,2024-02-18,Home Decor,Rug,5,288.18,168.08,1440.9,600.5,267,25,Los Angeles,PayPal
+TRX-2413,2023-03-17,Electronics,Laptop,10,1630.76,1195.63,16307.6,4351.3,93,25,Los Angeles,Debit Card
+TRX-2414,2023-09-19,Electronics,Smartwatch,3,312.23,157.78,936.69,463.35,252,25,Houston,Debit Card
+TRX-2415,2023-07-21,Home Decor,Lamp,9,82.95,60.02,746.55,206.37,214,25,Houston,Debit Card
+TRX-2416,2024-03-28,Home Decor,Lamp,2,122.24,80.32,244.48,83.84,137,25,Los Angeles,Cash
+TRX-2417,2023-12-17,Fashion,Jacket,5,174.25,106.05,871.25,341.0,86,25,Miami,Debit Card
+TRX-2418,2024-01-30,Home Decor,Wall Art,8,34.26,22.02,274.08,97.92,199,25,Houston,PayPal
+TRX-2419,2023-04-11,Fashion,Jacket,1,170.75,87.42,170.75,83.33,255,25,Chicago,PayPal
+TRX-2420,2024-04-13,Electronics,Tablet,6,426.26,312.08,2557.56,685.08,153,25,Miami,Credit Card
+TRX-2421,2023-01-23,Home Decor,Vase,7,60.21,34.42,421.47,180.53,152,25,Chicago,Credit Card
+TRX-2422,2023-08-21,Electronics,Bluetooth Speaker,11,152.61,76.38,1678.71,838.53,270,25,Los Angeles,Debit Card
+TRX-2423,2023-03-20,Electronics,Smartphone,12,883.3,510.86,10599.6,4469.28,108,25,Los Angeles,Credit Card
+TRX-2424,2023-06-10,Groceries,Coffee,1,14.95,8.56,14.95,6.39,78,25,Miami,Cash
+TRX-2425,2024-03-10,Fashion,Socks Pack,11,14.61,11.14,160.71,38.17,181,25,Los Angeles,Cash
+TRX-2426,2023-02-01,Electronics,Bluetooth Speaker,11,94.62,50.16,1040.82,489.06,52,25,Los Angeles,PayPal
+TRX-2427,2023-04-12,Home Decor,Vase,10,26.86,20.18,268.6,66.8,278,25,Houston,PayPal
+TRX-2428,2023-08-27,Electronics,Smartwatch,6,274.14,177.38,1644.84,580.56,68,25,Miami,Debit Card
+TRX-2429,2023-04-06,Electronics,Smartphone,2,964.3,675.4,1928.6,577.8,190,25,Miami,Credit Card
+TRX-2430,2024-03-25,Fashion,T-Shirt,2,20.71,13.26,41.42,14.9,154,25,Chicago,PayPal
+TRX-2431,2023-05-23,Fashion,Sneakers,3,78.46,43.73,235.38,104.19,98,25,Miami,Cash
+TRX-2432,2023-04-01,Groceries,Organic Tea,4,19.9,13.35,79.6,26.2,177,25,Chicago,Debit Card
+TRX-2433,2024-01-31,Home Decor,Vase,6,50.64,29.7,303.84,125.64,291,25,Houston,PayPal
+TRX-2434,2023-12-26,Electronics,Tablet,4,548.47,327.14,2193.88,885.32,248,25,Chicago,Cash
+TRX-2435,2024-02-11,Fashion,Sneakers,12,147.05,88.98,1764.6,696.84,155,25,New York,PayPal
+TRX-2436,2023-09-22,Home Decor,Wall Art,2,75.91,57.42,151.82,36.98,123,25,Houston,PayPal
+TRX-2437,2023-10-29,Groceries,Olive Oil,11,25.15,14.84,276.65,113.41,36,25,Chicago,Credit Card
+TRX-2438,2023-11-28,Home Decor,Vase,6,32.27,19.76,193.62,75.06,75,25,Los Angeles,Cash
+TRX-2439,2023-08-13,Home Decor,Wall Art,1,82.03,57.35,82.03,24.68,262,25,Miami,Debit Card
+TRX-2440,2023-11-04,Groceries,Pasta,6,5.17,3.5,31.02,10.02,196,25,Houston,Debit Card
+TRX-2441,2023-02-25,Home Decor,Vase,9,84.45,44.12,760.05,362.97,236,25,Houston,Cash
+TRX-2442,2024-03-29,Groceries,Olive Oil,5,17.3,10.43,86.5,34.35,293,25,Los Angeles,PayPal
+TRX-2443,2023-06-08,Fashion,Socks Pack,2,16.43,8.33,32.86,16.2,100,25,Chicago,Debit Card
+TRX-2444,2024-03-28,Groceries,Organic Tea,4,16.92,9.61,67.68,29.24,114,25,Chicago,Cash
+TRX-2445,2024-01-06,Electronics,Laptop,2,1290.12,894.47,2580.24,791.3,153,25,Los Angeles,Cash
+TRX-2446,2023-12-18,Electronics,Headphones,9,90.32,65.93,812.88,219.51,222,25,Los Angeles,Debit Card
+TRX-2447,2023-07-18,Groceries,Pasta,2,5.72,3.12,11.44,5.2,93,25,Chicago,PayPal
+TRX-2448,2024-03-22,Groceries,Honey,12,24.7,13.18,296.4,138.24,235,25,Miami,Debit Card
+TRX-2449,2023-01-14,Electronics,Smartwatch,10,361.53,198.83,3615.3,1627.0,133,25,Miami,PayPal
+TRX-2450,2023-11-09,Fashion,Sneakers,1,107.91,65.36,107.91,42.55,232,25,New York,PayPal
+TRX-2451,2023-02-17,Fashion,Jacket,7,99.61,68.8,697.27,215.67,196,25,Houston,PayPal
+TRX-2452,2023-01-18,Groceries,Organic Tea,8,12.33,7.85,98.64,35.84,155,25,Houston,PayPal
+TRX-2453,2024-02-17,Fashion,Jacket,8,222.74,118.23,1781.92,836.08,64,25,Chicago,Credit Card
+TRX-2454,2023-07-16,Groceries,Coffee,9,13.36,9.61,120.24,33.75,253,25,New York,Debit Card
+TRX-2455,2024-01-15,Groceries,Pasta,5,5.0,3.31,25.0,8.45,84,25,Miami,Debit Card
+TRX-2456,2023-02-27,Home Decor,Cushion,6,45.84,24.24,275.04,129.6,115,25,Houston,Debit Card
+TRX-2457,2023-10-30,Electronics,Laptop,12,1576.45,802.78,18917.4,9284.04,150,25,Los Angeles,Debit Card
+TRX-2458,2023-08-24,Groceries,Coffee,8,16.8,12.65,134.4,33.2,209,25,New York,Cash
+TRX-2459,2023-10-05,Home Decor,Cushion,1,25.25,16.75,25.25,8.5,165,25,Los Angeles,Cash
+TRX-2460,2023-01-19,Home Decor,Cushion,11,15.81,10.35,173.91,60.06,76,25,Chicago,Credit Card
+TRX-2461,2024-01-08,Groceries,Organic Tea,3,11.3,6.75,33.9,13.65,101,25,Houston,Debit Card
+TRX-2462,2024-04-15,Home Decor,Lamp,4,157.39,88.31,629.56,276.32,294,25,Miami,Debit Card
+TRX-2463,2024-01-06,Electronics,Smartphone,10,660.72,497.98,6607.2,1627.4,71,25,Houston,Credit Card
+TRX-2464,2023-04-05,Home Decor,Candle Holder,1,33.1,20.74,33.1,12.36,160,25,New York,Debit Card
+TRX-2465,2023-09-21,Electronics,Laptop,10,2053.06,1028.36,20530.6,10247.0,144,25,New York,Cash
+TRX-2466,2023-12-19,Groceries,Organic Tea,12,20.25,12.61,243.0,91.68,113,25,Chicago,Credit Card
+TRX-2467,2023-04-17,Groceries,Organic Tea,7,17.56,11.78,122.92,40.46,32,25,Houston,PayPal
+TRX-2468,2023-06-12,Home Decor,Lamp,11,107.02,57.75,1177.22,541.97,68,25,Los Angeles,PayPal
+TRX-2469,2024-01-08,Electronics,Bluetooth Speaker,5,62.16,46.23,310.8,79.65,260,25,Miami,Debit Card
+TRX-2470,2023-06-25,Home Decor,Rug,1,223.32,114.47,223.32,108.85,203,25,Chicago,Cash
+TRX-2471,2023-09-30,Groceries,Organic Tea,4,17.51,9.62,70.04,31.56,113,25,Houston,Cash
+TRX-2472,2023-11-20,Groceries,Coffee,2,24.84,14.61,49.68,20.46,277,25,Miami,Cash
+TRX-2473,2023-05-30,Electronics,Laptop,5,1836.45,1099.2,9182.25,3686.25,186,25,Houston,Debit Card
+TRX-2474,2023-10-17,Electronics,Laptop,6,1487.48,1049.95,8924.88,2625.18,244,25,Houston,Credit Card
+TRX-2475,2024-04-16,Home Decor,Rug,7,327.15,164.17,2290.05,1140.86,90,25,Houston,Credit Card
+TRX-2476,2023-05-29,Electronics,Headphones,10,143.26,71.83,1432.6,714.3,111,25,Los Angeles,Debit Card
+TRX-2477,2023-05-23,Groceries,Honey,10,19.13,12.01,191.3,71.2,183,25,Chicago,Credit Card
+TRX-2478,2023-09-11,Home Decor,Rug,7,212.54,134.99,1487.78,542.85,260,25,Chicago,Debit Card
+TRX-2479,2024-01-26,Fashion,Jeans,6,50.79,39.0,304.74,70.74,261,25,Los Angeles,Credit Card
+TRX-2480,2023-04-07,Groceries,Olive Oil,7,39.24,19.8,274.68,136.08,37,25,Miami,PayPal
+TRX-2481,2023-10-20,Fashion,Hoodie,10,77.17,38.6,771.7,385.7,229,25,New York,Cash
+TRX-2482,2023-07-09,Fashion,Jeans,2,73.25,44.93,146.5,56.64,39,25,Miami,Debit Card
+TRX-2483,2023-03-31,Fashion,Jeans,4,74.09,41.02,296.36,132.28,267,25,Los Angeles,Cash
+TRX-2484,2023-08-25,Fashion,Sneakers,10,58.87,44.54,588.7,143.3,255,25,Los Angeles,Debit Card
+TRX-2485,2024-02-16,Fashion,Jeans,2,97.44,59.05,194.88,76.78,197,25,Los Angeles,PayPal
+TRX-2486,2023-12-16,Groceries,Quinoa,1,12.75,9.77,12.75,2.98,237,25,Miami,Debit Card
+TRX-2487,2023-10-03,Groceries,Coffee,12,31.19,15.83,374.28,184.32,79,25,Miami,Credit Card
+TRX-2488,2024-02-29,Groceries,Pasta,7,4.67,3.48,32.69,8.33,43,25,Chicago,Debit Card
+TRX-2489,2024-01-24,Groceries,Pasta,5,4.61,3.36,23.05,6.25,82,25,Los Angeles,Cash
+TRX-2490,2023-04-18,Groceries,Quinoa,8,11.71,6.04,93.68,45.36,157,25,New York,Cash
+TRX-2491,2024-01-23,Electronics,Headphones,4,230.04,139.92,920.16,360.48,159,25,Chicago,Cash
+TRX-2492,2023-05-21,Groceries,Honey,10,22.01,12.3,220.1,97.1,38,25,Los Angeles,PayPal
+TRX-2493,2024-01-01,Home Decor,Vase,6,33.73,21.63,202.38,72.6,173,25,Chicago,PayPal
+TRX-2494,2024-01-16,Home Decor,Cushion,3,42.97,24.26,128.91,56.13,92,25,Los Angeles,Cash
+TRX-2495,2023-10-26,Groceries,Honey,4,14.63,11.09,58.52,14.16,181,25,Los Angeles,Credit Card
+TRX-2496,2023-07-27,Home Decor,Lamp,9,133.48,73.27,1201.32,541.89,265,25,Miami,PayPal
+TRX-2497,2023-09-25,Home Decor,Candle Holder,6,20.2,10.65,121.2,57.3,215,25,Houston,Debit Card
+TRX-2498,2023-01-08,Fashion,Hoodie,7,56.47,34.46,395.29,154.07,56,25,Chicago,PayPal
+TRX-2499,2024-02-09,Home Decor,Wall Art,12,56.71,37.94,680.52,225.24,79,25,Los Angeles,Cash
